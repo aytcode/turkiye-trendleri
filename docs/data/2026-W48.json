@@ -13,8 +13,8 @@
   "end": "2026-11-29",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-11-28T14:01:19.839Z",
-  "snapshotDays": 6,
+  "generatedAt": "2026-11-29T14:04:00.437Z",
+  "snapshotDays": 7,
   "activeSources": [
     "google",
     "wikipedia"
@@ -181,6 +181,24 @@
               "title": "Van’ın rakibi Bursa: Muhtemel 11’ler belli oldu",
               "url": "https://amidahaber.com/van/vanin-rakibi-bursa-muhtemel-11ler-belli-oldu-240929h",
               "source": "Amida Haber"
+            }
+          ],
+          "score": 5000
+        },
+        {
+          "title": "crystal palace - hull city",
+          "traffic": 5000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Crystal Palace vs Hull City: Premier League preview, team news, stats & head-to-head",
+              "url": "https://www.bbc.com/sport/football/live/c64gnd9dgzklt",
+              "source": "BBC"
+            },
+            {
+              "title": "Here&apos;s Reddit SOCCER 𝐒treams – Hull City Vs Crystal Palace Totalsportek SOCCER 𝐒treams",
+              "url": "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2185237",
+              "source": "SNNewsWatch.com"
             }
           ],
           "score": 5000
@@ -402,6 +420,78 @@
           "score": 500
         },
         {
+          "title": "brighton - newcastle united",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Brighton vs Newcastle LIVE! Premier League match updates, free highlights, news and score",
+              "url": "https://www.skysports.com/football/live-blog/13610992/brighton-vs-newcastle-live-premier-league-match-updates-free-highlights-news-and-score",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "At Albion, we’re all fighting towards same target",
+              "url": "https://www.therugbypaper.co.uk/features/498768/at-albion-were-all-fighting-towards-same-target/",
+              "source": "The Rugby Paper"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "ankaragücü",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Ankaragücü-Beyoğlu Yeniçarşıspor maçı hangi kanalda, saat kaçta?",
+              "url": "https://www.yenialanya.com/ankaragucu-beyoglu-yenicarsispor-maci-hangi-kanalda-saat-kacta",
+              "source": "Yeni Alanya"
+            },
+            {
+              "title": "Ankaragücü Teknik Direktörü İlker Avcıbay: &apos;Alternatifler üretip, takımdaki her oyuncumdan faydalanacağım&apos;",
+              "url": "https://www.haberankara.com/spor/ankaragucu-teknik-direktoru-ilker-avcibay-alternatifler-uretip-takimdaki-her-oyuncumdan-faydalanacagim-324888",
+              "source": "HABER ANKARA"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "sunderland - tottenham",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
+              "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-sunderland-34981716",
+              "source": "Football London"
+            },
+            {
+              "title": "Licensable picture: Premier League - Sunderland v Tottenham Hotspur",
+              "url": "https://www.reutersconnect.com/item/premier-league-sunderland-v-tottenham-hotspur/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwWkFEWVA",
+              "source": "Reuters Connect"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "sassuolo - napoli",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Preview: Sassuolo vs Napoli - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html",
+              "source": "Sports Mole"
+            },
+            {
+              "title": "D&apos;Aversa on Berardi: “I’ve had to hold him back myself”",
+              "url": "https://www.tufutbolero.com/en/news/d-aversa-on-berardi-i-ve-had-to-hold-him-back-myself-756e2e",
+              "source": "Tu Futbolero"
+            }
+          ],
+          "score": 500
+        },
+        {
           "title": "övgün ahmet ercan",
           "traffic": 200,
           "days": 1,
@@ -436,99 +526,9 @@
             }
           ],
           "score": 200
-        },
-        {
-          "title": "cyberleek",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Cyberleek releases GTA 6 Xbox build, making playable PC port more realistic",
-              "url": "https://www.notebookcheck.net/Cyberleek-releases-GTA-6-Xbox-build-making-playable-PC-port-more-realistic.1454770.0.html",
-              "source": "Notebookcheck"
-            },
-            {
-              "title": "Developers have released the Leonida tool for natively running Grand Theft Auto VI on PC.",
-              "url": "https://en.gamegpu.com/news/igry/razrabotchiki-predstavili-instrument-leonida-dlya-nativnogo-zapuska-grand-theft-auto-vi-na-pk",
-              "source": "GameGPU"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "from",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Advancing bioanalysis from small molecules to biologics with high-resolution mass spectrometry",
-              "url": "https://www.news-medical.net/news/20261124/Advancing-bioanalysis-from-small-molecules-to-biologics-with-high-resolution-mass-spectrometry.aspx",
-              "source": "News-Medical"
-            },
-            {
-              "title": "Controversial railroad ties set to be removed from Laramie’s West Side",
-              "url": "https://wyofile.com/controversial-railroad-ties-set-to-be-removed-from-laramies-west-side/",
-              "source": "WyoFile"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "dolandırıcılık",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Sahte araç kiralama sitesiyle 317 bin TL’lik dolandırıcılık",
-              "url": "https://www.gundemkibris.com/sahte-arac-kiralama-sitesiyle-317-bin-tllik-dolandiricilik-1",
-              "source": "Gündem Kıbrıs Gazetesi - Kıbrıs Haber"
-            },
-            {
-              "title": "317 BİN TL&apos;LİK DOLANDIRICILIK İDDİASI MAHKEMEDE!",
-              "url": "https://www.topuzgazetesi.com/317-bin-tllik-dolandiricilik-iddiasi-mahkemede",
-              "source": "Topuz Gazetesi"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "ucl",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Mauricio Pochettino’s struggling Man United defence handed injury boost with Luke Shaw return",
-              "url": "https://www.independent.co.uk/sport/football/man-utd-news-luke-shaw-injury-sporting-champions-b3090606.html",
-              "source": "The Independent"
-            },
-            {
-              "title": "Fernandes facing Sporting for first time",
-              "url": "https://www.manutd.com/en/news/bruno-fernandes-facing-sporting-for-first-time-november-2026",
-              "source": "Manchester United"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "champions league",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Champions League predicted line-ups: Matchday 5 team news, injuries, suspensions",
-              "url": "https://www.uefa.com/uefachampionsleague/news/02ab-2223c67db015-c4f7874e074e-1000--champions-league-predicted-line-ups-matchday-5-team-news-/",
-              "source": "UEFA.com"
-            },
-            {
-              "title": "UEFA Champions League Picks Today: UCL Predictions for November 24",
-              "url": "https://www.thesportsgeek.com/blog/champions-league-best-bets-2026-11-24/",
-              "source": "The Sports Geek"
-            }
-          ],
-          "score": 200
         }
       ],
-      "total": 60
+      "total": 70
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,34 +540,34 @@
         {
           "title": "2027 UEFA ülkeler sıralaması",
           "article": "2027_UEFA_ülkeler_sıralaması",
-          "views": 79054,
-          "days": 5,
+          "views": 82133,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 79054
+          "score": 82133
         },
         {
           "title": "2026 UEFA ülkeler sıralaması",
           "article": "2026_UEFA_ülkeler_sıralaması",
-          "views": 38549,
-          "days": 4,
+          "views": 40350,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/2026_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 38549
+          "score": 40350
         },
         {
           "title": "Hikmet Çetin",
           "article": "Hikmet_Çetin",
-          "views": 37251,
-          "days": 4,
+          "views": 39901,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Hikmet_%C3%87etin",
-          "score": 37251
+          "score": 39901
         },
         {
           "title": "Doğan Alemdar",
           "article": "Doğan_Alemdar",
-          "views": 33389,
-          "days": 2,
+          "views": 36556,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Do%C4%9Fan_Alemdar",
-          "score": 33389
+          "score": 36556
         },
         {
           "title": "Eurocopter AS532 Cougar",
@@ -580,74 +580,114 @@
         {
           "title": "Fatma Betül Sayan Kaya",
           "article": "Fatma_Betül_Sayan_Kaya",
-          "views": 19121,
-          "days": 5,
+          "views": 21674,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
-          "score": 19121
-        },
-        {
-          "title": "Hayati Yazıcı",
-          "article": "Hayati_Yazıcı",
-          "views": 16997,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Hayati_Yaz%C4%B1c%C4%B1",
-          "score": 16997
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 16813,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 16813
-        },
-        {
-          "title": "2028 UEFA ülkeler sıralaması",
-          "article": "2028_UEFA_ülkeler_sıralaması",
-          "views": 16760,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/2028_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 16760
-        },
-        {
-          "title": "Gürcistan",
-          "article": "Gürcistan",
-          "views": 15586,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/G%C3%BCrcistan",
-          "score": 15586
-        },
-        {
-          "title": "Levent Alpöge",
-          "article": "Levent_Alpöge",
-          "views": 15190,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
-          "score": 15190
+          "score": 21674
         },
         {
           "title": "Sera Kadıgil",
           "article": "Sera_Kadıgil",
-          "views": 13319,
-          "days": 2,
+          "views": 21144,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil",
-          "score": 13319
+          "score": 21144
+        },
+        {
+          "title": "Cengiz Topel",
+          "article": "Cengiz_Topel",
+          "views": 20686,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Cengiz_Topel",
+          "score": 20686
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 19342,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 19342
+        },
+        {
+          "title": "Levent Alpöge",
+          "article": "Levent_Alpöge",
+          "views": 17942,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
+          "score": 17942
+        },
+        {
+          "title": "Gürcistan",
+          "article": "Gürcistan",
+          "views": 17778,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%BCrcistan",
+          "score": 17778
+        },
+        {
+          "title": "2028 UEFA ülkeler sıralaması",
+          "article": "2028_UEFA_ülkeler_sıralaması",
+          "views": 17607,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/2028_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
+          "score": 17607
+        },
+        {
+          "title": "Hayati Yazıcı",
+          "article": "Hayati_Yazıcı",
+          "views": 17546,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Hayati_Yaz%C4%B1c%C4%B1",
+          "score": 17546
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 12818,
-          "days": 5,
+          "views": 15428,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 12818
+          "score": 15428
         },
         {
           "title": "Ahmet Uluçay",
           "article": "Ahmet_Uluçay",
-          "views": 12459,
-          "days": 5,
+          "views": 13443,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Ahmet_Ulu%C3%A7ay",
-          "score": 12459
+          "score": 13443
+        },
+        {
+          "title": "Murat Kurum",
+          "article": "Murat_Kurum",
+          "views": 13293,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Murat_Kurum",
+          "score": 13293
+        },
+        {
+          "title": "Kassoum Ouattara",
+          "article": "Kassoum_Ouattara",
+          "views": 12557,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Kassoum_Ouattara",
+          "score": 12557
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 12449,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 12449
+        },
+        {
+          "title": "UEFA Şampiyonlar Ligi",
+          "article": "UEFA_Şampiyonlar_Ligi",
+          "views": 12097,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/UEFA_%C5%9Eampiyonlar_Ligi",
+          "score": 12097
         },
         {
           "title": "Öğretmenler Günü",
@@ -658,87 +698,47 @@
           "score": 11964
         },
         {
-          "title": "Murat Kurum",
-          "article": "Murat_Kurum",
-          "views": 11850,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Murat_Kurum",
-          "score": 11850
-        },
-        {
-          "title": "UEFA Şampiyonlar Ligi",
-          "article": "UEFA_Şampiyonlar_Ligi",
-          "views": 11196,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/UEFA_%C5%9Eampiyonlar_Ligi",
-          "score": 11196
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 11366,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 11366
         },
         {
           "title": "Deniz Gül",
           "article": "Deniz_Gül",
-          "views": 10860,
-          "days": 4,
+          "views": 11094,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Deniz_G%C3%BCl",
-          "score": 10860
-        },
-        {
-          "title": "Recep Tayyip Erdoğan",
-          "article": "Recep_Tayyip_Erdoğan",
-          "views": 10736,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 10736
-        },
-        {
-          "title": "Kassoum Ouattara",
-          "article": "Kassoum_Ouattara",
-          "views": 9865,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Kassoum_Ouattara",
-          "score": 9865
-        },
-        {
-          "title": "Arda Turan",
-          "article": "Arda_Turan",
-          "views": 9740,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Arda_Turan",
-          "score": 9740
-        },
-        {
-          "title": "Emre Belözoğlu",
-          "article": "Emre_Belözoğlu",
-          "views": 9644,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Emre_Bel%C3%B6zo%C4%9Flu",
-          "score": 9644
-        },
-        {
-          "title": "Cinsel ilişki",
-          "article": "Cinsel_ilişki",
-          "views": 9559,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 9559
+          "score": 11094
         },
         {
           "title": "Riemann hipotezi",
           "article": "Riemann_hipotezi",
-          "views": 9469,
-          "days": 5,
+          "views": 11002,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Riemann_hipotezi",
-          "score": 9469
+          "score": 11002
         },
         {
           "title": "Berkun Oya",
           "article": "Berkun_Oya",
-          "views": 9047,
-          "days": 5,
+          "views": 10475,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Berkun_Oya",
-          "score": 9047
+          "score": 10475
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
+          "views": 10408,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
+          "score": 10408
         }
       ],
-      "coveredDays": 5,
+      "coveredDays": 6,
       "total": 50
     }
   },
@@ -864,7 +864,7 @@
       "total": 83
     },
     {
-      "title": "ekonomi",
+      "title": "crystal palace - hull city",
       "platforms": [
         "google"
       ],
@@ -874,7 +874,7 @@
       "total": 80
     },
     {
-      "title": "Hayati Yazıcı",
+      "title": "Sera Kadıgil",
       "platforms": [
         "wikipedia"
       ],
@@ -884,7 +884,7 @@
       "total": 80
     },
     {
-      "title": "ev",
+      "title": "ekonomi",
       "platforms": [
         "google"
       ],
@@ -894,7 +894,7 @@
       "total": 77
     },
     {
-      "title": "Bir sonraki Türkiye genel seçimleri",
+      "title": "Cengiz Topel",
       "platforms": [
         "wikipedia"
       ],
@@ -904,7 +904,7 @@
       "total": 77
     },
     {
-      "title": "futbol",
+      "title": "ev",
       "platforms": [
         "google"
       ],
@@ -914,7 +914,7 @@
       "total": 73
     },
     {
-      "title": "2028 UEFA ülkeler sıralaması",
+      "title": "Bir sonraki Türkiye genel seçimleri",
       "platforms": [
         "wikipedia"
       ],
@@ -924,7 +924,7 @@
       "total": 73
     },
     {
-      "title": "aksaray haber",
+      "title": "futbol",
       "platforms": [
         "google"
       ],
@@ -934,7 +934,7 @@
       "total": 70
     },
     {
-      "title": "Gürcistan",
+      "title": "Levent Alpöge",
       "platforms": [
         "wikipedia"
       ],
