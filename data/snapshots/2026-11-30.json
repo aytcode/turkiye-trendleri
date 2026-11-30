@@ -1,0 +1,193 @@
+{
+  "date": "2026-11-30",
+  "collectedAt": "2026-11-30T16:44:49.019Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "heyelan",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Sinop&apos;ta yapılan kazı sırasında heyelan: 1 yaralı",
+              "url": "https://yerel-haberler.haberturk.com/sinop-haberleri/sinopta-yapilan-kazi-sirasinda-heyelan-1-yarali-119537273",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Sinop’ta kuyuda heyelan: Bir kişi yaralı kurtarıldı İhlas Haber Ajansı",
+              "url": "https://www.iha.com.tr/sinop-haberleri/sinopta-kuyuda-heyelan-bir-kisi-yarali-kurtarildi-524220975",
+              "source": "İhlas Haber Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "todd",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Inside the legendary studio working ‘every day’ on ‘Elder Scrolls VI’",
+              "url": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
+              "source": "The Washington Post"
+            },
+            {
+              "title": "Todd Howard Says Most of Bethesda Game Studios Is Working on The Elder Scrolls VI: Sentinel",
+              "url": "https://twistedvoxel.com/the-elder-scrolls-vi-sentinel-production/",
+              "source": "TwistedVoxel"
+            }
+          ]
+        },
+        {
+          "title": "tod",
+          "traffic": 2000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Pedro Pascal spricht unter Tränen über den Tod seiner Mutter",
+              "url": "https://www.rtl.de/unterhaltung/stars/pedro-pascal-spricht-unter-traenen-ueber-den-tod-seiner-mutter-id31594088.html",
+              "source": "RTL.de"
+            },
+            {
+              "title": "Pedro Pascal: In Tränen aufgelöst! Er spricht über den tragischen Tod seiner Mutter",
+              "url": "https://www.gala.de/stars/news/pedro-pascal--er-spricht-unter-traenen-ueber-den-tragischen-tod-seiner-mutter-24727042.html",
+              "source": "GALA.de"
+            }
+          ]
+        },
+        {
+          "title": "gs fb",
+          "traffic": 100,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;den Fransa&apos;ya orta saha çıkarması! Emre Belözoğlu iki isme onay verdi",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-fransaya-orta-saha-cikarmasi-emre-belozoglu-iki-isme-onay-verdi-43395661",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Aziz Yıldırım, Ligue 1&apos;in yükselen yıldızının peşinde! 2 yılda değerini tam 200 katına çıkardı",
+              "url": "https://www.ntvspor.net/futbol/galeri-aziz-yildirim-ligue-1in-yukselen-yildizinin-pesinde-2-yilda-degerini-tam-200-katina-cikardi-433905",
+              "source": "NTVSpor"
+            }
+          ]
+        },
+        {
+          "title": "13 yargı paketi infaz düzenlemesi",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "13. YARGI PAKETİ İÇERİĞİ VE KAPSAMI 2026 SON DAKİKA (AF VE İNFAZ DÜZENLEMESİ) || 13. Yargı Paketi&apos;nde neler var, af çıkacak mı, ne zaman çıkacak? Yeni yargı paketi maddeleri ve içeriği neler? Bakan Gürlek&apos;ten önemli açıklama&apos;",
+              "url": "https://www.hurriyet.com.tr/bilgi/galeri/13-yargi-paketi-son-dakika-af-ve-infaz-duzenlemesi-13-yargi-paketinde-neler-var-af-cikacak-mi-ne-zaman-cikacak-yeni-yargi-paketi-43392390",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "13. Yargı Paketi ne zaman çıkacak? Süresiz nafaka ve sosyal medya düzenlemesi yolda!",
+              "url": "https://www.yenimeram.com.tr/13-yargi-paketi-ne-zaman-cikacak-suresiz-nafaka-ve-sosyal-medya-duzenlemesi-yolda/541430/",
+              "source": "Yeni Meram"
+            }
+          ]
+        },
+        {
+          "title": "tom",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Bitmine adds 7,819 ETH as Tom Lee makes the &apos;hard money&apos; case",
+              "url": "https://www.theblock.co/news/business/2026-11-23-bitmine-adds-7819-eth-tom-lee-makes-hard-money-case-444948",
+              "source": "The Block"
+            },
+            {
+              "title": "Tom Lee Says Ethereum Is as Scarce as Bitcoin: Do the Supply Numbers Agree?",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/tom-lee-says-ethereum-scarce-221309296.html",
+              "source": "Yahoo Finance"
+            }
+          ]
+        },
+        {
+          "title": "aktüel ürünler",
+          "traffic": 1000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "A101 AKTÜEL YILBAŞI KATALOĞU 3 ARALIK 2026 || A101 Aldın Aldın afiş ürünleri neler? A101 online broşür ile yılbaşı süsleri, hava kompresörü, porselen yemek takımı, yol kayıt cihazı geliyor",
+              "url": "https://www.hurriyet.com.tr/bilgi/galeri/a101-aldin-aldin-afis-urunleri-neler-43395364",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "A101&apos;E YILBAŞI AĞACI GELİYOR! ARALIK AYININ İLK A101 AKTÜEL KATALOĞU: A101 3 Aralık aktüel kataloğunda hangi ürünler var? Motosiklet, Yol Kayıt Cihazı, Çelik Çaydanlık...",
+              "url": "https://www.haberturk.com/bilgi/foto/a101-e-yilbasi-agaci-geliyor-aralik-ayinin-ilk-a101-aktuel-katalogu-a101-3-aralik-aktuel-katalogunda-hangi-urunler-var-motosiklet-yol-kayit-cihazi-celik-caydanlik-3931272",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "turizm",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Dünya turizminin rotası İzmir&apos;e çevriliyor TTI İzmir 20&apos;nci kez kapılarını açıyor",
+              "url": "https://yerel-haberler.haberturk.com/izmir-haberleri/dunya-turizminin-rotasi-izmire-cevriliyor-tti-izmir-20nci-kez-kapilarini-aciyor-119535970",
+              "source": "Habertürk"
+            },
+            {
+              "title": "PEKTAS Hospitality Group ve KONRUL HOTELS, TTI İzmir’e katılıyor",
+              "url": "https://www.turizmgunlugu.com/2026/11/30/konrul-hotels-pektas-hospitality-group-tti-izmir/",
+              "source": "Turizm Günlüğü"
+            }
+          ]
+        },
+        {
+          "title": "bugün ne maçı var",
+          "traffic": 2000,
+          "rank": 9,
+          "news": [
+            {
+              "title": "TV&apos;DE BUGÜNKÜ MAÇ PROGRAMI VE SAATLERİ 30 KASIM 2026 || Bu akşam maç var mı? Bugün hangi maçlar var, saat kaçta, hangi kanalda? Süper Lig ve Avrupa maç takvimi",
+              "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-30-kasim-2026-bugun-hangi-maclar-var-saat-kacta-hangi-kanalda-super-lig-ve-avrupa-mac-takvimi-43395939",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 30 Kasım Pazartesi günü maç programı...",
+              "url": "https://www.cumhuriyet.com.tr/spor/bugun-hangi-maclar-var-saat-kacta-hangi-kanalda-30-kasim-pazartesi-gunu-mac-programi-2560682",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "yemekteyiz nurettin",
+          "traffic": 100,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Yemekteyiz Cahit kimdir? Zuhal Topal&apos;la Yemekteyiz Cahit Bey kaç yaşında, nereli?",
+              "url": "https://www.haberler.com/haber/yemekteyiz-cahit-kimdir-zuhal-topalla-yemekteyiz-20476993-haberi/",
+              "source": "Haberler"
+            },
+            {
+              "title": "Yemekteyiz Yurdagül kimdir? Kaç yaşında, nereli?",
+              "url": "https://www.alanyapostasi.com.tr/yemekteyiz-yurdagul-kimdir-kac-yasinda-nereli",
+              "source": "Alanya Postası"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

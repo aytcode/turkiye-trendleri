@@ -11,9 +11,9 @@
   ],
   "start": "2026-11-23",
   "end": "2026-11-29",
-  "final": false,
+  "final": true,
   "sample": false,
-  "generatedAt": "2026-11-29T14:04:00.437Z",
+  "generatedAt": "2026-11-30T16:44:49.019Z",
   "snapshotDays": 7,
   "activeSources": [
     "google",
@@ -540,34 +540,58 @@
         {
           "title": "2027 UEFA ülkeler sıralaması",
           "article": "2027_UEFA_ülkeler_sıralaması",
-          "views": 82133,
-          "days": 6,
+          "views": 84010,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 82133
+          "score": 84010
+        },
+        {
+          "title": "Cengiz Topel",
+          "article": "Cengiz_Topel",
+          "views": 44097,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Cengiz_Topel",
+          "score": 44097
         },
         {
           "title": "2026 UEFA ülkeler sıralaması",
           "article": "2026_UEFA_ülkeler_sıralaması",
-          "views": 40350,
-          "days": 5,
+          "views": 41518,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/2026_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 40350
+          "score": 41518
         },
         {
           "title": "Hikmet Çetin",
           "article": "Hikmet_Çetin",
-          "views": 39901,
-          "days": 5,
+          "views": 40853,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Hikmet_%C3%87etin",
-          "score": 39901
+          "score": 40853
         },
         {
           "title": "Doğan Alemdar",
           "article": "Doğan_Alemdar",
-          "views": 36556,
-          "days": 3,
+          "views": 37974,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Do%C4%9Fan_Alemdar",
-          "score": 36556
+          "score": 37974
+        },
+        {
+          "title": "Sera Kadıgil",
+          "article": "Sera_Kadıgil",
+          "views": 25194,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil",
+          "score": 25194
+        },
+        {
+          "title": "Fatma Betül Sayan Kaya",
+          "article": "Fatma_Betül_Sayan_Kaya",
+          "views": 23523,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
+          "score": 23523
         },
         {
           "title": "Eurocopter AS532 Cougar",
@@ -578,116 +602,132 @@
           "score": 23361
         },
         {
-          "title": "Fatma Betül Sayan Kaya",
-          "article": "Fatma_Betül_Sayan_Kaya",
-          "views": 21674,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
-          "score": 21674
-        },
-        {
-          "title": "Sera Kadıgil",
-          "article": "Sera_Kadıgil",
-          "views": 21144,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil",
-          "score": 21144
-        },
-        {
-          "title": "Cengiz Topel",
-          "article": "Cengiz_Topel",
-          "views": 20686,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Cengiz_Topel",
-          "score": 20686
-        },
-        {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 19342,
-          "days": 6,
+          "views": 21974,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 19342
+          "score": 21974
         },
         {
           "title": "Levent Alpöge",
           "article": "Levent_Alpöge",
-          "views": 17942,
-          "days": 6,
+          "views": 20051,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
-          "score": 17942
+          "score": 20051
         },
         {
           "title": "Gürcistan",
           "article": "Gürcistan",
-          "views": 17778,
-          "days": 6,
+          "views": 18923,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCrcistan",
-          "score": 17778
+          "score": 18923
         },
         {
           "title": "2028 UEFA ülkeler sıralaması",
           "article": "2028_UEFA_ülkeler_sıralaması",
-          "views": 17607,
-          "days": 5,
+          "views": 18157,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/2028_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 17607
+          "score": 18157
         },
         {
           "title": "Hayati Yazıcı",
           "article": "Hayati_Yazıcı",
-          "views": 17546,
-          "days": 6,
+          "views": 17864,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Hayati_Yaz%C4%B1c%C4%B1",
-          "score": 17546
+          "score": 17864
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 15428,
-          "days": 6,
+          "views": 17327,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 15428
+          "score": 17327
         },
         {
-          "title": "Ahmet Uluçay",
-          "article": "Ahmet_Uluçay",
-          "views": 13443,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Ahmet_Ulu%C3%A7ay",
-          "score": 13443
-        },
-        {
-          "title": "Murat Kurum",
-          "article": "Murat_Kurum",
-          "views": 13293,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Murat_Kurum",
-          "score": 13293
-        },
-        {
-          "title": "Kassoum Ouattara",
-          "article": "Kassoum_Ouattara",
-          "views": 12557,
+          "title": "Agit Kabayel",
+          "article": "Agit_Kabayel",
+          "views": 15627,
           "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Kassoum_Ouattara",
-          "score": 12557
+          "url": "https://tr.wikipedia.org/wiki/Agit_Kabayel",
+          "score": 15627
         },
         {
           "title": "Recep Tayyip Erdoğan",
           "article": "Recep_Tayyip_Erdoğan",
-          "views": 12449,
-          "days": 6,
+          "views": 14136,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 12449
+          "score": 14136
+        },
+        {
+          "title": "Ahmet Uluçay",
+          "article": "Ahmet_Uluçay",
+          "views": 14135,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Ahmet_Ulu%C3%A7ay",
+          "score": 14135
+        },
+        {
+          "title": "Murat Kurum",
+          "article": "Murat_Kurum",
+          "views": 13923,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Murat_Kurum",
+          "score": 13923
+        },
+        {
+          "title": "Kassoum Ouattara",
+          "article": "Kassoum_Ouattara",
+          "views": 13394,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Kassoum_Ouattara",
+          "score": 13394
+        },
+        {
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 13232,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 13232
         },
         {
           "title": "UEFA Şampiyonlar Ligi",
           "article": "UEFA_Şampiyonlar_Ligi",
-          "views": 12097,
-          "days": 6,
+          "views": 12828,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/UEFA_%C5%9Eampiyonlar_Ligi",
-          "score": 12097
+          "score": 12828
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
+          "views": 12148,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
+          "score": 12148
+        },
+        {
+          "title": "Riemann hipotezi",
+          "article": "Riemann_hipotezi",
+          "views": 12062,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Riemann_hipotezi",
+          "score": 12062
+        },
+        {
+          "title": "Berkun Oya",
+          "article": "Berkun_Oya",
+          "views": 12033,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Berkun_Oya",
+          "score": 12033
         },
         {
           "title": "Öğretmenler Günü",
@@ -696,49 +736,9 @@
           "days": 5,
           "url": "https://tr.wikipedia.org/wiki/%C3%96%C4%9Fretmenler_G%C3%BCn%C3%BC",
           "score": 11964
-        },
-        {
-          "title": "Cinsel ilişki",
-          "article": "Cinsel_ilişki",
-          "views": 11366,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 11366
-        },
-        {
-          "title": "Deniz Gül",
-          "article": "Deniz_Gül",
-          "views": 11094,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Deniz_G%C3%BCl",
-          "score": 11094
-        },
-        {
-          "title": "Riemann hipotezi",
-          "article": "Riemann_hipotezi",
-          "views": 11002,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Riemann_hipotezi",
-          "score": 11002
-        },
-        {
-          "title": "Berkun Oya",
-          "article": "Berkun_Oya",
-          "views": 10475,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Berkun_Oya",
-          "score": 10475
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
-          "views": 10408,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
-          "score": 10408
         }
       ],
-      "coveredDays": 6,
+      "coveredDays": 7,
       "total": 50
     }
   },
@@ -774,7 +774,7 @@
       "total": 97
     },
     {
-      "title": "2026 UEFA ülkeler sıralaması",
+      "title": "Cengiz Topel",
       "platforms": [
         "wikipedia"
       ],
@@ -794,7 +794,7 @@
       "total": 93
     },
     {
-      "title": "Hikmet Çetin",
+      "title": "2026 UEFA ülkeler sıralaması",
       "platforms": [
         "wikipedia"
       ],
@@ -814,7 +814,7 @@
       "total": 90
     },
     {
-      "title": "Doğan Alemdar",
+      "title": "Hikmet Çetin",
       "platforms": [
         "wikipedia"
       ],
@@ -834,7 +834,7 @@
       "total": 87
     },
     {
-      "title": "Eurocopter AS532 Cougar",
+      "title": "Doğan Alemdar",
       "platforms": [
         "wikipedia"
       ],
@@ -854,7 +854,7 @@
       "total": 83
     },
     {
-      "title": "Fatma Betül Sayan Kaya",
+      "title": "Sera Kadıgil",
       "platforms": [
         "wikipedia"
       ],
@@ -874,7 +874,7 @@
       "total": 80
     },
     {
-      "title": "Sera Kadıgil",
+      "title": "Fatma Betül Sayan Kaya",
       "platforms": [
         "wikipedia"
       ],
@@ -894,7 +894,7 @@
       "total": 77
     },
     {
-      "title": "Cengiz Topel",
+      "title": "Eurocopter AS532 Cougar",
       "platforms": [
         "wikipedia"
       ],

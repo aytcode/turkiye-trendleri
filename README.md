@@ -30,20 +30,20 @@
 ## Son rapor
 
 <!-- SON-RAPOR:BASLA -->
-**2026-W48** (2026-11-23 → 2026-11-29) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W48.html) · [Markdown](reports/2026-W48.md)
+**2026-W49** (2026-11-30 → 2026-12-06) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W49.html) · [Markdown](reports/2026-W49.md)
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | kar | 1 |
-| 2 | 2027 UEFA ülkeler sıralaması | 1 |
-| 3 | galatasaray | 1 |
-| 4 | 2026 UEFA ülkeler sıralaması | 1 |
-| 5 | sömestr tatili ne zaman 2027 | 1 |
-| 6 | Hikmet Çetin | 1 |
-| 7 | avrupa | 1 |
-| 8 | Doğan Alemdar | 1 |
-| 9 | diagne | 1 |
-| 10 | Eurocopter AS532 Cougar | 1 |
+| 1 | tod | 1 |
+| 2 | bugün ne maçı var | 1 |
+| 3 | aktüel ürünler | 1 |
+| 4 | heyelan | 1 |
+| 5 | turizm | 1 |
+| 6 | todd | 1 |
+| 7 | 13 yargı paketi infaz düzenlemesi | 1 |
+| 8 | tom | 1 |
+| 9 | gs fb | 1 |
+| 10 | yemekteyiz nurettin | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
