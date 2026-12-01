@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-01",
+  "collectedAt": "2026-12-01T23:40:16.696Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "warren buffet",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "This Tech CEO Called Warren Buffett an &apos;Inspiration.&apos; Berkshire Hathaway Paid $930 Million for His Company",
+              "url": "https://www.inc.com/brian-contreras/warren-buffett-berkshire-hathaway-930-million-bending-spoons/91444544",
+              "source": "Inc.com"
+            },
+            {
+              "title": "Berkshire Hathaway’s Newest Investment Is Up Big: Here’s How Much Buffett’s Successor Made on Bending Spoons Stock",
+              "url": "https://www.tradingview.com/news/benzinga:a4c2d77c5094b:0-berkshire-hathaway-s-newest-investment-is-up-big-here-s-how-much-buffett-s-successor-made-on-bending-spoons-stock/",
+              "source": "TradingView"
+            }
+          ]
+        },
+        {
+          "title": "warren buffett",
+          "traffic": 1000,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Warren Buffett Dead at 96",
+              "url": "https://www.tmz.com/2026/12/01/warren-buffett-dead/",
+              "source": "TMZ"
+            },
+            {
+              "title": "Warren Buffett has died: farewell to the Oracle of Omaha, the billionaire who led Wall Street",
+              "url": "https://www.repubblica.it/en/economy/2026/12/02/news/warren_buffett_has_died_farewell_to_the_oracle_of_omaha_the_billionaire_who_led_wall_street-425764848/",
+              "source": "la Repubblica"
+            }
+          ]
+        },
+        {
+          "title": "doviz",
+          "traffic": 5000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Borsa günü yükselişle tamamladı",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/borsa-gunu-yukselisle-tamamladi-7712075",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "BIST 100 endeksi 10.984,82 puandan başladı",
+              "url": "https://www.trthaber.com/haber/ekonomi/bist-100-endeksi-1098482-puandan-basladi-964985.html",
+              "source": "TRT Haber"
+            }
+          ]
+        },
+        {
+          "title": "rob run",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "How to Fix ROB RUN Getting Player Data Stuck Error",
+              "url": "https://powerupgaming.co.uk/2026/11/30/how-to-fix-rob-run-getting-player-data-stuck-error/",
+              "source": "powerupgaming.co.uk"
+            },
+            {
+              "title": "Rob Run Skill Tree Guide: How the Shipments Tree Works",
+              "url": "https://games.gg/rob-run/guides/rob-run-skill-tree/",
+              "source": "games.gg"
+            }
+          ]
+        },
+        {
+          "title": "yeraltı 25 bölüm izle",
+          "traffic": 100,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Yeraltı - 25. Bölüm 1. Fragmanı",
+              "url": "https://www.nowtv.com.tr/Yeralti/fragman/25-Bolum-1-Fragman",
+              "source": "NOW"
+            },
+            {
+              "title": "Yeraltı... BOZO, HAYDAR ALİ İLE İLGİLİ GERÇEĞİ ÖĞRENECEK Mİ?",
+              "url": "https://www.magazinkolik.com/yeralti-bozo-haydar-ali-ile-ilgili-gercegi-ogrenecek-mi-112488h.htm",
+              "source": "Magazin Kolik"
+            }
+          ]
+        },
+        {
+          "title": "ergo",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+              "url": "https://www.aboutamazon.com/amazon-ergo",
+              "source": "About Amazon"
+            },
+            {
+              "title": "AWS Fills AI Chip Gap with Trainium3SR",
+              "url": "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr",
+              "source": "Data Center Knowledge"
+            }
+          ]
+        },
+        {
+          "title": "silivri hava durumu",
+          "traffic": 1000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "İstanbul&apos;un iki ilçesinde kar etkili oldu",
+              "url": "https://www.sozcu.com.tr/istanbulun-iki-ilcesinde-kar-etkili-oldu-p385999",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "İstanbul&apos;da Silivri ve Çatalca&apos;da kar yağışı etkili oldu",
+              "url": "https://www.trthaber.com/haber/turkiye/istanbulda-silivri-ve-catalcada-kar-yagisi-etkili-oldu-965098.html",
+              "source": "TRT Haber"
+            }
+          ]
+        },
+        {
+          "title": "konya hava durumu",
+          "traffic": 2000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Antalya-Konya karayolunda kar yağışı başladı, ekipler seferber oldu Kar kalınlığı 5 santimetreye ulaştı",
+              "url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-konya-karayolunda-kar-yagisi-basladi-ekipler-seferber-oldu-kar-kalinligi-5-119538319",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Havalar soğudu, kimisi soğuktan korunmayı seçiyor, kimisi şıklığı İhlas Haber Ajansı",
+              "url": "https://www.iha.com.tr/konya-haberleri/havalar-sogudu-kimisi-soguktan-korunmayi-seciyor-kimisi-sikligi-524540047",
+              "source": "İhlas Haber Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "john wick",
+          "traffic": 100,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Keanu Reeves’ $1.7 Billion Action Franchise Officially Finds New Home",
+              "url": "https://collider.com/keanu-reeves-john-wick-franchise-streaming-peacock-december-2026/",
+              "source": "Collider"
+            },
+            {
+              "title": "It Will Be Easy to Binge-Watch Keanu Reeves&apos; $1B Action Fable Franchise for Free in December",
+              "url": "https://comicbook.com/movies/news/it-will-be-easy-to-binge-watch-keanu-reeves-1b-action-fable-franchise-for-free-in-december/",
+              "source": "ComicBook.com"
+            }
+          ]
+        },
+        {
+          "title": "konya valiliği",
+          "traffic": 2000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "2 ilde eğitime kar engeli",
+              "url": "https://www.trthaber.com/haber/turkiye/2-ilde-egitime-kar-engeli-965089.html",
+              "source": "TRT Haber"
+            },
+            {
+              "title": "Bazı il ve ilçelerde eğitime kar engeli",
+              "url": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4144582",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
