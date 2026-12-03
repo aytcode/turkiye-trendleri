@@ -13,8 +13,8 @@
   "end": "2026-12-06",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-01T23:40:16.696Z",
-  "snapshotDays": 2,
+  "generatedAt": "2026-12-03T04:48:34.109Z",
+  "snapshotDays": 3,
   "activeSources": [
     "google",
     "wikipedia"
@@ -222,6 +222,42 @@
           "score": 1000
         },
         {
+          "title": "spurs - raptors",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Victor Wembanyama News: Drops 34 points in win",
+              "url": "https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-drops-34-points-in-win-542197",
+              "source": "RotoWire"
+            },
+            {
+              "title": "Wemby & Harper each score 30+ in Spurs win",
+              "url": "https://www.nba.com/watch/video/wemby-harper-each-score-30-in-spurs-win?plsrc=nba&collection=must-watch-videos",
+              "source": "NBA.com"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "gaziantep hava durumu",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Gaziantep’e lapa lapa kar geliyor!",
+              "url": "https://www.gaziantepolusum.com/haber/29256168/gaziantepe-lapa-lapa-kar-geliyor",
+              "source": "Gaziantep Oluşum Gazetesi"
+            },
+            {
+              "title": "Gaziantep&apos;e Kar Ne Zaman Yağacak? Meteoroloji&apos;ye Göre Gaziantep Kar Tahminleri",
+              "url": "https://onedio.com/haber/gaziantep-e-kar-ne-zaman-yagacak-meteoroloji-ye-gore-gaziantep-kar-tahminleri-1399408",
+              "source": "Onedio"
+            }
+          ],
+          "score": 1000
+        },
+        {
           "title": "heyelan",
           "traffic": 500,
           "days": 1,
@@ -366,6 +402,78 @@
           "score": 200
         },
         {
+          "title": "santos - botafogo",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Santos 4 x 0 Botafogo | Campeonato Brasileiro: melhores momentos",
+              "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
+              "source": "ge"
+            },
+            {
+              "title": "O Rubro-Negro recebeu o troféu nesta quarta-feira (2), no Maracanã, após empatar por 0 a 0 com a Chapecoense, pela última rodada da competição. O atacante Bruno Henrique foi o responsável por erguer a taça e celebrar o décimo título brasileiro da histó",
+              "url": "https://www.instagram.com/reel/DgeKNgmyl21/",
+              "source": "Instagram"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "motorine zam",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Benzin ve motorine ÖTV zammı yapıldı",
+              "url": "https://www.log.com.tr/benzin-ve-motorine-otv-zammi-yapildi/",
+              "source": "Teknoloji haberleri - LOG"
+            },
+            {
+              "title": "Akaryakıta indirim geliyor: Tabelalar değişecek",
+              "url": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tabelalar-degisecek-p386021",
+              "source": "Sözcü Gazetesi"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "urfa hava durumu",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Şanlıurfa Hava Durumu! 02 Aralık Çarşamba Şanlıurfa hava durumu nasıl? - Mynet Yaşam",
+              "url": "https://www.mynet.com/haber/sanliurfa-hava-durumu-02-aralik-carsamba-sanliurfa-hava-durumu-nasil-110107323474",
+              "source": "Mynet"
+            },
+            {
+              "title": "Şanlıurfa Hava Durumu 27 Kasım Cuma - Bugün Hava Nasıl?",
+              "url": "https://www.urfadegisim.com.tr/sanliurfa-hava-durumu-27-kasim-cuma-bugun-hava-nasil/170687",
+              "source": "Urfa Değişim"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "mardin hava durumu",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Mardin’de yağış başladı! Hafta boyunca sürecek, sıcaklık 1 dereceye kadar düşecek",
+              "url": "https://www.mardingzt.com/mardinde-yagis-basladi-hafta-boyunca-surecek-sicaklik-1-dereceye-kadar-dusecek/",
+              "source": "Mardin GZT"
+            },
+            {
+              "title": "Mardin okullar tatil mi, son dakika 2 Aralık Çarşamba Mardin&apos;de okullar yok mu, Mardin Valiliği kar tatili duyurusu geldi mi?",
+              "url": "https://www.haberler.com/haber/mardin-okullar-tatil-mi-son-dakika-2-aralik-20480709-haberi/",
+              "source": "Haberler"
+            }
+          ],
+          "score": 200
+        },
+        {
           "title": "gs fb",
           "traffic": 100,
           "days": 1,
@@ -418,27 +526,9 @@
             }
           ],
           "score": 100
-        },
-        {
-          "title": "john wick",
-          "traffic": 100,
-          "days": 1,
-          "news": [
-            {
-              "title": "Keanu Reeves’ $1.7 Billion Action Franchise Officially Finds New Home",
-              "url": "https://collider.com/keanu-reeves-john-wick-franchise-streaming-peacock-december-2026/",
-              "source": "Collider"
-            },
-            {
-              "title": "It Will Be Easy to Binge-Watch Keanu Reeves&apos; $1B Action Fable Franchise for Free in December",
-              "url": "https://comicbook.com/movies/news/it-will-be-easy-to-binge-watch-keanu-reeves-1b-action-fable-franchise-for-free-in-december/",
-              "source": "ComicBook.com"
-            }
-          ],
-          "score": 100
         }
       ],
-      "total": 20
+      "total": 30
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -448,211 +538,223 @@
       "status": "ok",
       "items": [
         {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 39623,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 39623
+        },
+        {
+          "title": "Michael Caine",
+          "article": "Michael_Caine",
+          "views": 22977,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Michael_Caine",
+          "score": 22977
+        },
+        {
           "title": "Cengiz Topel",
           "article": "Cengiz_Topel",
-          "views": 14120,
-          "days": 1,
+          "views": 22469,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Cengiz_Topel",
-          "score": 14120
+          "score": 22469
+        },
+        {
+          "title": "Mike Tyson",
+          "article": "Mike_Tyson",
+          "views": 18196,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Mike_Tyson",
+          "score": 18196
+        },
+        {
+          "title": "Warren Buffett",
+          "article": "Warren_Buffett",
+          "views": 17188,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Warren_Buffett",
+          "score": 17188
+        },
+        {
+          "title": "Gökmen Çiçek",
+          "article": "Gökmen_Çiçek",
+          "views": 13763,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6kmen_%C3%87i%C3%A7ek",
+          "score": 13763
         },
         {
           "title": "Ekrem İmamoğlu",
           "article": "Ekrem_İmamoğlu",
-          "views": 5045,
-          "days": 1,
+          "views": 12169,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu",
-          "score": 5045
-        },
-        {
-          "title": "Dušan Vlahović",
-          "article": "Dušan_Vlahović",
-          "views": 4851,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87",
-          "score": 4851
+          "score": 12169
         },
         {
           "title": "Mahinur Özdemir Göktaş",
           "article": "Mahinur_Özdemir_Göktaş",
-          "views": 4822,
-          "days": 1,
+          "views": 9898,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F",
-          "score": 4822
-        },
-        {
-          "title": "Agit Kabayel",
-          "article": "Agit_Kabayel",
-          "views": 4473,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Agit_Kabayel",
-          "score": 4473
-        },
-        {
-          "title": "Justin.tv",
-          "article": "Justin.tv",
-          "views": 3732,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Justin.tv",
-          "score": 3732
+          "score": 9898
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 3637,
-          "days": 1,
+          "views": 9751,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 3637
+          "score": 9751
         },
         {
-          "title": "Beşiktaş-Galatasaray derbisi",
-          "article": "Beşiktaş-Galatasaray_derbisi",
-          "views": 3604,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F-Galatasaray_derbisi",
-          "score": 3604
+          "title": "Rum Mehmed Paşa",
+          "article": "Rum_Mehmed_Paşa",
+          "views": 8963,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Rum_Mehmed_Pa%C5%9Fa",
+          "score": 8963
         },
         {
-          "title": "Brüksel Vrije Üniversitesi",
-          "article": "Brüksel_Vrije_Üniversitesi",
-          "views": 3166,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Br%C3%BCksel_Vrije_%C3%9Cniversitesi",
-          "score": 3166
-        },
-        {
-          "title": "Oğuzhan Çakır",
-          "article": "Oğuzhan_Çakır",
-          "views": 3125,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/O%C4%9Fuzhan_%C3%87ak%C4%B1r",
-          "score": 3125
-        },
-        {
-          "title": "İrfan Saraloğlu",
-          "article": "İrfan_Saraloğlu",
-          "views": 2789,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/%C4%B0rfan_Saralo%C4%9Flu",
-          "score": 2789
-        },
-        {
-          "title": "BeIN Media Group",
-          "article": "BeIN_Media_Group",
-          "views": 2400,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/BeIN_Media_Group",
-          "score": 2400
-        },
-        {
-          "title": "Pedro Sánchez",
-          "article": "Pedro_Sánchez",
-          "views": 2393,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
-          "score": 2393
-        },
-        {
-          "title": "Sera Kadıgil",
-          "article": "Sera_Kadıgil",
-          "views": 2377,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil",
-          "score": 2377
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 7855,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 7855
         },
         {
           "title": "Recep Tayyip Erdoğan",
           "article": "Recep_Tayyip_Erdoğan",
-          "views": 2261,
-          "days": 1,
+          "views": 7752,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 2261
+          "score": 7752
         },
         {
-          "title": "2026 İspanya genel seçimleri",
-          "article": "2026_İspanya_genel_seçimleri",
-          "views": 2228,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/2026_%C4%B0spanya_genel_se%C3%A7imleri",
-          "score": 2228
+          "title": "Dušan Vlahović",
+          "article": "Dušan_Vlahović",
+          "views": 7651,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87",
+          "score": 7651
         },
         {
-          "title": "Ekrem İmamoğlu'nun tutuklanması",
-          "article": "Ekrem_İmamoğlu'nun_tutuklanması",
-          "views": 2137,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu'nun_tutuklanmas%C4%B1",
-          "score": 2137
+          "title": "Agit Kabayel",
+          "article": "Agit_Kabayel",
+          "views": 7456,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Agit_Kabayel",
+          "score": 7456
         },
         {
-          "title": "Fatma Betül Sayan Kaya",
-          "article": "Fatma_Betül_Sayan_Kaya",
-          "views": 2088,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
-          "score": 2088
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 7024,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 7024
         },
         {
-          "title": "Kaya Çilingiroğlu",
-          "article": "Kaya_Çilingiroğlu",
-          "views": 2058,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Kaya_%C3%87ilingiro%C4%9Flu",
-          "score": 2058
-        },
-        {
-          "title": "Lâl Denizli",
-          "article": "Lâl_Denizli",
-          "views": 2029,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/L%C3%A2l_Denizli",
-          "score": 2029
-        },
-        {
-          "title": "Karpuz Kabuğundan Gemiler Yapmak",
-          "article": "Karpuz_Kabuğundan_Gemiler_Yapmak",
-          "views": 1997,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Karpuz_Kabu%C4%9Fundan_Gemiler_Yapmak",
-          "score": 1997
-        },
-        {
-          "title": "Süper Lig şampiyonları listesi",
-          "article": "Süper_Lig_şampiyonları_listesi",
-          "views": 1951,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/S%C3%BCper_Lig_%C5%9Fampiyonlar%C4%B1_listesi",
-          "score": 1951
+          "title": "Ece Üner",
+          "article": "Ece_Üner",
+          "views": 6195,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Ece_%C3%9Cner",
+          "score": 6195
         },
         {
           "title": "Gülse Birsel",
           "article": "Gülse_Birsel",
-          "views": 1927,
-          "days": 1,
+          "views": 6115,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
-          "score": 1927
+          "score": 6115
         },
         {
-          "title": "Ahmet Uluçay",
-          "article": "Ahmet_Uluçay",
-          "views": 1908,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Ahmet_Ulu%C3%A7ay",
-          "score": 1908
+          "title": "İrfan Saraloğlu",
+          "article": "İrfan_Saraloğlu",
+          "views": 6028,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/%C4%B0rfan_Saralo%C4%9Flu",
+          "score": 6028
         },
         {
-          "title": "Peker Açıkalın",
-          "article": "Peker_Açıkalın",
-          "views": 1905,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Peker_A%C3%A7%C4%B1kal%C4%B1n",
-          "score": 1905
+          "title": "Fatma Betül Sayan Kaya",
+          "article": "Fatma_Betül_Sayan_Kaya",
+          "views": 5976,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
+          "score": 5976
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
+          "views": 5864,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
+          "score": 5864
+        },
+        {
+          "title": "Brüksel Vrije Üniversitesi",
+          "article": "Brüksel_Vrije_Üniversitesi",
+          "views": 5764,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Br%C3%BCksel_Vrije_%C3%9Cniversitesi",
+          "score": 5764
+        },
+        {
+          "title": "Osmanlı padişahları listesi",
+          "article": "Osmanlı_padişahları_listesi",
+          "views": 5566,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
+          "score": 5566
+        },
+        {
+          "title": "Eşekle zoofili",
+          "article": "Eşekle_zoofili",
+          "views": 5555,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/E%C5%9Fekle_zoofili",
+          "score": 5555
+        },
+        {
+          "title": "Sera Kadıgil",
+          "article": "Sera_Kadıgil",
+          "views": 5262,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil",
+          "score": 5262
+        },
+        {
+          "title": "Ferdi Akarnur",
+          "article": "Ferdi_Akarnur",
+          "views": 5204,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Ferdi_Akarnur",
+          "score": 5204
         }
       ],
-      "coveredDays": 1,
+      "coveredDays": 3,
       "total": 50
     }
   },
   "overall": [
+    {
+      "title": "warren buffett",
+      "platforms": [
+        "google",
+        "wikipedia"
+      ],
+      "parts": {
+        "google": 80,
+        "wikipedia": 87
+      },
+      "total": 167
+    },
     {
       "title": "doviz",
       "platforms": [
@@ -664,7 +766,7 @@
       "total": 100
     },
     {
-      "title": "Cengiz Topel",
+      "title": "Susuz Yaz",
       "platforms": [
         "wikipedia"
       ],
@@ -684,7 +786,7 @@
       "total": 97
     },
     {
-      "title": "Ekrem İmamoğlu",
+      "title": "Michael Caine",
       "platforms": [
         "wikipedia"
       ],
@@ -704,7 +806,7 @@
       "total": 93
     },
     {
-      "title": "Dušan Vlahović",
+      "title": "Cengiz Topel",
       "platforms": [
         "wikipedia"
       ],
@@ -724,7 +826,7 @@
       "total": 90
     },
     {
-      "title": "Mahinur Özdemir Göktaş",
+      "title": "Mike Tyson",
       "platforms": [
         "wikipedia"
       ],
@@ -744,16 +846,6 @@
       "total": 87
     },
     {
-      "title": "Agit Kabayel",
-      "platforms": [
-        "wikipedia"
-      ],
-      "parts": {
-        "wikipedia": 87
-      },
-      "total": 87
-    },
-    {
       "title": "aktüel ürünler",
       "platforms": [
         "google"
@@ -764,7 +856,7 @@
       "total": 83
     },
     {
-      "title": "Justin.tv",
+      "title": "Gökmen Çiçek",
       "platforms": [
         "wikipedia"
       ],
@@ -774,17 +866,7 @@
       "total": 83
     },
     {
-      "title": "warren buffett",
-      "platforms": [
-        "google"
-      ],
-      "parts": {
-        "google": 80
-      },
-      "total": 80
-    },
-    {
-      "title": "Bir sonraki Türkiye genel seçimleri",
+      "title": "Ekrem İmamoğlu",
       "platforms": [
         "wikipedia"
       ],
@@ -804,7 +886,7 @@
       "total": 77
     },
     {
-      "title": "Beşiktaş-Galatasaray derbisi",
+      "title": "Mahinur Özdemir Göktaş",
       "platforms": [
         "wikipedia"
       ],
@@ -814,7 +896,7 @@
       "total": 77
     },
     {
-      "title": "heyelan",
+      "title": "spurs - raptors",
       "platforms": [
         "google"
       ],
@@ -824,7 +906,7 @@
       "total": 73
     },
     {
-      "title": "Brüksel Vrije Üniversitesi",
+      "title": "Bir sonraki Türkiye genel seçimleri",
       "platforms": [
         "wikipedia"
       ],
@@ -834,7 +916,7 @@
       "total": 73
     },
     {
-      "title": "turizm",
+      "title": "gaziantep hava durumu",
       "platforms": [
         "google"
       ],
@@ -844,7 +926,7 @@
       "total": 70
     },
     {
-      "title": "Oğuzhan Çakır",
+      "title": "Rum Mehmed Paşa",
       "platforms": [
         "wikipedia"
       ],
@@ -852,6 +934,16 @@
         "wikipedia": 70
       },
       "total": 70
+    },
+    {
+      "title": "heyelan",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 67
+      },
+      "total": 67
     }
   ]
 }

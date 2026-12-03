@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-03",
+  "collectedAt": "2026-12-03T04:48:34.109Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "iett",
+          "traffic": 100,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Mecidiyeköy&apos;de İETT otobüsü ile otomobil çarpıştı: 11 yaralı",
+              "url": "https://www.trthaber.com/haber/turkiye/mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti-11-yarali-965234.html",
+              "source": "TRT Haber"
+            },
+            {
+              "title": "Şişli&apos;de otomobil ile özel halk otobüsünün çarpıştığı kazada 11 kişi yaralandı",
+              "url": "https://www.aa.com.tr/tr/gundem/sislide-otomobil-ile-ozel-halk-otobusunun-carpistigi-kazada-11-kisi-yaralandi/4145768",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "santos - botafogo",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Santos 4 x 0 Botafogo | Campeonato Brasileiro: melhores momentos",
+              "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
+              "source": "ge"
+            },
+            {
+              "title": "O Rubro-Negro recebeu o troféu nesta quarta-feira (2), no Maracanã, após empatar por 0 a 0 com a Chapecoense, pela última rodada da competição. O atacante Bruno Henrique foi o responsável por erguer a taça e celebrar o décimo título brasileiro da histó",
+              "url": "https://www.instagram.com/reel/DgeKNgmyl21/",
+              "source": "Instagram"
+            }
+          ]
+        },
+        {
+          "title": "motorine zam",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Benzin ve motorine ÖTV zammı yapıldı",
+              "url": "https://www.log.com.tr/benzin-ve-motorine-otv-zammi-yapildi/",
+              "source": "Teknoloji haberleri - LOG"
+            },
+            {
+              "title": "Akaryakıta indirim geliyor: Tabelalar değişecek",
+              "url": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tabelalar-degisecek-p386021",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "urfa hava durumu",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Şanlıurfa Hava Durumu! 02 Aralık Çarşamba Şanlıurfa hava durumu nasıl? - Mynet Yaşam",
+              "url": "https://www.mynet.com/haber/sanliurfa-hava-durumu-02-aralik-carsamba-sanliurfa-hava-durumu-nasil-110107323474",
+              "source": "Mynet"
+            },
+            {
+              "title": "Şanlıurfa Hava Durumu 27 Kasım Cuma - Bugün Hava Nasıl?",
+              "url": "https://www.urfadegisim.com.tr/sanliurfa-hava-durumu-27-kasim-cuma-bugun-hava-nasil/170687",
+              "source": "Urfa Değişim"
+            }
+          ]
+        },
+        {
+          "title": "spurs - raptors",
+          "traffic": 1000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Victor Wembanyama News: Drops 34 points in win",
+              "url": "https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-drops-34-points-in-win-542197",
+              "source": "RotoWire"
+            },
+            {
+              "title": "Wemby & Harper each score 30+ in Spurs win",
+              "url": "https://www.nba.com/watch/video/wemby-harper-each-score-30-in-spurs-win?plsrc=nba&collection=must-watch-videos",
+              "source": "NBA.com"
+            }
+          ]
+        },
+        {
+          "title": "kırşehir hava durumu",
+          "traffic": 100,
+          "rank": 6,
+          "news": [
+            {
+              "title": "3 Aralık Perşembe Günü Kırşehir’de Hava Durumu",
+              "url": "https://www.kirsehircigdem.com/3-aralik-persembe-gunu-kirsehirde-hava-durumu-1",
+              "source": "Kırşehir Çiğdem"
+            },
+            {
+              "title": "Kırşehir Hava Durumu 2 Aralık 2026 | Kırşehir 5 Günlük Hava Tahmini",
+              "url": "https://www.sabirgazetesi.com/kirsehir-hava-durumu-2-aralik-2026",
+              "source": "Sabır Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "mardin hava durumu",
+          "traffic": 200,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Mardin’de yağış başladı! Hafta boyunca sürecek, sıcaklık 1 dereceye kadar düşecek",
+              "url": "https://www.mardingzt.com/mardinde-yagis-basladi-hafta-boyunca-surecek-sicaklik-1-dereceye-kadar-dusecek/",
+              "source": "Mardin GZT"
+            },
+            {
+              "title": "Mardin okullar tatil mi, son dakika 2 Aralık Çarşamba Mardin&apos;de okullar yok mu, Mardin Valiliği kar tatili duyurusu geldi mi?",
+              "url": "https://www.haberler.com/haber/mardin-okullar-tatil-mi-son-dakika-2-aralik-20480709-haberi/",
+              "source": "Haberler"
+            }
+          ]
+        },
+        {
+          "title": "gaziantep hava durumu",
+          "traffic": 1000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Gaziantep’e lapa lapa kar geliyor!",
+              "url": "https://www.gaziantepolusum.com/haber/29256168/gaziantepe-lapa-lapa-kar-geliyor",
+              "source": "Gaziantep Oluşum Gazetesi"
+            },
+            {
+              "title": "Gaziantep&apos;e Kar Ne Zaman Yağacak? Meteoroloji&apos;ye Göre Gaziantep Kar Tahminleri",
+              "url": "https://onedio.com/haber/gaziantep-e-kar-ne-zaman-yagacak-meteoroloji-ye-gore-gaziantep-kar-tahminleri-1399408",
+              "source": "Onedio"
+            }
+          ]
+        },
+        {
+          "title": "kastamonu",
+          "traffic": 100,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Kastamonu&apos;da kar nedeniyle 88 köy yolu ulaşıma kapandı",
+              "url": "https://yerel-haberler.haberturk.com/kastamonu-haberleri/kastamonuda-kar-nedeniyle-88-koy-yolu-ulasima-kapandi-119539032",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Kastamonu&apos;da ormanlarda sonbahar ve kış aynı anda yaşanıyor",
+              "url": "https://www.hurriyet.com.tr/yerel-haberler/kastamonu/kastamonuda-ormanlarda-sonbahar-ve-kis-ayni-an-43398469",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "istanbul okullar tatil mi",
+          "traffic": 100,
+          "rank": 10,
+          "news": [
+            {
+              "title": "İstanbul’da yarın okullar tatil mi? 3 Aralık Perşembe İstanbul’da okul var mı, yok mu?",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yarin-okullar-tatil-mi-3-aralik-persembe-istanbul-da-okul-var-mi-yok-mu-2561437",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Bugün okullar tatil mi (İstanbul)? 2 Aralık 2026 Çarşamba okullar tatil mi?",
+              "url": "https://www.ekonomim.com/egitim/bugun-okullar-tatil-mi-istanbul-2-aralik-2026-carsamba-okullar-tatil-mi-haberi-934743",
+              "source": "Ekonomim"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

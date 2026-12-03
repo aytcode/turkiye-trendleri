@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | doviz | 1 |
-| 2 | Cengiz Topel | 1 |
-| 3 | tod | 1 |
-| 4 | Ekrem İmamoğlu | 1 |
-| 5 | bugün ne maçı var | 1 |
-| 6 | Dušan Vlahović | 1 |
-| 7 | konya hava durumu | 1 |
-| 8 | Mahinur Özdemir Göktaş | 1 |
-| 9 | konya valiliği | 1 |
-| 10 | Agit Kabayel | 1 |
+| 1 | warren buffett | 2 |
+| 2 | doviz | 1 |
+| 3 | Susuz Yaz | 1 |
+| 4 | tod | 1 |
+| 5 | Michael Caine | 1 |
+| 6 | bugün ne maçı var | 1 |
+| 7 | Cengiz Topel | 1 |
+| 8 | konya hava durumu | 1 |
+| 9 | Mike Tyson | 1 |
+| 10 | konya valiliği | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
