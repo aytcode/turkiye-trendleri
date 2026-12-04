@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-04T05:50:40.642Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "ağrı hava durumu",
+          "traffic": 200,
+          "rank": 1,
+          "news": []
+        },
+        {
+          "title": "şef",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Michelin Rehberi’nde İlk Kez Verildi: Yılın Açılışı Ödülü",
+              "url": "https://www.lezzet.com.tr/lezzetten-haberler/michelin-rehberinde-ilk-kez-verildi-yilin-acilisi-odulu",
+              "source": "Lezzet.com.tr"
+            },
+            {
+              "title": "Michelin Sommelier Ödülü 2027 Kimin Oldu?",
+              "url": "https://www.lezzet.com.tr/lezzetten-haberler/michelin-sommelier-odulu-2027-kimin-oldu",
+              "source": "Lezzet.com.tr"
+            }
+          ]
+        },
+        {
+          "title": "cafer mahiroğlu",
+          "traffic": 2000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Ebru Baki, Seda Selek ve Gözde Şeker&apos;in ifadeleri ortaya çıktı",
+              "url": "https://www.sozcu.com.tr/ebru-baki-nin-ifadesi-ortaya-cikti-p386511",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Spikerler Gözde Şeker ve Seda Selek ifade verdi",
+              "url": "https://www.hurriyet.com.tr/video/spikerler-gozde-seker-ve-seda-selek-ifade-verdi-43400815",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "necmi alaca thy",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "THY’yi eleştirdiği için tutuklanan Foldibil’dan mektup var",
+              "url": "https://www.airporthaber2.com/havacilik-haberleri/thyyi-elestirdigi-icin-tutuklanan-foldibildan-mektup-var.html",
+              "source": "AirportHaber"
+            },
+            {
+              "title": "THY’nin ücret politikasını &apos;Gibi&apos; videosuyla eleştiren eski kabin memuru 25 gündür tutuklu",
+              "url": "https://t24.com.tr/gundem/thynin-ucret-politikasini-gibi-videosuyla-elestiren-eski-kabin-memuru-25-gundur-tutuklu,1362294",
+              "source": "T24"
+            }
+          ]
+        },
+        {
+          "title": "shaquille o neal",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Shaquille O’Neal Says Weight Loss Has Made Him Harder to Recognize (Exclusive)",
+              "url": "https://people.com/shaquille-oneal-says-people-arent-recognizing-him-been-getting-sexy-can-you-hide-shaq-exclusive-12295470",
+              "source": "People.com"
+            },
+            {
+              "title": "ABC Expands Shaq Show With Hulu and Disney Plus Streaming",
+              "url": "https://peradaban.id/en/abc-shaq-show-streaming",
+              "source": "Peradaban.id"
+            }
+          ]
+        },
+        {
+          "title": "mardin hava durumu",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Mardin Hava Durumu! 04 Aralık Cuma Mardin hava durumu nasıl? - Mynet Yaşam",
+              "url": "https://www.mynet.com/haber/mardin-hava-durumu-04-aralik-cuma-mardin-hava-durumu-nasil-110107323682",
+              "source": "Mynet"
+            },
+            {
+              "title": "Mardin okullar tatil mi, son dakika 2 Aralık Çarşamba Mardin&apos;de okullar yok mu, Mardin Valiliği kar tatili duyurusu geldi mi?",
+              "url": "https://www.haberler.com/haber/mardin-okullar-tatil-mi-son-dakika-2-aralik-20480709-haberi/",
+              "source": "Haberler"
+            }
+          ]
+        },
+        {
+          "title": "türkiye varlık fonu",
+          "traffic": 100,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Bakan Kacır: 2027 Togg’da yeniliklerin yılı olacak",
+              "url": "https://www.hurriyet.com.tr/gundem/bakan-kacir-2027-toggda-yeniliklerin-yili-olacak-43400607",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Togg hisselerinin TVF&apos;ye devir süreci tamamlandı",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/togg-hisselerinin-tvfye-devir-sureci-tamamlandi-7713723",
+              "source": "Uzmanpara"
+            }
+          ]
+        },
+        {
+          "title": "trail blazers - jazz",
+          "traffic": 200,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Jazz Develop Young Core Ahead of Portland Road Matchup",
+              "url": "https://cwibc.co.id/en/jazz-young-core-portland-matchup",
+              "source": "cwibc.co.id"
+            },
+            {
+              "title": "Jazz Trail Blazers Basketball",
+              "url": "https://www.corsicanadailysun.com/sports/national_sports/jazz-trail-blazers-basketball/image_01c87d47-518b-582f-adcf-4b8d238e568d.html",
+              "source": "Corsicana Daily Sun"
+            }
+          ]
+        },
+        {
+          "title": "hull city afc",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Bournemouth hòa Brighton, đứng ngoài nhóm bốn đội dẫn đầu",
+              "url": "https://twaslnews1.twaslnews.com/8719652/",
+              "source": "شبكة تواصل الإخبارية"
+            },
+            {
+              "title": "پخش زنده بورنموث - برایتون: ترکیب اصلی",
+              "url": "https://www.vietnam.vn/fa/truc-tieptruc-tiep-bournemouth-vs-brighton-doi-hinh-xuat-phat",
+              "source": "Vietnam.vn"
+            }
+          ]
+        },
+        {
+          "title": "elektrikli otomobil",
+          "traffic": 200,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Kasım ayında Türkiye’de en çok satılan otomobiller",
+              "url": "https://www.aa.com.tr/tr/info/infografik/55181",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "title": "Kampanya da yetmedi",
+              "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/kampanya-da-yetmedi_ID102298211/",
+              "source": "Bigpara"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

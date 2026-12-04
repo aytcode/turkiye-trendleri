@@ -42,8 +42,8 @@
 | 6 | bugün ne maçı var | 1 |
 | 7 | Cengiz Topel | 1 |
 | 8 | konya hava durumu | 1 |
-| 9 | Mike Tyson | 1 |
-| 10 | konya valiliği | 1 |
+| 9 | konya valiliği | 1 |
+| 10 | Mike Tyson | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
