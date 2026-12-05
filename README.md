@@ -35,14 +35,14 @@
 | # | Konu | Platform sayısı |
 |---:|---|---:|
 | 1 | warren buffett | 2 |
-| 2 | doviz | 1 |
+| 2 | emeklilik | 1 |
 | 3 | Susuz Yaz | 1 |
-| 4 | tod | 1 |
+| 4 | doviz | 1 |
 | 5 | Michael Caine | 1 |
-| 6 | bugün ne maçı var | 1 |
+| 6 | tod | 1 |
 | 7 | Cengiz Topel | 1 |
-| 8 | konya hava durumu | 1 |
-| 9 | konya valiliği | 1 |
+| 8 | bugün ne maçı var | 1 |
+| 9 | konya hava durumu | 1 |
 | 10 | Mike Tyson | 1 |
 <!-- SON-RAPOR:BITIR -->
 

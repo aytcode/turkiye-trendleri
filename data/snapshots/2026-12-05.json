@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-05",
+  "collectedAt": "2026-12-05T14:09:46.238Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "emeklilik",
+          "traffic": 10000,
+          "rank": 1,
+          "news": [
+            {
+              "title": "KADEMELİ EMEKLİLİK 2026 SON HABERLER | Erken emeklilik tablosu belli oldu mu, kademeli emeklilik çıkacak mı?",
+              "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-kademeli-emeklilik-2026-son-haberler-erken-emeklilik-tablosu-belli-oldu-mu-kademeli-emeklilik-cikacak-mi_ID102299105/",
+              "source": "Bigpara"
+            },
+            {
+              "title": "KADEMELİ EMEKLİLİK ŞARTLARI 2026 | Kademeli emeklilik ne zaman çıkacak, Meclis&apos;e geldi mi, hangi yılları ve kimleri kapsayacak, erken emeklilik şartları neler?",
+              "url": "https://www.haberturk.com/bilgi/foto/kademeli-emeklilikte-yeni-gelisme-2000-2008-arasi-sigorta-girisi-olanlar-dikkat-erken-emeklilik-meclis-e-sunuldu-mu-3931596/7",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "ahmed spor",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Deniz Undav ortalığı karıştırdı: Amed yolu açıldıkça açılıyor",
+              "url": "https://www.fotospor.com.tr/spor-toto-super-lig/deniz-undav-ortaligi-karistirdi-amed-yolu-acildikca-aciliyor-718417",
+              "source": "Fotospor"
+            },
+            {
+              "title": "Roma, VfB Stuttgart&apos;ın Alman yıldızı için yeniden harekete geçebilir",
+              "url": "https://www.goal.com/tr/haber/reddettigi-transfer-alti-ay-sonra-gerceklesebilir-mi-roma-vfb-stuttgart-in-alman-yildiziyla-yeniden-ilgileniyor/blte9d593afe2b6fbb6",
+              "source": "Goal.com"
+            }
+          ]
+        },
+        {
+          "title": "amd",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "AMD Is Working on Its Own DLSS 5-Like Neural Rendering Technology",
+              "url": "https://www.extremetech.com/computing/amd-is-working-on-its-own-dlss-5-like-neural-rendering-technology",
+              "source": "ExtremeTech"
+            },
+            {
+              "title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
+              "url": "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
+              "source": "TechPowerUp"
+            }
+          ]
+        },
+        {
+          "title": "islamdine halifa",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Bursaspor Lyon&apos;un eski futbolcusunu transfer ediyor! Süper Lig yolunda ses getirecek imza",
+              "url": "https://www.ntvspor.net/futbol/galeri-bursaspor-lyonun-eski-futbolcusunu-transfer-ediyor-super-lig-yolunda-ses-getirecek-imza-434211",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Bursaspor Islamdine Halifa gündemde: Islamdine Halifa Bursaspor&apos;a transfer olacak mı? | Futbol Haberleri",
+              "url": "https://www.gzt.com/spor/bursaspor-islamdine-halifa-gundemde-islamdine-halifa-bursaspora-transfer-olacak-mi-4286354",
+              "source": "GZT"
+            }
+          ]
+        },
+        {
+          "title": "volkan aydın",
+          "traffic": 500,
+          "rank": 5,
+          "news": [
+            {
+              "title": "SON DAKİKA | Eski milli basketbolcu Volkan Aydın&apos;ın eşi Yasemin Aydın kazada can verdi | Son dakika haberleri",
+              "url": "https://www.haberturk.com/gundem/son-dakika-eski-milli-basketbolcu-volkan-aydin-in-esi-yasemin-aydin-kazada-can-verdi-3932582",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Antalya&apos;da eski milli basketbolcunun eşi kazada hayatını kaybetti",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/antalya-da-eski-milli-basketbolcunun-esi-kazada-hayatini-kaybetti-2562185",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "nikos dendias",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Mehmet Ali Güller yazdı : Bayraktar’ın F-35 itirazı",
+              "url": "https://www.cumhuriyet.com.tr/yazarlar/mehmet-ali-guller/bayraktar-in-f-35-itirazi-2562090",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "MSB: ABD ile Görüşmeler Olumlu ve Yapıcı Geçti",
+              "url": "https://www.savunmasanayist.com/msb-abd-ile-gorusmeler-olumlu-ve-yapici-gecti/",
+              "source": "SavunmaSanayiST"
+            }
+          ]
+        },
+        {
+          "title": "ianis hagi",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Beşiktaş, Süper Lig&apos;de yarın Samsunspor&apos;u ağırlayacak",
+              "url": "https://aa.com.tr/tr/spor/besiktas-super-ligde-yarin-samsunsporu-agirlayacak/4148590",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "title": "Samsunspor, İstanbul&apos;a 3 puan parolasıyla uçtu",
+              "url": "https://yerel-haberler.haberturk.com/samsun-haberleri/samsunspor-istanbula-3-puan-parolasiyla-uctu-119542523",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "chelsea",
+          "traffic": 2000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Chelsea v Liverpool: Premier League – live",
+              "url": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Get your new Blood Red newsletter with Paul Gorst & Ian Doyle straight to your inbox",
+              "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-blood-red-newsletter-premium-35012487",
+              "source": "Liverpool Echo"
+            }
+          ]
+        },
+        {
+          "title": "gazeteci",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Kürşad Oğuz ev hapsiyle serbest",
+              "url": "https://www.hurriyet.com.tr/gundem/kursad-oguz-ev-hapsiyle-serbest-43402168",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Cafer Mahiroğlu soruşturması: Kürşad Oğuz&apos;un ifadesi",
+              "url": "https://www.diken.com.tr/cafer-mahiroglu-sorusturmasi-kursad-oguzun-ifadesi/",
+              "source": "Diken"
+            }
+          ]
+        },
+        {
+          "title": "آميد سبورتيف ضد ألانيا سبور",
+          "traffic": 1000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Liverpool vs. FC Porto (Dec 9, 2026) Odds and Spread",
+              "url": "https://www.espn.com/soccer/odds/_/gameId/401915369",
+              "source": "ESPN"
+            },
+            {
+              "title": "Giacomo Quagliata with a Spectacular Goal",
+              "url": "https://www.espn.com/video/clip/_/id/50691716/giacomo-quagliata-spectacular-goal",
+              "source": "ESPN"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
