@@ -35,14 +35,14 @@
 | # | Konu | Platform sayısı |
 |---:|---|---:|
 | 1 | warren buffett | 2 |
-| 2 | emeklilik | 1 |
+| 2 | gol krallığı süper lig | 1 |
 | 3 | Susuz Yaz | 1 |
-| 4 | doviz | 1 |
-| 5 | Michael Caine | 1 |
-| 6 | tod | 1 |
-| 7 | Cengiz Topel | 1 |
-| 8 | bugün ne maçı var | 1 |
-| 9 | konya hava durumu | 1 |
+| 4 | dušan vlahović | 2 |
+| 5 | emeklilik | 1 |
+| 6 | Cengiz Topel | 1 |
+| 7 | doviz | 1 |
+| 8 | Michael Caine | 1 |
+| 9 | tod | 1 |
 | 10 | Mike Tyson | 1 |
 <!-- SON-RAPOR:BITIR -->
 

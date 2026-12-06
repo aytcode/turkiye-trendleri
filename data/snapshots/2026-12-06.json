@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-06",
+  "collectedAt": "2026-12-06T14:17:26.256Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "doğalgaz devlet desteği",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "\"Elektrikte yüzde 55, doğalgazda yüzde 65 devlet desteği\"",
+              "url": "https://www.bloomberght.com/elektrikte-yuzde-55-dogalgazda-yuzde-65-devlet-destegi-3796625",
+              "source": "Bloomberght"
+            },
+            {
+              "title": "Milli enerjiye milli sanayi projesi",
+              "url": "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/04/milli-enerjiye-milli-sanayi-projesi",
+              "source": "Sabah"
+            }
+          ]
+        },
+        {
+          "title": "hâkim",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "ÖZEL HABER I Binlerce hâkim -savcının gözü bu davada: Yargının \"maaş hesabı” mahkemelik",
+              "url": "https://serbestiyet.com/featured/binlerce-hakim-savcinin-gozu-bu-davada-yarginin-maas-hesabi-mahkemelik-254874/",
+              "source": "Serbestiyet"
+            },
+            {
+              "title": "Yargıda kıstas aylık tartışması davaya taşındı: Mahkeme Cumhurbaşkanlığından gerekçe talep etti",
+              "url": "https://www.yenicaggazetesi.com/yargida-kistas-aylik-tartismasi-davaya-tasindi-mahkeme-cumhurbaskanligindan-gerekce-talep-etti-1095735h.htm",
+              "source": "Yeniçağ Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "robert kiyosaki",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-cites-bitcoin-purchase-060129495.html",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Robert Kiyosaki Sells All Crypto Holdings Over AI Hacking Fears",
+              "url": "https://www.benzinga.com/crypto/26/12/63901299/robert-kiyosaki-exits-crypto-ai-hacking-threat",
+              "source": "Benzinga"
+            }
+          ]
+        },
+        {
+          "title": "dušan vlahović",
+          "traffic": 2000,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Preview: Besiktas vs Samsunspor - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-samsunspor-prediction-team-news-lineups_610506.html",
+              "source": "Sports Mole"
+            },
+            {
+              "title": "Beşiktaş vs Samsunspor live today: Which TV channel is showing the match and where can I stream it?",
+              "url": "https://www.goal.com/en-gh/news/besiktas-vs-samsunspor-live-today-which-tv-channel-is-showing-the-match-and-where-can-i-stream-it/blt28529eef87201b9e",
+              "source": "Goal.com"
+            }
+          ]
+        },
+        {
+          "title": "gol krallığı süper lig",
+          "traffic": 500000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;nin Başakşehir deplasmanındaki kritik puan kaybı sonrası sert eleştiri: &apos;Şaşkınlıkla seyrettim, rakibe verilen her fırsatın müsebbibi idi!&apos;",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-basaksehir-deplasmanindaki-kritik-puan-kaybi-sonrasi-sert-elestiri-saskinlikla-seyrettim-rakibe-verilen-her-43403180",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Vedat nereden penaltıcı oldu!",
+              "url": "https://www.sabah.com.tr/yazarlar/spor/urundul/2026/12/06/vedat-nereden-penaltici-oldu",
+              "source": "Sabah"
+            }
+          ]
+        },
+        {
+          "title": "schalke - borussia dortmund",
+          "traffic": 500,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Schalke: Ultras marschieren vor dem Derby gegen BVB beim Training auf",
+              "url": "https://www.bild.de/sport/fussball/schalke-ultras-marschieren-vor-dem-derby-gegen-bvb-beim-training-auf-6b14182e957a99ce123edd6a",
+              "source": "BILD"
+            },
+            {
+              "title": "(k+) Ein brisanter Seitenwechsel und immer wieder Lehmann: Sieben besondere Revierderbys",
+              "url": "https://www.kicker.ch/ein-brisanter-seitenwechsel-und-immer-wieder-lehmann-sieben-besondere-revierderbys-1277195/artikel",
+              "source": "https://www.kicker.ch/"
+            }
+          ]
+        },
+        {
+          "title": "zeytin",
+          "traffic": 1000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "TZOB Başkanı Bayraktar&apos;dan zeytin ve zeytinyağında üretici ile market fiyatı arasındaki farka tepki",
+              "url": "https://yerel-haberler.haberturk.com/manisa-haberleri/tzob-baskani-bayraktardan-zeytin-ve-zeytinyaginda-uretici-ile-market-fiyati-arasindaki-119543170",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Zeytinyağı fabrikalarında yoğunluk: 24 saat çalışıyorlar &apos;1981&apos;den beri ilk&apos; - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+              "url": "https://finans.mynet.com/haber/detay/kobi/zeytinyagi-fabrikalarinda-yogunluk-24-saat-calisiyorlar-1981-den-beri-ilk/586007/",
+              "source": "Mynet Finans"
+            }
+          ]
+        },
+        {
+          "title": "sakaryaspor",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "CANLI İZLE | Sakaryaspor - İnegölspor maçı ne zaman, saat kaçta, hangi kanalda?",
+              "url": "https://www.ntvspor.net/futbol/galeri-canli-izle-sakaryaspor-inegolspor-maci-ne-zaman-saat-kacta-hangi-kanalda-434267",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Sakarya&apos;da ilk yarı sona erdi: 0-2",
+              "url": "https://www.medyadetay.com/sakaryada-ilk-yari-sona-erdi-0-2",
+              "source": "Medya Detay"
+            }
+          ]
+        },
+        {
+          "title": "pogoń szczecin - górnik zabrze",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Składy Pogoni i Górnika",
+              "url": "https://pogonszczecin.pl/w/sk%C5%82ady-pogoni-i-g%C3%B3rnika-8",
+              "source": "Pogoń Szczecin"
+            },
+            {
+              "title": "Utrudnienia przed meczem z Górnikiem. Ulica Twardowskiego zamknięta",
+              "url": "https://pogonsportnet.pl/aktualnosci/utrudnienia-przed-meczem-z-gornikiem-ulica-twardowskiego-zamknieta/",
+              "source": "Pogoń SportNet"
+            }
+          ]
+        },
+        {
+          "title": "troyes - lyon",
+          "traffic": 500,
+          "rank": 10,
+          "news": [
+            {
+              "title": "L&apos;attaquant Alejandro Gomes Rodriguez titulaire pour la première fois avec l&apos;OL à Troyes",
+              "url": "https://www.lequipe.fr/Football/Actualites/L-attaquant-alejandro-gomes-rodriguez-titulaire-pour-la-premiere-fois-avec-l-ol-a-troyes/1748833",
+              "source": "L&apos;Équipe"
+            },
+            {
+              "title": "ESTAC - Olympique lyonnais : à quelle heure et sur quelle chaîne TV voir le match de Ligue 1 McDonald&apos;s",
+              "url": "https://www.dazn.com/fr-FR/news/football/estac-olympique-lyonnais-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-de-ligue-1-mcdonalds/6rm9ws1k81qa1polspuxirdd0",
+              "source": "DAZN"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

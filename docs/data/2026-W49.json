@@ -13,8 +13,8 @@
   "end": "2026-12-06",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-05T14:09:46.238Z",
-  "snapshotDays": 5,
+  "generatedAt": "2026-12-06T14:17:26.256Z",
+  "snapshotDays": 6,
   "activeSources": [
     "google",
     "wikipedia"
@@ -77,6 +77,24 @@
       "needs": [],
       "status": "ok",
       "items": [
+        {
+          "title": "gol krallığı süper lig",
+          "traffic": 500000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;nin Başakşehir deplasmanındaki kritik puan kaybı sonrası sert eleştiri: &apos;Şaşkınlıkla seyrettim, rakibe verilen her fırsatın müsebbibi idi!&apos;",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-basaksehir-deplasmanindaki-kritik-puan-kaybi-sonrasi-sert-elestiri-saskinlikla-seyrettim-rakibe-verilen-her-43403180",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Vedat nereden penaltıcı oldu!",
+              "url": "https://www.sabah.com.tr/yazarlar/spor/urundul/2026/12/06/vedat-nereden-penaltici-oldu",
+              "source": "Sabah"
+            }
+          ],
+          "score": 500000
+        },
         {
           "title": "emeklilik",
           "traffic": 10000,
@@ -240,6 +258,24 @@
           "score": 2000
         },
         {
+          "title": "dušan vlahović",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Preview: Besiktas vs Samsunspor - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-samsunspor-prediction-team-news-lineups_610506.html",
+              "source": "Sports Mole"
+            },
+            {
+              "title": "Beşiktaş vs Samsunspor live today: Which TV channel is showing the match and where can I stream it?",
+              "url": "https://www.goal.com/en-gh/news/besiktas-vs-samsunspor-live-today-which-tv-channel-is-showing-the-match-and-where-can-i-stream-it/blt28529eef87201b9e",
+              "source": "Goal.com"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "aktüel ürünler",
           "traffic": 1000,
           "days": 1,
@@ -348,6 +384,24 @@
           "score": 1000
         },
         {
+          "title": "zeytin",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "TZOB Başkanı Bayraktar&apos;dan zeytin ve zeytinyağında üretici ile market fiyatı arasındaki farka tepki",
+              "url": "https://yerel-haberler.haberturk.com/manisa-haberleri/tzob-baskani-bayraktardan-zeytin-ve-zeytinyaginda-uretici-ile-market-fiyati-arasindaki-119543170",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Zeytinyağı fabrikalarında yoğunluk: 24 saat çalışıyorlar &apos;1981&apos;den beri ilk&apos; - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+              "url": "https://finans.mynet.com/haber/detay/kobi/zeytinyagi-fabrikalarinda-yogunluk-24-saat-calisiyorlar-1981-den-beri-ilk/586007/",
+              "source": "Mynet Finans"
+            }
+          ],
+          "score": 1000
+        },
+        {
           "title": "heyelan",
           "traffic": 500,
           "days": 1,
@@ -402,133 +456,79 @@
           "score": 500
         },
         {
-          "title": "mardin hava durumu",
-          "traffic": 400,
-          "days": 2,
-          "news": [
-            {
-              "title": "Mardin’de yağış başladı! Hafta boyunca sürecek, sıcaklık 1 dereceye kadar düşecek",
-              "url": "https://www.mardingzt.com/mardinde-yagis-basladi-hafta-boyunca-surecek-sicaklik-1-dereceye-kadar-dusecek/",
-              "source": "Mardin GZT"
-            },
-            {
-              "title": "Mardin okullar tatil mi, son dakika 2 Aralık Çarşamba Mardin&apos;de okullar yok mu, Mardin Valiliği kar tatili duyurusu geldi mi?",
-              "url": "https://www.haberler.com/haber/mardin-okullar-tatil-mi-son-dakika-2-aralik-20480709-haberi/",
-              "source": "Haberler"
-            }
-          ],
-          "score": 400
-        },
-        {
-          "title": "todd",
-          "traffic": 200,
+          "title": "doğalgaz devlet desteği",
+          "traffic": 500,
           "days": 1,
           "news": [
             {
-              "title": "Inside the legendary studio working ‘every day’ on ‘Elder Scrolls VI’",
-              "url": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
-              "source": "The Washington Post"
+              "title": "\"Elektrikte yüzde 55, doğalgazda yüzde 65 devlet desteği\"",
+              "url": "https://www.bloomberght.com/elektrikte-yuzde-55-dogalgazda-yuzde-65-devlet-destegi-3796625",
+              "source": "Bloomberght"
             },
             {
-              "title": "Todd Howard Says Most of Bethesda Game Studios Is Working on The Elder Scrolls VI: Sentinel",
-              "url": "https://twistedvoxel.com/the-elder-scrolls-vi-sentinel-production/",
-              "source": "TwistedVoxel"
+              "title": "Milli enerjiye milli sanayi projesi",
+              "url": "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/04/milli-enerjiye-milli-sanayi-projesi",
+              "source": "Sabah"
             }
           ],
-          "score": 200
+          "score": 500
         },
         {
-          "title": "13 yargı paketi infaz düzenlemesi",
-          "traffic": 200,
+          "title": "schalke - borussia dortmund",
+          "traffic": 500,
           "days": 1,
           "news": [
             {
-              "title": "13. YARGI PAKETİ İÇERİĞİ VE KAPSAMI 2026 SON DAKİKA (AF VE İNFAZ DÜZENLEMESİ) || 13. Yargı Paketi&apos;nde neler var, af çıkacak mı, ne zaman çıkacak? Yeni yargı paketi maddeleri ve içeriği neler? Bakan Gürlek&apos;ten önemli açıklama&apos;",
-              "url": "https://www.hurriyet.com.tr/bilgi/galeri/13-yargi-paketi-son-dakika-af-ve-infaz-duzenlemesi-13-yargi-paketinde-neler-var-af-cikacak-mi-ne-zaman-cikacak-yeni-yargi-paketi-43392390",
-              "source": "Hürriyet"
+              "title": "Schalke: Ultras marschieren vor dem Derby gegen BVB beim Training auf",
+              "url": "https://www.bild.de/sport/fussball/schalke-ultras-marschieren-vor-dem-derby-gegen-bvb-beim-training-auf-6b14182e957a99ce123edd6a",
+              "source": "BILD"
             },
             {
-              "title": "13. Yargı Paketi ne zaman çıkacak? Süresiz nafaka ve sosyal medya düzenlemesi yolda!",
-              "url": "https://www.yenimeram.com.tr/13-yargi-paketi-ne-zaman-cikacak-suresiz-nafaka-ve-sosyal-medya-duzenlemesi-yolda/541430/",
-              "source": "Yeni Meram"
+              "title": "(k+) Ein brisanter Seitenwechsel und immer wieder Lehmann: Sieben besondere Revierderbys",
+              "url": "https://www.kicker.ch/ein-brisanter-seitenwechsel-und-immer-wieder-lehmann-sieben-besondere-revierderbys-1277195/artikel",
+              "source": "https://www.kicker.ch/"
             }
           ],
-          "score": 200
+          "score": 500
         },
         {
-          "title": "tom",
-          "traffic": 200,
+          "title": "sakaryaspor",
+          "traffic": 500,
           "days": 1,
           "news": [
             {
-              "title": "Bitmine adds 7,819 ETH as Tom Lee makes the &apos;hard money&apos; case",
-              "url": "https://www.theblock.co/news/business/2026-11-23-bitmine-adds-7819-eth-tom-lee-makes-hard-money-case-444948",
-              "source": "The Block"
+              "title": "CANLI İZLE | Sakaryaspor - İnegölspor maçı ne zaman, saat kaçta, hangi kanalda?",
+              "url": "https://www.ntvspor.net/futbol/galeri-canli-izle-sakaryaspor-inegolspor-maci-ne-zaman-saat-kacta-hangi-kanalda-434267",
+              "source": "NTVSpor"
             },
             {
-              "title": "Tom Lee Says Ethereum Is as Scarce as Bitcoin: Do the Supply Numbers Agree?",
-              "url": "https://finance.yahoo.com/markets/crypto/articles/tom-lee-says-ethereum-scarce-221309296.html",
-              "source": "Yahoo Finance"
+              "title": "Sakarya&apos;da ilk yarı sona erdi: 0-2",
+              "url": "https://www.medyadetay.com/sakaryada-ilk-yari-sona-erdi-0-2",
+              "source": "Medya Detay"
             }
           ],
-          "score": 200
+          "score": 500
         },
         {
-          "title": "warren buffet",
-          "traffic": 200,
+          "title": "troyes - lyon",
+          "traffic": 500,
           "days": 1,
           "news": [
             {
-              "title": "This Tech CEO Called Warren Buffett an &apos;Inspiration.&apos; Berkshire Hathaway Paid $930 Million for His Company",
-              "url": "https://www.inc.com/brian-contreras/warren-buffett-berkshire-hathaway-930-million-bending-spoons/91444544",
-              "source": "Inc.com"
+              "title": "L&apos;attaquant Alejandro Gomes Rodriguez titulaire pour la première fois avec l&apos;OL à Troyes",
+              "url": "https://www.lequipe.fr/Football/Actualites/L-attaquant-alejandro-gomes-rodriguez-titulaire-pour-la-premiere-fois-avec-l-ol-a-troyes/1748833",
+              "source": "L&apos;Équipe"
             },
             {
-              "title": "Berkshire Hathaway’s Newest Investment Is Up Big: Here’s How Much Buffett’s Successor Made on Bending Spoons Stock",
-              "url": "https://www.tradingview.com/news/benzinga:a4c2d77c5094b:0-berkshire-hathaway-s-newest-investment-is-up-big-here-s-how-much-buffett-s-successor-made-on-bending-spoons-stock/",
-              "source": "TradingView"
+              "title": "ESTAC - Olympique lyonnais : à quelle heure et sur quelle chaîne TV voir le match de Ligue 1 McDonald&apos;s",
+              "url": "https://www.dazn.com/fr-FR/news/football/estac-olympique-lyonnais-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-de-ligue-1-mcdonalds/6rm9ws1k81qa1polspuxirdd0",
+              "source": "DAZN"
             }
           ],
-          "score": 200
-        },
-        {
-          "title": "rob run",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "How to Fix ROB RUN Getting Player Data Stuck Error",
-              "url": "https://powerupgaming.co.uk/2026/11/30/how-to-fix-rob-run-getting-player-data-stuck-error/",
-              "source": "powerupgaming.co.uk"
-            },
-            {
-              "title": "Rob Run Skill Tree Guide: How the Shipments Tree Works",
-              "url": "https://games.gg/rob-run/guides/rob-run-skill-tree/",
-              "source": "games.gg"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "ergo",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
-              "url": "https://www.aboutamazon.com/amazon-ergo",
-              "source": "About Amazon"
-            },
-            {
-              "title": "AWS Fills AI Chip Gap with Trainium3SR",
-              "url": "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr",
-              "source": "Data Center Knowledge"
-            }
-          ],
-          "score": 200
+          "score": 500
         }
       ],
-      "total": 49
+      "total": 59
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Susuz Yaz",
           "article": "Susuz_Yaz",
-          "views": 53717,
-          "days": 5,
+          "views": 58070,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 53717
-        },
-        {
-          "title": "Michael Caine",
-          "article": "Michael_Caine",
-          "views": 27204,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Michael_Caine",
-          "score": 27204
+          "score": 58070
         },
         {
           "title": "Cengiz Topel",
           "article": "Cengiz_Topel",
-          "views": 26858,
-          "days": 5,
+          "views": 28509,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Cengiz_Topel",
-          "score": 26858
+          "score": 28509
         },
         {
-          "title": "Warren Buffett",
-          "article": "Warren_Buffett",
-          "views": 23406,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Warren_Buffett",
-          "score": 23406
+          "title": "Michael Caine",
+          "article": "Michael_Caine",
+          "views": 27993,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Michael_Caine",
+          "score": 27993
         },
         {
           "title": "Mike Tyson",
           "article": "Mike_Tyson",
-          "views": 22378,
-          "days": 5,
+          "views": 24347,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Mike_Tyson",
-          "score": 22378
+          "score": 24347
+        },
+        {
+          "title": "Warren Buffett",
+          "article": "Warren_Buffett",
+          "views": 24336,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Warren_Buffett",
+          "score": 24336
         },
         {
           "title": "Mahinur Özdemir Göktaş",
           "article": "Mahinur_Özdemir_Göktaş",
-          "views": 17759,
-          "days": 5,
+          "views": 19733,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F",
-          "score": 17759
-        },
-        {
-          "title": "Gökmen Çiçek",
-          "article": "Gökmen_Çiçek",
-          "views": 15668,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/G%C3%B6kmen_%C3%87i%C3%A7ek",
-          "score": 15668
-        },
-        {
-          "title": "Ekrem İmamoğlu",
-          "article": "Ekrem_İmamoğlu",
-          "views": 15463,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu",
-          "score": 15463
+          "score": 19733
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 15045,
-          "days": 5,
+          "views": 17757,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 15045
+          "score": 17757
         },
         {
           "title": "Yusuf Ziya Kavakcı",
           "article": "Yusuf_Ziya_Kavakcı",
-          "views": 14114,
-          "days": 2,
+          "views": 17022,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Yusuf_Ziya_Kavakc%C4%B1",
-          "score": 14114
+          "score": 17022
+        },
+        {
+          "title": "Ekrem İmamoğlu",
+          "article": "Ekrem_İmamoğlu",
+          "views": 16514,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu",
+          "score": 16514
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 12590,
-          "days": 5,
+          "views": 16214,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 12590
+          "score": 16214
         },
         {
-          "title": "Recep Tayyip Erdoğan",
-          "article": "Recep_Tayyip_Erdoğan",
-          "views": 12396,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 12396
+          "title": "Gökmen Çiçek",
+          "article": "Gökmen_Çiçek",
+          "views": 16153,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6kmen_%C3%87i%C3%A7ek",
+          "score": 16153
         },
         {
           "title": "Yasemin Ergene",
           "article": "Yasemin_Ergene",
-          "views": 12304,
-          "days": 5,
+          "views": 16055,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Yasemin_Ergene",
-          "score": 12304
+          "score": 16055
         },
         {
-          "title": "Rum Mehmed Paşa",
-          "article": "Rum_Mehmed_Paşa",
-          "views": 11811,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Rum_Mehmed_Pa%C5%9Fa",
-          "score": 11811
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 14589,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 14589
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 11694,
-          "days": 5,
+          "views": 13718,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 11694
+          "score": 13718
+        },
+        {
+          "title": "Rum Mehmed Paşa",
+          "article": "Rum_Mehmed_Paşa",
+          "views": 12639,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Rum_Mehmed_Pa%C5%9Fa",
+          "score": 12639
         },
         {
           "title": "Gülse Birsel",
           "article": "Gülse_Birsel",
-          "views": 9886,
-          "days": 5,
+          "views": 11990,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
-          "score": 9886
+          "score": 11990
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
-          "views": 9525,
-          "days": 5,
+          "views": 11216,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
-          "score": 9525
-        },
-        {
-          "title": "Osmanlı padişahları listesi",
-          "article": "Osmanlı_padişahları_listesi",
-          "views": 8872,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
-          "score": 8872
-        },
-        {
-          "title": "Dušan Vlahović",
-          "article": "Dušan_Vlahović",
-          "views": 8795,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87",
-          "score": 8795
-        },
-        {
-          "title": "Fatma Betül Sayan Kaya",
-          "article": "Fatma_Betül_Sayan_Kaya",
-          "views": 8795,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
-          "score": 8795
+          "score": 11216
         },
         {
           "title": "Cinsel ilişki",
           "article": "Cinsel_ilişki",
-          "views": 8585,
-          "days": 5,
+          "views": 10445,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 8585
+          "score": 10445
         },
         {
-          "title": "Agit Kabayel",
-          "article": "Agit_Kabayel",
-          "views": 8377,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Agit_Kabayel",
-          "score": 8377
+          "title": "Osmanlı padişahları listesi",
+          "article": "Osmanlı_padişahları_listesi",
+          "views": 10298,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
+          "score": 10298
         },
         {
-          "title": "Eşekle zoofili",
-          "article": "Eşekle_zoofili",
-          "views": 8337,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/E%C5%9Fekle_zoofili",
-          "score": 8337
+          "title": "Fatma Betül Sayan Kaya",
+          "article": "Fatma_Betül_Sayan_Kaya",
+          "views": 10143,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
+          "score": 10143
         },
         {
-          "title": "Ece Üner",
-          "article": "Ece_Üner",
-          "views": 7982,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Ece_%C3%9Cner",
-          "score": 7982
+          "title": "Merve Kavakcı",
+          "article": "Merve_Kavakcı",
+          "views": 9494,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Merve_Kavakc%C4%B1",
+          "score": 9494
+        },
+        {
+          "title": "Dušan Vlahović",
+          "article": "Dušan_Vlahović",
+          "views": 9360,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87",
+          "score": 9360
         },
         {
           "title": "Blok3",
           "article": "Blok3",
-          "views": 7846,
-          "days": 5,
+          "views": 9283,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Blok3",
-          "score": 7846
+          "score": 9283
+        },
+        {
+          "title": "Eşekle zoofili",
+          "article": "Eşekle_zoofili",
+          "views": 8996,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/E%C5%9Fekle_zoofili",
+          "score": 8996
+        },
+        {
+          "title": "Agit Kabayel",
+          "article": "Agit_Kabayel",
+          "views": 8725,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Agit_Kabayel",
+          "score": 8725
         }
       ],
-      "coveredDays": 5,
+      "coveredDays": 6,
       "total": 50
     }
   },
@@ -750,13 +750,13 @@
         "wikipedia"
       ],
       "parts": {
-        "google": 67,
-        "wikipedia": 90
+        "google": 60,
+        "wikipedia": 87
       },
-      "total": 157
+      "total": 147
     },
     {
-      "title": "emeklilik",
+      "title": "gol krallığı süper lig",
       "platforms": [
         "google"
       ],
@@ -776,7 +776,19 @@
       "total": 100
     },
     {
-      "title": "doviz",
+      "title": "dušan vlahović",
+      "platforms": [
+        "google",
+        "wikipedia"
+      ],
+      "parts": {
+        "google": 67,
+        "wikipedia": 30
+      },
+      "total": 97
+    },
+    {
+      "title": "emeklilik",
       "platforms": [
         "google"
       ],
@@ -786,7 +798,7 @@
       "total": 97
     },
     {
-      "title": "Michael Caine",
+      "title": "Cengiz Topel",
       "platforms": [
         "wikipedia"
       ],
@@ -796,7 +808,7 @@
       "total": 97
     },
     {
-      "title": "tod",
+      "title": "doviz",
       "platforms": [
         "google"
       ],
@@ -806,7 +818,7 @@
       "total": 93
     },
     {
-      "title": "Cengiz Topel",
+      "title": "Michael Caine",
       "platforms": [
         "wikipedia"
       ],
@@ -816,7 +828,7 @@
       "total": 93
     },
     {
-      "title": "bugün ne maçı var",
+      "title": "tod",
       "platforms": [
         "google"
       ],
@@ -826,7 +838,17 @@
       "total": 90
     },
     {
-      "title": "konya hava durumu",
+      "title": "Mike Tyson",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 90
+      },
+      "total": 90
+    },
+    {
+      "title": "bugün ne maçı var",
       "platforms": [
         "google"
       ],
@@ -836,17 +858,7 @@
       "total": 87
     },
     {
-      "title": "Mike Tyson",
-      "platforms": [
-        "wikipedia"
-      ],
-      "parts": {
-        "wikipedia": 87
-      },
-      "total": 87
-    },
-    {
-      "title": "konya valiliği",
+      "title": "konya hava durumu",
       "platforms": [
         "google"
       ],
@@ -866,7 +878,7 @@
       "total": 83
     },
     {
-      "title": "cafer mahiroğlu",
+      "title": "konya valiliği",
       "platforms": [
         "google"
       ],
@@ -876,7 +888,7 @@
       "total": 80
     },
     {
-      "title": "Gökmen Çiçek",
+      "title": "Bir sonraki Türkiye genel seçimleri",
       "platforms": [
         "wikipedia"
       ],
@@ -886,7 +898,7 @@
       "total": 80
     },
     {
-      "title": "ianis hagi",
+      "title": "cafer mahiroğlu",
       "platforms": [
         "google"
       ],
@@ -896,7 +908,7 @@
       "total": 77
     },
     {
-      "title": "Ekrem İmamoğlu",
+      "title": "Yusuf Ziya Kavakcı",
       "platforms": [
         "wikipedia"
       ],
@@ -906,7 +918,7 @@
       "total": 77
     },
     {
-      "title": "chelsea",
+      "title": "ianis hagi",
       "platforms": [
         "google"
       ],
@@ -916,7 +928,7 @@
       "total": 73
     },
     {
-      "title": "Bir sonraki Türkiye genel seçimleri",
+      "title": "Ekrem İmamoğlu",
       "platforms": [
         "wikipedia"
       ],
@@ -926,22 +938,12 @@
       "total": 73
     },
     {
-      "title": "aktüel ürünler",
+      "title": "chelsea",
       "platforms": [
         "google"
       ],
       "parts": {
         "google": 70
-      },
-      "total": 70
-    },
-    {
-      "title": "Yusuf Ziya Kavakcı",
-      "platforms": [
-        "wikipedia"
-      ],
-      "parts": {
-        "wikipedia": 70
       },
       "total": 70
     }
