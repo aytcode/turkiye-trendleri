@@ -30,20 +30,20 @@
 ## Son rapor
 
 <!-- SON-RAPOR:BASLA -->
-**2026-W49** (2026-11-30 → 2026-12-06) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W49.html) · [Markdown](reports/2026-W49.md)
+**2026-W50** (2026-12-07 → 2026-12-13) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W50.html) · [Markdown](reports/2026-W50.md)
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | warren buffett | 2 |
-| 2 | gol krallığı süper lig | 1 |
-| 3 | Susuz Yaz | 1 |
-| 4 | dušan vlahović | 2 |
-| 5 | emeklilik | 1 |
-| 6 | Cengiz Topel | 1 |
-| 7 | doviz | 1 |
-| 8 | Michael Caine | 1 |
-| 9 | tod | 1 |
-| 10 | Mike Tyson | 1 |
+| 1 | kasımpaşa - göztepe | 1 |
+| 2 | emeklilik sistemi | 1 |
+| 3 | mezuniyet töreni | 1 |
+| 4 | bandırma bordo bk - beşiktaş | 1 |
+| 5 | zeynep mestan | 1 |
+| 6 | karagümrük - vanspor | 1 |
+| 7 | asgari ücret ne kadar | 1 |
+| 8 | fatih terim | 1 |
+| 9 | erzurum valiliği | 1 |
+| 10 | düzce valiliği | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

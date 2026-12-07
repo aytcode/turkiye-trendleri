@@ -1,18 +1,36 @@
 [
   {
-    "week": "2026-W49",
-    "start": "2026-11-30",
-    "end": "2026-12-06",
+    "week": "2026-W50",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
     "final": false,
     "activeSources": [
       "google",
       "wikipedia"
     ],
     "top": [
+      "kasımpaşa - göztepe",
+      "emeklilik sistemi",
+      "mezuniyet töreni",
+      "bandırma bordo bk - beşiktaş",
+      "zeynep mestan"
+    ],
+    "url": "hafta/2026-W50.html"
+  },
+  {
+    "week": "2026-W49",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "final": true,
+    "activeSources": [
+      "google",
+      "wikipedia"
+    ],
+    "top": [
       "warren buffett",
+      "dušan vlahović",
       "gol krallığı süper lig",
       "Susuz Yaz",
-      "dušan vlahović",
       "emeklilik"
     ],
     "url": "hafta/2026-W49.html"

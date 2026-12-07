@@ -11,9 +11,9 @@
   ],
   "start": "2026-11-30",
   "end": "2026-12-06",
-  "final": false,
+  "final": true,
   "sample": false,
-  "generatedAt": "2026-12-06T14:17:26.256Z",
+  "generatedAt": "2026-12-07T16:49:44.497Z",
   "snapshotDays": 6,
   "activeSources": [
     "google",
@@ -540,205 +540,205 @@
         {
           "title": "Susuz Yaz",
           "article": "Susuz_Yaz",
-          "views": 58070,
-          "days": 6,
+          "views": 62909,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 58070
+          "score": 62909
         },
         {
           "title": "Cengiz Topel",
           "article": "Cengiz_Topel",
-          "views": 28509,
-          "days": 6,
+          "views": 29757,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Cengiz_Topel",
-          "score": 28509
+          "score": 29757
         },
         {
           "title": "Michael Caine",
           "article": "Michael_Caine",
-          "views": 27993,
-          "days": 5,
+          "views": 28622,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Michael_Caine",
-          "score": 27993
+          "score": 28622
         },
         {
           "title": "Mike Tyson",
           "article": "Mike_Tyson",
-          "views": 24347,
-          "days": 6,
+          "views": 26102,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Mike_Tyson",
-          "score": 24347
+          "score": 26102
         },
         {
           "title": "Warren Buffett",
           "article": "Warren_Buffett",
-          "views": 24336,
-          "days": 5,
+          "views": 25302,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Warren_Buffett",
-          "score": 24336
+          "score": 25302
         },
         {
           "title": "Mahinur Özdemir Göktaş",
           "article": "Mahinur_Özdemir_Göktaş",
-          "views": 19733,
-          "days": 6,
+          "views": 20982,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F",
-          "score": 19733
+          "score": 20982
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 17757,
-          "days": 6,
+          "views": 20796,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 17757
-        },
-        {
-          "title": "Yusuf Ziya Kavakcı",
-          "article": "Yusuf_Ziya_Kavakcı",
-          "views": 17022,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Yusuf_Ziya_Kavakc%C4%B1",
-          "score": 17022
-        },
-        {
-          "title": "Ekrem İmamoğlu",
-          "article": "Ekrem_İmamoğlu",
-          "views": 16514,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu",
-          "score": 16514
+          "score": 20796
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 16214,
-          "days": 6,
+          "views": 19916,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 16214
-        },
-        {
-          "title": "Gökmen Çiçek",
-          "article": "Gökmen_Çiçek",
-          "views": 16153,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/G%C3%B6kmen_%C3%87i%C3%A7ek",
-          "score": 16153
+          "score": 19916
         },
         {
           "title": "Yasemin Ergene",
           "article": "Yasemin_Ergene",
-          "views": 16055,
-          "days": 6,
+          "views": 18783,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Yasemin_Ergene",
-          "score": 16055
+          "score": 18783
+        },
+        {
+          "title": "Yusuf Ziya Kavakcı",
+          "article": "Yusuf_Ziya_Kavakcı",
+          "views": 17931,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Yusuf_Ziya_Kavakc%C4%B1",
+          "score": 17931
+        },
+        {
+          "title": "Ekrem İmamoğlu",
+          "article": "Ekrem_İmamoğlu",
+          "views": 17434,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu",
+          "score": 17434
         },
         {
           "title": "Recep Tayyip Erdoğan",
           "article": "Recep_Tayyip_Erdoğan",
-          "views": 14589,
-          "days": 6,
+          "views": 16681,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 14589
+          "score": 16681
+        },
+        {
+          "title": "Gökmen Çiçek",
+          "article": "Gökmen_Çiçek",
+          "views": 16608,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6kmen_%C3%87i%C3%A7ek",
+          "score": 16608
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 13718,
-          "days": 6,
+          "views": 15807,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 13718
-        },
-        {
-          "title": "Rum Mehmed Paşa",
-          "article": "Rum_Mehmed_Paşa",
-          "views": 12639,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Rum_Mehmed_Pa%C5%9Fa",
-          "score": 12639
+          "score": 15807
         },
         {
           "title": "Gülse Birsel",
           "article": "Gülse_Birsel",
-          "views": 11990,
-          "days": 6,
+          "views": 13673,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
-          "score": 11990
+          "score": 13673
+        },
+        {
+          "title": "Rum Mehmed Paşa",
+          "article": "Rum_Mehmed_Paşa",
+          "views": 13111,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Rum_Mehmed_Pa%C5%9Fa",
+          "score": 13111
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
-          "views": 11216,
-          "days": 6,
+          "views": 12814,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
-          "score": 11216
+          "score": 12814
         },
         {
           "title": "Cinsel ilişki",
           "article": "Cinsel_ilişki",
-          "views": 10445,
-          "days": 6,
+          "views": 12143,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 10445
+          "score": 12143
         },
         {
           "title": "Osmanlı padişahları listesi",
           "article": "Osmanlı_padişahları_listesi",
-          "views": 10298,
-          "days": 6,
+          "views": 12028,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
-          "score": 10298
+          "score": 12028
         },
         {
           "title": "Fatma Betül Sayan Kaya",
           "article": "Fatma_Betül_Sayan_Kaya",
-          "views": 10143,
-          "days": 6,
+          "views": 11158,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Fatma_Bet%C3%BCl_Sayan_Kaya",
-          "score": 10143
-        },
-        {
-          "title": "Merve Kavakcı",
-          "article": "Merve_Kavakcı",
-          "views": 9494,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Merve_Kavakc%C4%B1",
-          "score": 9494
+          "score": 11158
         },
         {
           "title": "Dušan Vlahović",
           "article": "Dušan_Vlahović",
-          "views": 9360,
-          "days": 6,
+          "views": 10791,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87",
-          "score": 9360
+          "score": 10791
+        },
+        {
+          "title": "Leroy Sané",
+          "article": "Leroy_Sané",
+          "views": 10752,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Leroy_San%C3%A9",
+          "score": 10752
         },
         {
           "title": "Blok3",
           "article": "Blok3",
-          "views": 9283,
-          "days": 6,
+          "views": 10600,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/Blok3",
-          "score": 9283
+          "score": 10600
         },
         {
           "title": "Eşekle zoofili",
           "article": "Eşekle_zoofili",
-          "views": 8996,
-          "days": 6,
+          "views": 10135,
+          "days": 7,
           "url": "https://tr.wikipedia.org/wiki/E%C5%9Fekle_zoofili",
-          "score": 8996
+          "score": 10135
         },
         {
-          "title": "Agit Kabayel",
-          "article": "Agit_Kabayel",
-          "views": 8725,
-          "days": 6,
-          "url": "https://tr.wikipedia.org/wiki/Agit_Kabayel",
-          "score": 8725
+          "title": "I. Süleyman",
+          "article": "I._Süleyman",
+          "views": 10077,
+          "days": 7,
+          "url": "https://tr.wikipedia.org/wiki/I._S%C3%BCleyman",
+          "score": 10077
         }
       ],
-      "coveredDays": 6,
+      "coveredDays": 7,
       "total": 50
     }
   },
@@ -754,6 +754,18 @@
         "wikipedia": 87
       },
       "total": 147
+    },
+    {
+      "title": "dušan vlahović",
+      "platforms": [
+        "google",
+        "wikipedia"
+      ],
+      "parts": {
+        "google": 67,
+        "wikipedia": 33
+      },
+      "total": 100
     },
     {
       "title": "gol krallığı süper lig",
@@ -774,18 +786,6 @@
         "wikipedia": 100
       },
       "total": 100
-    },
-    {
-      "title": "dušan vlahović",
-      "platforms": [
-        "google",
-        "wikipedia"
-      ],
-      "parts": {
-        "google": 67,
-        "wikipedia": 30
-      },
-      "total": 97
     },
     {
       "title": "emeklilik",
@@ -908,7 +908,7 @@
       "total": 77
     },
     {
-      "title": "Yusuf Ziya Kavakcı",
+      "title": "XHamster",
       "platforms": [
         "wikipedia"
       ],
@@ -928,7 +928,7 @@
       "total": 73
     },
     {
-      "title": "Ekrem İmamoğlu",
+      "title": "Yasemin Ergene",
       "platforms": [
         "wikipedia"
       ],

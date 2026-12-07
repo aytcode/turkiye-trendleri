@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-07",
+  "collectedAt": "2026-12-07T16:49:44.497Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "karagümrük - vanspor",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Fatih Karagümrük - Vanspor maçı ne zaman, saat kaçta, hangi kanalda?",
+              "url": "https://www.hurriyet.com.tr/sporarena/fatih-karagumruk-vanspor-maci-ne-zaman-saat-kacta-hangi-kanalda-43405253",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fatih Karagümrük- Vanspor maçının bilet fiyatları tepki çekti",
+              "url": "https://www.vanolay.com/fatih-karagumruk-vanspor-macinin-bilet-fiyatlari-tepki-cekti",
+              "source": "Van Olay"
+            }
+          ]
+        },
+        {
+          "title": "kasımpaşa - göztepe",
+          "traffic": 5000,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Kasımpaşa, Göztepe&apos;yi konuk edecek! Maçın heyecanı canlı sohbet ile Misli&apos;de",
+              "url": "https://www.hurriyet.com.tr/sporarena/kasimpasa-goztepeyi-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43404267",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Kasımpaşa Teknik Direktörü Schreuder, Göztepe maçında kulübede yer alamayacak",
+              "url": "https://www.trtspor.com.tr/haber/futbol/kasimpasa-teknik-direktoru-schreuder-goztepe-macinda-kulubede-yer-alamayacak-34420772",
+              "source": "TRTSpor"
+            }
+          ]
+        },
+        {
+          "title": "düzce valiliği",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Batı Karadeniz’de Kuvvetli Kar Yağışları Bekleniyor!",
+              "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010640y",
+              "source": "MGM"
+            },
+            {
+              "title": "Düzce&apos;de kar tatili çocukların eğlencesine dönüştü",
+              "url": "https://yerel-haberler.haberturk.com/duzce-haberleri/duzcede-kar-tatili-cocuklarin-eglencesine-donustu-119544428",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "asgari ücret ne kadar",
+          "traffic": 500,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Bakanlığın planlamasına göre asgari ücrete yapılacak zam ortaya çıktı",
+              "url": "https://www.sozcu.com.tr/bakanligin-planlamasina-gore-asgari-ucrete-yapilacak-zam-ortaya-cikti-p387503",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Çalışanlar 2027 maaş zammı için iki farklı oranı öne çıkardı",
+              "url": "https://haber.doviz.com/gundem-haberleri/calisanlar-2027-maas-zammi-icin-iki-farkli-orani-one-cikardi/964173",
+              "source": "Doviz.com"
+            }
+          ]
+        },
+        {
+          "title": "fatih terim",
+          "traffic": 500,
+          "rank": 5,
+          "news": [
+            {
+              "title": "UEFA&apos;dan Fatih Terim&apos;e görev!",
+              "url": "https://www.hurriyet.com.tr/sporarena/uefadan-fatih-terime-gorev-43405178",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fatih Terim UEFA için gözlem yapacak",
+              "url": "https://www.diken.com.tr/fatih-terim-uefa-icin-gozlem-yapacak/",
+              "source": "Diken"
+            }
+          ]
+        },
+        {
+          "title": "emeklilik sistemi",
+          "traffic": 5000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Artık tıkandı: Almanya&apos;nın emeklilik sistemi neden krize girdi?",
+              "url": "https://www.dw.com/tr/almanyan%C4%B1n-emeklilik-sistemi-neden-krizde/a-80108029",
+              "source": "DW.com"
+            },
+            {
+              "title": "Almanya&apos;da bu hastalıkları olanlar erken emekli olabiliyor",
+              "url": "https://www.arti49.com/almanyada-bu-hastaliklari-olanlar-erken-emekli-olabiliyor-2404367h.htm",
+              "source": "Almanya Haberleri | ARTI49"
+            }
+          ]
+        },
+        {
+          "title": "mezuniyet töreni",
+          "traffic": 5000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Mezuniyet töreniyle gündem olmuştu! Özel Tarabya Anadolu Lisesi ile ilgili dikkat çeken karar: Ortaokul kısmı kapatıldı - Mynet Egitim",
+              "url": "https://www.mynet.com/mezuniyet-toreniyle-gundem-olmustu-ozel-tarabya-anadolu-lisesi-ile-ilgili-dikkat-ceken-karar-ortaokul-kismi-kapatildi-170100316707",
+              "source": "Mynet"
+            },
+            {
+              "title": "Mezuniyet töreni çok konuşuldu: &apos;İngiliz Okulu&apos; için kapatma kararı",
+              "url": "https://www.odatv.com/egitim/mezuniyeti-cok-konusuldu-ingiliz-okulu-icin-kapatma-karari-120174438",
+              "source": "Odatv"
+            }
+          ]
+        },
+        {
+          "title": "erzurum valiliği",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Bakan Çiftçi, Erzurum&apos;da \"Latif amca\"yı ziyaret etti",
+              "url": "https://www.hurriyet.com.tr/video/bakan-ciftci-erzurumda-latif-amcayi-ziyaret-etti-43403609",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Bakan Çiftçi&apos;den vefa örneği: \"Latif Amcam çağırır da biz gitmez miyiz\"",
+              "url": "https://yerel-haberler.haberturk.com/erzurum-haberleri/bakan-ciftciden-vefa-ornegi-latif-amcam-cagirir-da-biz-gitmez-miyiz-119543187",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "bandırma bordo bk - beşiktaş",
+          "traffic": 5000,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Bandırma Bordo BK - Beşiktaş maçı ne zaman, saat kaçta, hangi kanalda? Pizzabulls Bordo Bandırma Beşiktaş Fuzul canlı izle, maç kadrosu ve maç sonucu",
+              "url": "https://dogubayazitgazetesi.com/bandirma-bordo-bk-besiktas-maci-ne-zaman-saat-kacta-hangi-kanalda-pizzabulls-bordo-bandirma-besiktas-fuzul-canli-izle-mac-kadrosu-ve-mac-sonucu",
+              "source": "Doğubayazıt Gazetesi"
+            },
+            {
+              "title": "Pizzabulls Bordo Bandırma Basketbol, Beşiktaş Fuzul’u ağırlıyor",
+              "url": "https://www.habercigazetesi.net/spor/pizzabulls-bordo-bandirma-basketbol-besiktas-fuzulu-agirliyor.html",
+              "source": "Balıkesir Haberci Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "zeynep mestan",
+          "traffic": 2000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Turgutluspor-Horozköy maçında olay çıktı! Zeynep Mestan: Takımımıza ve şahsıma ağır şiddet uygulandı",
+              "url": "https://www.hurriyet.com.tr/sporarena/turgutluspor-horozkoy-macinda-olay-cikti-zeynep-mestan-takimimiza-ve-sahsima-agir-siddet-uygulandi-43404388",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Turgutluspor&apos;un 22 Yaşındaki Teknik Direktörü Zeynep Mestan&apos;ın İkinci Maçında Saha Karıştı",
+              "url": "https://onedio.com/haber/turgutluspor-un-22-yasindaki-teknik-direktoru-zeynep-mestan-in-ikinci-macinda-saha-karisti-1400796",
+              "source": "Onedio"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
