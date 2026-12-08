@@ -13,8 +13,8 @@
   "end": "2026-12-13",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-07T16:49:44.497Z",
-  "snapshotDays": 1,
+  "generatedAt": "2026-12-08T16:29:57.268Z",
+  "snapshotDays": 2,
   "activeSources": [
     "google",
     "wikipedia"
@@ -150,6 +150,24 @@
           "score": 5000
         },
         {
+          "title": "al-gharafa - al nassr",
+          "traffic": 5000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Video: Al Nassr&apos;ın Al Gharafa maçı öncesi basın toplantısı şakalaşma şovuna dönüştü!",
+              "url": "https://www.goal.com/tr/haber/video-al-nassr-in-al-gharafa-maci-oncesi-basin-toplantisi-sakalasma-sovuna-donustu/blt4f09e9f705dd6c05",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Al-Gharafa ile Al-Nassr Arasındaki Maç Tahmini: Zirve Yarışında Kritik Bir Nokta",
+              "url": "https://www.vietnam.vn/tr/nhan-dinh-al-gharafa-vs-al-nassr-diem-nong-cuoc-dua-top-dau",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "score": 5000
+        },
+        {
           "title": "zeynep mestan",
           "traffic": 2000,
           "days": 1,
@@ -166,6 +184,78 @@
             }
           ],
           "score": 2000
+        },
+        {
+          "title": "arda turan",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Slovan Bratislava maçı öncesi... Ukrayna basınından dikkat çeken Arda Turan iddiası",
+              "url": "https://www.cumhuriyet.com.tr/spor/slovan-bratislava-maci-oncesi-ukrayna-basinindan-dikkat-ceken-arda-turan-iddiasi-2563104",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Shakhtar&apos;da 6 maçta 5 beraberlik: Arda Turan&apos;a sert eleştiri",
+              "url": "https://www.sozcu.com.tr/shakhtarda-6-macta-5-beraberlik-arda-turana-sert-elestiri-p387469",
+              "source": "Sözcü Gazetesi"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "vergi borcu yapilandirma",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "BORÇ YAPILANDIRMA BAŞVURUSU VE ÖDEME ŞARTLARI 2026: Vergi borcu yapılandırma başvuruları başladı mı, ne zamana kadar sürüyor? Borç yapılandırma kaç taksit?",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/galeri/vergi-borcu-yapilandirmasi-2026-vergi-borcu-yapilandirma-basvurulari-basladi-mi-ne-zamana-kadar-suruyor-borc-yapilandirma-kac-7716803",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "SSK ve Bağ-Kur prim borçlarına da yapılandırma",
+              "url": "https://www.bloomberght.com/ssk-ve-bag-kur-prim-borclarina-da-yapilandirma-3796694",
+              "source": "Bloomberght"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "ev",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Karadeniz&apos;in dik yamaçlarında katil peşinde: Cinayet zanlısı için İHA&apos;lar ve özel harekat devrede",
+              "url": "https://www.hurriyet.com.tr/gundem/karadenizin-dik-yamaclarinda-katil-pesinde-cinayet-zanlisi-icin-ihalar-ve-ozel-harekat-devrede-43406407",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Rize&apos;yi alarma geçiren cinayet: 2 bin ev tek tek arandı, İHA&apos;lar havalandı, ekipler arazide",
+              "url": "https://www.ntv.com.tr/turkiye/galeri-rizeyi-alarma-geciren-cinayet-2-bin-ev-tek-tek-arandi-ihalar-havalandi-ekipler-arazide-1754439",
+              "source": "NTV Haber"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "borsa istanbul kıymetli madenler ve taşlar piyasası",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Altın fiyatlarında son durum",
+              "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html",
+              "source": "TRT Haber"
+            },
+            {
+              "title": "Altının kilogram fiyatı 6 milyon 205 bin liraya yükseldi - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+              "url": "https://finans.mynet.com/haber/detay/ekonomi/altinin-kilogram-fiyati-6-milyon-205-bin-liraya-yukseldi/586108/",
+              "source": "Mynet Finans"
+            }
+          ],
+          "score": 1000
         },
         {
           "title": "karagümrük - vanspor",
@@ -240,6 +330,42 @@
           "score": 500
         },
         {
+          "title": "federal rezerv bankası",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "İşte Fed kararı öncesi masadaki senaryolar! Altın ve gümüşte satış baskısı neden arttı?",
+              "url": "https://bigpara.hurriyet.com.tr/altin/haber/iste-fed-karari-oncesi-masadaki-senaryolar-altin-ve-gumuste-satis-baskisi-neden-artti_ID102301670/",
+              "source": "Bigpara"
+            },
+            {
+              "title": "Gram altın güne nasıl başladı?",
+              "url": "https://www.trthaber.com/haber/ekonomi/gram-altin-gune-nasil-basladi-965789.html",
+              "source": "TRT Haber"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "eskişehirspor",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Karşıyaka zirve fırsatını tepti",
+              "url": "https://yerel-haberler.haberturk.com/izmir-haberleri/karsiyaka-zirve-firsatini-tepti-119544174",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Şehrin önemli isimleri ligin lideri olan Eskişehirspor’u tebrik etti İhlas Haber Ajansı",
+              "url": "https://www.iha.com.tr/eskisehir-haberleri/sehrin-onemli-isimleri-ligin-lideri-olan-eskisehirsporu-tebrik-etti-527627997",
+              "source": "İhlas Haber Ajansı"
+            }
+          ],
+          "score": 500
+        },
+        {
           "title": "düzce valiliği",
           "traffic": 200,
           "days": 1,
@@ -256,9 +382,63 @@
             }
           ],
           "score": 200
+        },
+        {
+          "title": "leyma coruña - real madrid",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Una semana para alejar fantasmas",
+              "url": "https://www.eurohoops.net/es/euroleague-es/2046136/una-semana-para-alejar-fantasmas/",
+              "source": "Eurohoops"
+            },
+            {
+              "title": "Smith Jr.: “No podemos confiarnos y tenemos que salir a darlo todo contra el Leyma Coruña”",
+              "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/ruedas-de-prensa/declaraciones-07-12-2026",
+              "source": "Real Madrid CF | Web Oficial"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "levent alpöge",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Türk Matematikçi Levent Alpöge, abc sanısını çözdüğünü iddia etti: Riemann hipotezinden 17 gün sonra yeni açıklama",
+              "url": "https://gazeteoksijen.com/dunya/turk-matematikci-levent-alpoge-abc-sanisini-cozdugunu-iddia-etti-riemann-hipotezinden-17-gun-sonra-yeni-aciklama-298676",
+              "source": "Gazete Oksijen"
+            },
+            {
+              "title": "Yapay zekayla matematiğin en zorlu problemlerine çözüm aranıyor",
+              "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-matematigin-en-zorlu-problemlerine-cozum-araniyor/4151462",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "tusaş anka",
+          "traffic": 100,
+          "days": 1,
+          "news": [
+            {
+              "title": "İlk 3 ANKA Endonezya Envanterinde: Sırada TB2 Var",
+              "url": "https://www.savunmasanayist.com/ilk-3-anka-endonezya-envanterinde-sirada-tb2-var/",
+              "source": "SavunmaSanayiST"
+            },
+            {
+              "title": "Endonezya Kara Kuvvetleri ANKA filosunu kurdu: İlk üç İHA hizmette",
+              "url": "https://envantermedya.com/endonezya-kara-kuvvetleri-anka-filosu-skadron-41/",
+              "source": "Envanter Medya"
+            }
+          ],
+          "score": 100
         }
       ],
-      "total": 10
+      "total": 20
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -266,9 +446,210 @@
       "color": "#8E8E93",
       "needs": [],
       "status": "ok",
-      "items": [],
-      "coveredDays": 0,
-      "total": 0
+      "items": [
+        {
+          "title": "Leroy Sané",
+          "article": "Leroy_Sané",
+          "views": 11296,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Leroy_San%C3%A9",
+          "score": 11296
+        },
+        {
+          "title": "Cumhuriyetçi Türk Partisi",
+          "article": "Cumhuriyetçi_Türk_Partisi",
+          "views": 6982,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi",
+          "score": 6982
+        },
+        {
+          "title": "Sıla Usar İncirli",
+          "article": "Sıla_Usar_İncirli",
+          "views": 5959,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli",
+          "score": 5959
+        },
+        {
+          "title": "2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri",
+          "article": "2026_Kuzey_Kıbrıs_Türk_Cumhuriyeti_genel_seçimleri",
+          "views": 5427,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/2026_Kuzey_K%C4%B1br%C4%B1s_T%C3%BCrk_Cumhuriyeti_genel_se%C3%A7imleri",
+          "score": 5427
+        },
+        {
+          "title": "AEK (futbol takımı)",
+          "article": "AEK_(futbol_takımı)",
+          "views": 4550,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/AEK_(futbol_tak%C4%B1m%C4%B1)",
+          "score": 4550
+        },
+        {
+          "title": "Hasan Küçükakyüz",
+          "article": "Hasan_Küçükakyüz",
+          "views": 4474,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Hasan_K%C3%BC%C3%A7%C3%BCkaky%C3%BCz",
+          "score": 4474
+        },
+        {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 3193,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 3193
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 3030,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 3030
+        },
+        {
+          "title": "Fabio Miretti",
+          "article": "Fabio_Miretti",
+          "views": 3003,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Fabio_Miretti",
+          "score": 3003
+        },
+        {
+          "title": "Erol Sayan",
+          "article": "Erol_Sayan",
+          "views": 2977,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Erol_Sayan",
+          "score": 2977
+        },
+        {
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 2756,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 2756
+        },
+        {
+          "title": "Âşık Veysel",
+          "article": "Âşık_Veysel",
+          "views": 2557,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/%C3%82%C5%9F%C4%B1k_Veysel",
+          "score": 2557
+        },
+        {
+          "title": "Tufan Erhürman",
+          "article": "Tufan_Erhürman",
+          "views": 2403,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Tufan_Erh%C3%BCrman",
+          "score": 2403
+        },
+        {
+          "title": "Toplumcu Demokrasi Partisi",
+          "article": "Toplumcu_Demokrasi_Partisi",
+          "views": 2233,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Toplumcu_Demokrasi_Partisi",
+          "score": 2233
+        },
+        {
+          "title": "Gülse Birsel",
+          "article": "Gülse_Birsel",
+          "views": 2168,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
+          "score": 2168
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 2149,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 2149
+        },
+        {
+          "title": "Vasip Şahin",
+          "article": "Vasip_Şahin",
+          "views": 2135,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Vasip_%C5%9Eahin",
+          "score": 2135
+        },
+        {
+          "title": "Davut Gül",
+          "article": "Davut_Gül",
+          "views": 2098,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Davut_G%C3%BCl",
+          "score": 2098
+        },
+        {
+          "title": "2022 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri",
+          "article": "2022_Kuzey_Kıbrıs_Türk_Cumhuriyeti_genel_seçimleri",
+          "views": 2043,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/2022_Kuzey_K%C4%B1br%C4%B1s_T%C3%BCrk_Cumhuriyeti_genel_se%C3%A7imleri",
+          "score": 2043
+        },
+        {
+          "title": "Ulusal Birlik Partisi (KKTC)",
+          "article": "Ulusal_Birlik_Partisi_(KKTC)",
+          "views": 2041,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Ulusal_Birlik_Partisi_(KKTC)",
+          "score": 2041
+        },
+        {
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 1963,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 1963
+        },
+        {
+          "title": "Ali Habeşoğlu",
+          "article": "Ali_Habeşoğlu",
+          "views": 1865,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Ali_Habe%C5%9Fo%C4%9Flu",
+          "score": 1865
+        },
+        {
+          "title": "Altı Üstü İstanbul",
+          "article": "Altı_Üstü_İstanbul",
+          "views": 1845,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Alt%C4%B1_%C3%9Cst%C3%BC_%C4%B0stanbul",
+          "score": 1845
+        },
+        {
+          "title": "Ekrem İmamoğlu",
+          "article": "Ekrem_İmamoğlu",
+          "views": 1841,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu",
+          "score": 1841
+        },
+        {
+          "title": "Daha 17 (dizi)",
+          "article": "Daha_17_(dizi)",
+          "views": 1773,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Daha_17_(dizi)",
+          "score": 1773
+        }
+      ],
+      "coveredDays": 1,
+      "total": 50
     }
   },
   "overall": [
@@ -283,12 +664,32 @@
       "total": 100
     },
     {
+      "title": "Leroy Sané",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 100
+      },
+      "total": 100
+    },
+    {
       "title": "emeklilik sistemi",
       "platforms": [
         "google"
       ],
       "parts": {
         "google": 97
+      },
+      "total": 97
+    },
+    {
+      "title": "Cumhuriyetçi Türk Partisi",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 97
       },
       "total": 97
     },
@@ -303,6 +704,16 @@
       "total": 93
     },
     {
+      "title": "Sıla Usar İncirli",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 93
+      },
+      "total": 93
+    },
+    {
       "title": "bandırma bordo bk - beşiktaş",
       "platforms": [
         "google"
@@ -313,7 +724,17 @@
       "total": 90
     },
     {
-      "title": "zeynep mestan",
+      "title": "Kuzey Kıbrıs Türk Cumhuriyeti",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 90
+      },
+      "total": 90
+    },
+    {
+      "title": "al-gharafa - al nassr",
       "platforms": [
         "google"
       ],
@@ -323,7 +744,17 @@
       "total": 87
     },
     {
-      "title": "karagümrük - vanspor",
+      "title": "AEK (futbol takımı)",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 87
+      },
+      "total": 87
+    },
+    {
+      "title": "zeynep mestan",
       "platforms": [
         "google"
       ],
@@ -333,7 +764,17 @@
       "total": 83
     },
     {
-      "title": "asgari ücret ne kadar",
+      "title": "Hasan Küçükakyüz",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 83
+      },
+      "total": 83
+    },
+    {
+      "title": "arda turan",
       "platforms": [
         "google"
       ],
@@ -343,7 +784,17 @@
       "total": 80
     },
     {
-      "title": "fatih terim",
+      "title": "Susuz Yaz",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 80
+      },
+      "total": 80
+    },
+    {
+      "title": "vergi borcu yapilandirma",
       "platforms": [
         "google"
       ],
@@ -353,7 +804,17 @@
       "total": 77
     },
     {
-      "title": "erzurum valiliği",
+      "title": "Bir sonraki Türkiye genel seçimleri",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 77
+      },
+      "total": 77
+    },
+    {
+      "title": "ev",
       "platforms": [
         "google"
       ],
@@ -363,12 +824,32 @@
       "total": 73
     },
     {
-      "title": "düzce valiliği",
+      "title": "Fabio Miretti",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 73
+      },
+      "total": 73
+    },
+    {
+      "title": "borsa istanbul kıymetli madenler ve taşlar piyasası",
       "platforms": [
         "google"
       ],
       "parts": {
         "google": 70
+      },
+      "total": 70
+    },
+    {
+      "title": "Erol Sayan",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 70
       },
       "total": 70
     }

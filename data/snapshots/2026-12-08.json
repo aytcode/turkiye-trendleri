@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-08",
+  "collectedAt": "2026-12-08T16:29:57.268Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "federal rezerv bankası",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "İşte Fed kararı öncesi masadaki senaryolar! Altın ve gümüşte satış baskısı neden arttı?",
+              "url": "https://bigpara.hurriyet.com.tr/altin/haber/iste-fed-karari-oncesi-masadaki-senaryolar-altin-ve-gumuste-satis-baskisi-neden-artti_ID102301670/",
+              "source": "Bigpara"
+            },
+            {
+              "title": "Gram altın güne nasıl başladı?",
+              "url": "https://www.trthaber.com/haber/ekonomi/gram-altin-gune-nasil-basladi-965789.html",
+              "source": "TRT Haber"
+            }
+          ]
+        },
+        {
+          "title": "eskişehirspor",
+          "traffic": 500,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Karşıyaka zirve fırsatını tepti",
+              "url": "https://yerel-haberler.haberturk.com/izmir-haberleri/karsiyaka-zirve-firsatini-tepti-119544174",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Şehrin önemli isimleri ligin lideri olan Eskişehirspor’u tebrik etti İhlas Haber Ajansı",
+              "url": "https://www.iha.com.tr/eskisehir-haberleri/sehrin-onemli-isimleri-ligin-lideri-olan-eskisehirsporu-tebrik-etti-527627997",
+              "source": "İhlas Haber Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "vergi borcu yapilandirma",
+          "traffic": 1000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "BORÇ YAPILANDIRMA BAŞVURUSU VE ÖDEME ŞARTLARI 2026: Vergi borcu yapılandırma başvuruları başladı mı, ne zamana kadar sürüyor? Borç yapılandırma kaç taksit?",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/galeri/vergi-borcu-yapilandirmasi-2026-vergi-borcu-yapilandirma-basvurulari-basladi-mi-ne-zamana-kadar-suruyor-borc-yapilandirma-kac-7716803",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "SSK ve Bağ-Kur prim borçlarına da yapılandırma",
+              "url": "https://www.bloomberght.com/ssk-ve-bag-kur-prim-borclarina-da-yapilandirma-3796694",
+              "source": "Bloomberght"
+            }
+          ]
+        },
+        {
+          "title": "ev",
+          "traffic": 1000,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Karadeniz&apos;in dik yamaçlarında katil peşinde: Cinayet zanlısı için İHA&apos;lar ve özel harekat devrede",
+              "url": "https://www.hurriyet.com.tr/gundem/karadenizin-dik-yamaclarinda-katil-pesinde-cinayet-zanlisi-icin-ihalar-ve-ozel-harekat-devrede-43406407",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Rize&apos;yi alarma geçiren cinayet: 2 bin ev tek tek arandı, İHA&apos;lar havalandı, ekipler arazide",
+              "url": "https://www.ntv.com.tr/turkiye/galeri-rizeyi-alarma-geciren-cinayet-2-bin-ev-tek-tek-arandi-ihalar-havalandi-ekipler-arazide-1754439",
+              "source": "NTV Haber"
+            }
+          ]
+        },
+        {
+          "title": "leyma coruña - real madrid",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Una semana para alejar fantasmas",
+              "url": "https://www.eurohoops.net/es/euroleague-es/2046136/una-semana-para-alejar-fantasmas/",
+              "source": "Eurohoops"
+            },
+            {
+              "title": "Smith Jr.: “No podemos confiarnos y tenemos que salir a darlo todo contra el Leyma Coruña”",
+              "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/ruedas-de-prensa/declaraciones-07-12-2026",
+              "source": "Real Madrid CF | Web Oficial"
+            }
+          ]
+        },
+        {
+          "title": "borsa istanbul kıymetli madenler ve taşlar piyasası",
+          "traffic": 1000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Altın fiyatlarında son durum",
+              "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html",
+              "source": "TRT Haber"
+            },
+            {
+              "title": "Altının kilogram fiyatı 6 milyon 205 bin liraya yükseldi - Finans haberlerinin doğru adresi - Mynet Finans Haber",
+              "url": "https://finans.mynet.com/haber/detay/ekonomi/altinin-kilogram-fiyati-6-milyon-205-bin-liraya-yukseldi/586108/",
+              "source": "Mynet Finans"
+            }
+          ]
+        },
+        {
+          "title": "levent alpöge",
+          "traffic": 200,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Türk Matematikçi Levent Alpöge, abc sanısını çözdüğünü iddia etti: Riemann hipotezinden 17 gün sonra yeni açıklama",
+              "url": "https://gazeteoksijen.com/dunya/turk-matematikci-levent-alpoge-abc-sanisini-cozdugunu-iddia-etti-riemann-hipotezinden-17-gun-sonra-yeni-aciklama-298676",
+              "source": "Gazete Oksijen"
+            },
+            {
+              "title": "Yapay zekayla matematiğin en zorlu problemlerine çözüm aranıyor",
+              "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-matematigin-en-zorlu-problemlerine-cozum-araniyor/4151462",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "tusaş anka",
+          "traffic": 100,
+          "rank": 8,
+          "news": [
+            {
+              "title": "İlk 3 ANKA Endonezya Envanterinde: Sırada TB2 Var",
+              "url": "https://www.savunmasanayist.com/ilk-3-anka-endonezya-envanterinde-sirada-tb2-var/",
+              "source": "SavunmaSanayiST"
+            },
+            {
+              "title": "Endonezya Kara Kuvvetleri ANKA filosunu kurdu: İlk üç İHA hizmette",
+              "url": "https://envantermedya.com/endonezya-kara-kuvvetleri-anka-filosu-skadron-41/",
+              "source": "Envanter Medya"
+            }
+          ]
+        },
+        {
+          "title": "al-gharafa - al nassr",
+          "traffic": 5000,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Video: Al Nassr&apos;ın Al Gharafa maçı öncesi basın toplantısı şakalaşma şovuna dönüştü!",
+              "url": "https://www.goal.com/tr/haber/video-al-nassr-in-al-gharafa-maci-oncesi-basin-toplantisi-sakalasma-sovuna-donustu/blt4f09e9f705dd6c05",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Al-Gharafa ile Al-Nassr Arasındaki Maç Tahmini: Zirve Yarışında Kritik Bir Nokta",
+              "url": "https://www.vietnam.vn/tr/nhan-dinh-al-gharafa-vs-al-nassr-diem-nong-cuoc-dua-top-dau",
+              "source": "Vietnam.vn"
+            }
+          ]
+        },
+        {
+          "title": "arda turan",
+          "traffic": 2000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Slovan Bratislava maçı öncesi... Ukrayna basınından dikkat çeken Arda Turan iddiası",
+              "url": "https://www.cumhuriyet.com.tr/spor/slovan-bratislava-maci-oncesi-ukrayna-basinindan-dikkat-ceken-arda-turan-iddiasi-2563104",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Shakhtar&apos;da 6 maçta 5 beraberlik: Arda Turan&apos;a sert eleştiri",
+              "url": "https://www.sozcu.com.tr/shakhtarda-6-macta-5-beraberlik-arda-turana-sert-elestiri-p387469",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

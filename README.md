@@ -35,15 +35,15 @@
 | # | Konu | Platform sayısı |
 |---:|---|---:|
 | 1 | kasımpaşa - göztepe | 1 |
-| 2 | emeklilik sistemi | 1 |
-| 3 | mezuniyet töreni | 1 |
-| 4 | bandırma bordo bk - beşiktaş | 1 |
-| 5 | zeynep mestan | 1 |
-| 6 | karagümrük - vanspor | 1 |
-| 7 | asgari ücret ne kadar | 1 |
-| 8 | fatih terim | 1 |
-| 9 | erzurum valiliği | 1 |
-| 10 | düzce valiliği | 1 |
+| 2 | Leroy Sané | 1 |
+| 3 | emeklilik sistemi | 1 |
+| 4 | Cumhuriyetçi Türk Partisi | 1 |
+| 5 | mezuniyet töreni | 1 |
+| 6 | Sıla Usar İncirli | 1 |
+| 7 | bandırma bordo bk - beşiktaş | 1 |
+| 8 | Kuzey Kıbrıs Türk Cumhuriyeti | 1 |
+| 9 | al-gharafa - al nassr | 1 |
+| 10 | AEK (futbol takımı) | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
