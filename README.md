@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | kasımpaşa - göztepe | 1 |
-| 2 | Leroy Sané | 1 |
-| 3 | emeklilik sistemi | 1 |
-| 4 | Cumhuriyetçi Türk Partisi | 1 |
-| 5 | mezuniyet töreni | 1 |
-| 6 | Sıla Usar İncirli | 1 |
-| 7 | bandırma bordo bk - beşiktaş | 1 |
-| 8 | Kuzey Kıbrıs Türk Cumhuriyeti | 1 |
-| 9 | al-gharafa - al nassr | 1 |
-| 10 | AEK (futbol takımı) | 1 |
+| 1 | real madrid arsenal | 1 |
+| 2 | Bekir Bozdağ | 1 |
+| 3 | göztepe | 1 |
+| 4 | Necati Akpınar | 1 |
+| 5 | emeklilik sistemi | 1 |
+| 6 | AEK (futbol takımı) | 1 |
+| 7 | mezuniyet töreni | 1 |
+| 8 | Susuz Yaz | 1 |
+| 9 | bandırma bordo bk - beşiktaş | 1 |
+| 10 | Leroy Sané | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
