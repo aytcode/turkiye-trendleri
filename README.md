@@ -39,11 +39,11 @@
 | 3 | göztepe | 1 |
 | 4 | Necati Akpınar | 1 |
 | 5 | emeklilik sistemi | 1 |
-| 6 | AEK (futbol takımı) | 1 |
+| 6 | Muhterem İnce | 1 |
 | 7 | mezuniyet töreni | 1 |
-| 8 | Susuz Yaz | 1 |
+| 8 | AEK (futbol takımı) | 1 |
 | 9 | bandırma bordo bk - beşiktaş | 1 |
-| 10 | Leroy Sané | 1 |
+| 10 | Susuz Yaz | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
