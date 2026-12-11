@@ -35,15 +35,15 @@
 | # | Konu | Platform sayısı |
 |---:|---|---:|
 | 1 | real madrid arsenal | 1 |
-| 2 | Bekir Bozdağ | 1 |
+| 2 | Necati Akpınar | 1 |
 | 3 | göztepe | 1 |
-| 4 | Necati Akpınar | 1 |
+| 4 | Bekir Bozdağ | 1 |
 | 5 | emeklilik sistemi | 1 |
 | 6 | Muhterem İnce | 1 |
 | 7 | mezuniyet töreni | 1 |
 | 8 | AEK (futbol takımı) | 1 |
 | 9 | bandırma bordo bk - beşiktaş | 1 |
-| 10 | Susuz Yaz | 1 |
+| 10 | 2027 UEFA ülkeler sıralaması | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

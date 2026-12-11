@@ -13,8 +13,8 @@
   "end": "2026-12-13",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-10T20:43:55.508Z",
-  "snapshotDays": 4,
+  "generatedAt": "2026-12-11T21:51:34.058Z",
+  "snapshotDays": 5,
   "activeSources": [
     "google",
     "wikipedia"
@@ -186,6 +186,24 @@
           "score": 5000
         },
         {
+          "title": "taşacak bu deniz canlı izle",
+          "traffic": 5000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Taşacak Bu Deniz | 42. Bölüm Fragmanı",
+              "url": "https://www.trt1.com.tr/diziler/tasacak-bu-deniz/fragman/42-bolum-fragmani",
+              "source": "TRT1"
+            },
+            {
+              "title": "Taşacak Bu Deniz dizisinin son bölümünde ne oldu? Taşacak Bu Deniz dizisinin yeni bölümü var mı?",
+              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/tasacak-bu-deniz-dizisinin-son-bolumunde-ne-oldu-tasacak-bu-deniz-dizisinin-yeni-bolumu-var-mi-2564106",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "score": 5000
+        },
+        {
           "title": "zeynep mestan",
           "traffic": 2000,
           "days": 1,
@@ -253,6 +271,24 @@
               "title": "Kahramanmaraş&apos;ta memur adaylarına ücretsiz KPSS desteği",
               "url": "https://www.kahramantv.com/kahramanmarasta-memur-adaylarina-ucretsiz-kpss-destegi",
               "source": "kahramantv"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "burak yılmaz",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Burak Yılmaz&apos;dan istifa tepkilerinin ardından açıklama: &apos;Sözümü tutacağım&apos;",
+              "url": "https://www.cumhuriyet.com.tr/spor/burak-yilmaz-dan-istifa-tepkilerinin-ardindan-aciklama-sozumu-tutacagim-2564161",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Arca Çorum FK – Amed Sportif Faaliyetler maçının ardından",
+              "url": "https://www.dha.com.tr/spor/arca-corum-fk-amed-sportif-faaliyetler-macinin-ardindan-2999218",
+              "source": "DHA | Demirören Haber Ajansı"
             }
           ],
           "score": 2000
@@ -366,6 +402,24 @@
           "score": 1000
         },
         {
+          "title": "gram altın fiyatı",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Altın resmen sarsıldı! İşte sert düşüşün arkasındaki neden",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/altin-resmen-sarsildi-iste-sert-dususun-arkasindaki-neden-7719386",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "Bugün Altın Fiyatları 11 Aralık 2026 Canlı ve Anlık: 1 Gram altın, çeyrek altın ve Cumhuriyet altını bugün ne kadar? Altın fiyatları ne kadar, kaç TL?",
+              "url": "https://bigpara.hurriyet.com.tr/altin-haberleri/galeri-altin-fiyatlari-11-aralik-2026-gram-altin-ceyrek-altin-ve-cumhuriyet-altini-bugun-ne-kadar_ID102304437/",
+              "source": "Bigpara"
+            }
+          ],
+          "score": 1000
+        },
+        {
           "title": "karagümrük - vanspor",
           "traffic": 500,
           "days": 1,
@@ -472,63 +526,9 @@
             }
           ],
           "score": 500
-        },
-        {
-          "title": "aral şimşir",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Jablonec maçı hazırlıklarımız tamamlandı",
-              "url": "https://www.trabzonspor.org.tr/news/jablonec-maci-hazirliklarimiz-tamamlandi-09-12-2026",
-              "source": "Trabzonspor Kulübü Resmi Web Sitesi"
-            },
-            {
-              "title": "Trabzonspor Teknik Direktörü Thomas Reis&apos;ten Jablonec maçı öncesi ilk 8 mesajı! Muçi&apos;den final sözleri",
-              "url": "https://www.ahaber.com.tr/spor/trabzonspor/2026/12/09/trabzonsporda-thomas-reisten-jablonec-maci-oncesi-ilk-8-mesaji-ernest-muciden-final-aciklamasi",
-              "source": "A Haber"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "canlı now tv",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Yeraltı - 26. Bölüm 2. Fragmanı",
-              "url": "https://www.nowtv.com.tr/Yeralti/fragman/26-Bolum-2-Fragman",
-              "source": "NOW"
-            },
-            {
-              "title": "Bir oyuncu veda etmişti: Yeraltı dizisine yeni isim geliyor",
-              "url": "https://www.sozcu.com.tr/bir-oyuncu-veda-etmisti-yeralti-dizisinde-yeni-isim-geliyor-p388160",
-              "source": "Sözcü Gazetesi"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "taylan bulut",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Taylan Bulut \"Süper Lig&apos;in en iyi futbolcusu kim?\" sorusuna hiç düşünmeden cevap verdi",
-              "url": "https://www.ntvspor.net/futbol/galeri-taylan-bulut-super-ligin-en-iyi-futbolcusu-kim-sorusuna-hic-dusunmeden-cevap-verdi-434398",
-              "source": "NTVSpor"
-            },
-            {
-              "title": "Taylan Bulut Süper Lig&apos;in en iyi futbolcusunu açıkladı",
-              "url": "https://www.sozcu.com.tr/taylan-bulut-super-ligin-en-iyi-futbolcusunu-acikladi-p387741",
-              "source": "Sözcü Gazetesi"
-            }
-          ],
-          "score": 500
         }
       ],
-      "total": 40
+      "total": 50
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -538,207 +538,207 @@
       "status": "ok",
       "items": [
         {
-          "title": "Bekir Bozdağ",
-          "article": "Bekir_Bozdağ",
-          "views": 232998,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Bekir_Bozda%C4%9F",
-          "score": 232998
-        },
-        {
           "title": "Necati Akpınar",
           "article": "Necati_Akpınar",
-          "views": 195436,
-          "days": 3,
+          "views": 251235,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 195436
+          "score": 251235
+        },
+        {
+          "title": "Bekir Bozdağ",
+          "article": "Bekir_Bozdağ",
+          "views": 243964,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Bekir_Bozda%C4%9F",
+          "score": 243964
         },
         {
           "title": "Muhterem İnce",
           "article": "Muhterem_İnce",
-          "views": 51960,
-          "days": 2,
+          "views": 63009,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Muhterem_%C4%B0nce",
-          "score": 51960
+          "score": 63009
         },
         {
           "title": "AEK (futbol takımı)",
           "article": "AEK_(futbol_takımı)",
-          "views": 35042,
-          "days": 3,
+          "views": 35890,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/AEK_(futbol_tak%C4%B1m%C4%B1)",
-          "score": 35042
-        },
-        {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 20985,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 20985
+          "score": 35890
         },
         {
           "title": "2027 UEFA ülkeler sıralaması",
           "article": "2027_UEFA_ülkeler_sıralaması",
-          "views": 14919,
-          "days": 3,
+          "views": 33981,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 14919
-        },
-        {
-          "title": "Leroy Sané",
-          "article": "Leroy_Sané",
-          "views": 13967,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Leroy_San%C3%A9",
-          "score": 13967
-        },
-        {
-          "title": "Levent Alpöge",
-          "article": "Levent_Alpöge",
-          "views": 10185,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
-          "score": 10185
-        },
-        {
-          "title": "Cumhuriyetçi Türk Partisi",
-          "article": "Cumhuriyetçi_Türk_Partisi",
-          "views": 8887,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi",
-          "score": 8887
-        },
-        {
-          "title": "Sıla Usar İncirli",
-          "article": "Sıla_Usar_İncirli",
-          "views": 8877,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli",
-          "score": 8877
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 8749,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 8749
-        },
-        {
-          "title": "II. Mehmed",
-          "article": "II._Mehmed",
-          "views": 8120,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 8120
-        },
-        {
-          "title": "Karamanoğulları Beyliği",
-          "article": "Karamanoğulları_Beyliği",
-          "views": 8034,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Karamano%C4%9Fullar%C4%B1_Beyli%C4%9Fi",
-          "score": 8034
-        },
-        {
-          "title": "Hasan Küçükakyüz",
-          "article": "Hasan_Küçükakyüz",
-          "views": 7848,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Hasan_K%C3%BC%C3%A7%C3%BCkaky%C3%BCz",
-          "score": 7848
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 7845,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 7845
-        },
-        {
-          "title": "Recep Tayyip Erdoğan",
-          "article": "Recep_Tayyip_Erdoğan",
-          "views": 7806,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 7806
-        },
-        {
-          "title": "Beşiktaş Kültür Merkezi",
-          "article": "Beşiktaş_Kültür_Merkezi",
-          "views": 7749,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_K%C3%BClt%C3%BCr_Merkezi",
-          "score": 7749
-        },
-        {
-          "title": "2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri",
-          "article": "2026_Kuzey_Kıbrıs_Türk_Cumhuriyeti_genel_seçimleri",
-          "views": 7248,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/2026_Kuzey_K%C4%B1br%C4%B1s_T%C3%BCrk_Cumhuriyeti_genel_se%C3%A7imleri",
-          "score": 7248
-        },
-        {
-          "title": "Yılmaz Erdoğan",
-          "article": "Yılmaz_Erdoğan",
-          "views": 7159,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Y%C4%B1lmaz_Erdo%C4%9Fan",
-          "score": 7159
-        },
-        {
-          "title": "Âşık Veysel",
-          "article": "Âşık_Veysel",
-          "views": 7088,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/%C3%82%C5%9F%C4%B1k_Veysel",
-          "score": 7088
-        },
-        {
-          "title": "Ayasofya Stadyumu",
-          "article": "Ayasofya_Stadyumu",
-          "views": 6817,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Ayasofya_Stadyumu",
-          "score": 6817
-        },
-        {
-          "title": "2026 UEFA ülkeler sıralaması",
-          "article": "2026_UEFA_ülkeler_sıralaması",
-          "views": 6223,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/2026_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 6223
-        },
-        {
-          "title": "LASK",
-          "article": "LASK",
-          "views": 6147,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/LASK",
-          "score": 6147
-        },
-        {
-          "title": "Gülse Birsel",
-          "article": "Gülse_Birsel",
-          "views": 5990,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
-          "score": 5990
+          "score": 33981
         },
         {
           "title": "Regaip Kandili",
           "article": "Regaip_Kandili",
-          "views": 5939,
-          "days": 3,
+          "views": 27362,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Regaip_Kandili",
-          "score": 5939
+          "score": 27362
+        },
+        {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 22881,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 22881
+        },
+        {
+          "title": "Leroy Sané",
+          "article": "Leroy_Sané",
+          "views": 14331,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Leroy_San%C3%A9",
+          "score": 14331
+        },
+        {
+          "title": "Levent Alpöge",
+          "article": "Levent_Alpöge",
+          "views": 14304,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
+          "score": 14304
+        },
+        {
+          "title": "2026 UEFA ülkeler sıralaması",
+          "article": "2026_UEFA_ülkeler_sıralaması",
+          "views": 13948,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/2026_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
+          "score": 13948
+        },
+        {
+          "title": "2016 Beşiktaş saldırıları",
+          "article": "2016_Beşiktaş_saldırıları",
+          "views": 12788,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/2016_Be%C5%9Fikta%C5%9F_sald%C4%B1r%C4%B1lar%C4%B1",
+          "score": 12788
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 11649,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 11649
+        },
+        {
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 10335,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 10335
+        },
+        {
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 10141,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 10141
+        },
+        {
+          "title": "Yılmaz Erdoğan",
+          "article": "Yılmaz_Erdoğan",
+          "views": 9693,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Y%C4%B1lmaz_Erdo%C4%9Fan",
+          "score": 9693
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 9624,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 9624
+        },
+        {
+          "title": "Karamanoğulları Beyliği",
+          "article": "Karamanoğulları_Beyliği",
+          "views": 9434,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Karamano%C4%9Fullar%C4%B1_Beyli%C4%9Fi",
+          "score": 9434
+        },
+        {
+          "title": "Beşiktaş Kültür Merkezi",
+          "article": "Beşiktaş_Kültür_Merkezi",
+          "views": 9363,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_K%C3%BClt%C3%BCr_Merkezi",
+          "score": 9363
+        },
+        {
+          "title": "Sıla Usar İncirli",
+          "article": "Sıla_Usar_İncirli",
+          "views": 9288,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli",
+          "score": 9288
+        },
+        {
+          "title": "Cumhuriyetçi Türk Partisi",
+          "article": "Cumhuriyetçi_Türk_Partisi",
+          "views": 9155,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi",
+          "score": 9155
+        },
+        {
+          "title": "Âşık Veysel",
+          "article": "Âşık_Veysel",
+          "views": 8867,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/%C3%82%C5%9F%C4%B1k_Veysel",
+          "score": 8867
+        },
+        {
+          "title": "Hasan Küçükakyüz",
+          "article": "Hasan_Küçükakyüz",
+          "views": 8739,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Hasan_K%C3%BC%C3%A7%C3%BCkaky%C3%BCz",
+          "score": 8739
+        },
+        {
+          "title": "Gadi Ayzenkot",
+          "article": "Gadi_Ayzenkot",
+          "views": 8292,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Gadi_Ayzenkot",
+          "score": 8292
+        },
+        {
+          "title": "Gülse Birsel",
+          "article": "Gülse_Birsel",
+          "views": 7793,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
+          "score": 7793
+        },
+        {
+          "title": "2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri",
+          "article": "2026_Kuzey_Kıbrıs_Türk_Cumhuriyeti_genel_seçimleri",
+          "views": 7565,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/2026_Kuzey_K%C4%B1br%C4%B1s_T%C3%BCrk_Cumhuriyeti_genel_se%C3%A7imleri",
+          "score": 7565
         }
       ],
-      "coveredDays": 3,
+      "coveredDays": 4,
       "total": 50
     }
   },
@@ -754,7 +754,7 @@
       "total": 100
     },
     {
-      "title": "Bekir Bozdağ",
+      "title": "Necati Akpınar",
       "platforms": [
         "wikipedia"
       ],
@@ -774,7 +774,7 @@
       "total": 97
     },
     {
-      "title": "Necati Akpınar",
+      "title": "Bekir Bozdağ",
       "platforms": [
         "wikipedia"
       ],
@@ -834,7 +834,7 @@
       "total": 87
     },
     {
-      "title": "Susuz Yaz",
+      "title": "2027 UEFA ülkeler sıralaması",
       "platforms": [
         "wikipedia"
       ],
@@ -854,7 +854,7 @@
       "total": 83
     },
     {
-      "title": "2027 UEFA ülkeler sıralaması",
+      "title": "Regaip Kandili",
       "platforms": [
         "wikipedia"
       ],
@@ -864,19 +864,7 @@
       "total": 83
     },
     {
-      "title": "levent alpöge",
-      "platforms": [
-        "google",
-        "wikipedia"
-      ],
-      "parts": {
-        "google": 3,
-        "wikipedia": 77
-      },
-      "total": 80
-    },
-    {
-      "title": "zeynep mestan",
+      "title": "taşacak bu deniz canlı izle",
       "platforms": [
         "google"
       ],
@@ -886,7 +874,7 @@
       "total": 80
     },
     {
-      "title": "Leroy Sané",
+      "title": "Susuz Yaz",
       "platforms": [
         "wikipedia"
       ],
@@ -896,7 +884,7 @@
       "total": 80
     },
     {
-      "title": "arda turan",
+      "title": "zeynep mestan",
       "platforms": [
         "google"
       ],
@@ -906,7 +894,27 @@
       "total": 77
     },
     {
-      "title": "Cumhuriyetçi Türk Partisi",
+      "title": "Leroy Sané",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 77
+      },
+      "total": 77
+    },
+    {
+      "title": "arda turan",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 73
+      },
+      "total": 73
+    },
+    {
+      "title": "Levent Alpöge",
       "platforms": [
         "wikipedia"
       ],
@@ -916,17 +924,7 @@
       "total": 73
     },
     {
-      "title": "kahramanmaraş",
-      "platforms": [
-        "google"
-      ],
-      "parts": {
-        "google": 70
-      },
-      "total": 70
-    },
-    {
-      "title": "Sıla Usar İncirli",
+      "title": "2026 UEFA ülkeler sıralaması",
       "platforms": [
         "wikipedia"
       ],
@@ -936,7 +934,7 @@
       "total": 70
     },
     {
-      "title": "vergi borcu yapilandirma",
+      "title": "kahramanmaraş",
       "platforms": [
         "google"
       ],
