@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-12",
+  "collectedAt": "2026-12-12T20:33:59.870Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "dune 2",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
+              "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/",
+              "source": "Rotten Tomatoes"
+            },
+            {
+              "title": "Dune: Part Three (2026) | Movie Review",
+              "url": "https://www.deepfocusreview.com/reviews/dune-part-three/",
+              "source": "Deep Focus Review"
+            }
+          ]
+        },
+        {
+          "title": "tahkim kurulu",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Tahkim Kurulu&apos;ndan Galatasaray&apos;a ret",
+              "url": "https://www.trtspor.com.tr/haber/futbol/tahkim-kurulundan-galatasaraya-ret-34500706",
+              "source": "TRTSpor"
+            },
+            {
+              "title": "TFF&apos;den Galatasaray&apos;a kötü haber: Karar açıklandı",
+              "url": "https://halktv.com.tr/spor/tffden-galatasaraya-kotu-haber-karar-aciklandi-1064225h",
+              "source": "Halk TV"
+            }
+          ]
+        },
+        {
+          "title": "eş",
+          "traffic": 10000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Yargıtay kararını verdi: Eşi ile vakit geçirmeyen koca tazminat ödeyecek",
+              "url": "https://www.sozcu.com.tr/yargitay-kararini-verdi-esi-ile-vakit-gecirmeyen-koca-tazminat-odeyecek-p389057",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Tatil planı yapan eşler iki kez düşünsün: Hem boşanma nedeni sayıldı hem de tazminat ödeyecek",
+              "url": "https://www.hurriyet.com.tr/gundem/tek-basina-tatil-plani-yapan-esler-iki-kez-dusunsun-bosanma-nedeni-sayildi-43411246",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "nice - lens",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "CANLI | Como - Bologna maçı başladı",
+              "url": "https://www.canligaste.com/canli-como-bologna-maci-basladi/970721/",
+              "source": "Canlı Gaste"
+            },
+            {
+              "title": "Nice Lens maçı canlı izle! beIN SPORTS 2 yayın ekranı",
+              "url": "https://www.turkgun.com/futbol/nice-lens-maci-canli-izle/425524",
+              "source": "Türkgün"
+            }
+          ]
+        },
+        {
+          "title": "kai cenat",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Kai Cenat Honors Chadwick Boseman During Marvel Marathon",
+              "url": "https://demokratis.co.id/en/kai-cenat-chadwick-boseman-tribute",
+              "source": "Demokratis.co.id"
+            },
+            {
+              "title": "Kai Cenat Gets Emotional Remembering Chadwick Boseman During Black Panther: Wakanda Forever Tribute",
+              "url": "https://sports.ndtv.com/us/us-streamers/kai-cenat-gets-emotional-remembering-chadwick-boseman-during-black-panther-wakanda-forever-tribute-12454179",
+              "source": "NDTV Sports"
+            }
+          ]
+        },
+        {
+          "title": "málaga cf - barselona",
+          "traffic": 10000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Málaga 0-6 Barcelona: resumen, goles y resultado",
+              "url": "https://as.com/futbol/primera/malaga-barcelona-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+              "source": "Diario AS"
+            },
+            {
+              "title": "Fermín López firma doblete en La Rosaleda antes del descanso",
+              "url": "https://www.tufutbolero.com/novedades/fermin-lopez-firma-doblete-en-la-rosaleda-antes-del-descanso-060cc3",
+              "source": "Tu Futbolero"
+            }
+          ]
+        },
+        {
+          "title": "kin anlamındaki kelimenin tdk güncel türkçe sözlükteki doğru yazılışı hangisidir",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Kim Milyoner Olmak İster&apos;in son bölümüne damga vuran sorular... İşte yarışmacılara yöneltilen dikkat çekici sorular",
+              "url": "https://www.atv.com.tr/kim-milyoner-olmak-ister/galeri/kim-milyoner-olmak-isterin-son-bolumune-damga-vuran-sorular",
+              "source": "ATV"
+            },
+            {
+              "title": "Kim Milyoner Olmak İster’de TDK sorusu gündem oldu! Kin anlamına gelen kelimenin doğru yazılışı garaz mı garez mi?",
+              "url": "https://www.sabah.com.tr/galeri/yasam/kim-milyoner-olmak-isterde-tdk-sorusu-gundem-oldu-kin-anlamina-gelen-kelimenin-dogru-yazilisi-hangisi",
+              "source": "Sabah"
+            }
+          ]
+        },
+        {
+          "title": "málaga cf vs fc barcelona standings",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Malaga 0-6 Barcelona: Barca put six past La Liga strugglers",
+              "url": "https://www.bbc.com/sport/football/live/cwy7r1zl11l6t",
+              "source": "BBC"
+            },
+            {
+              "title": "Licensable picture: Malaga CF v FC Barcelona - LaLiga EA Sports 2026/27",
+              "url": "https://www.reutersconnect.com/item/malaga-cf-v-fc-barcelona-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMENCSzBTVg",
+              "source": "Reuters Connect"
+            }
+          ]
+        },
+        {
+          "title": "charles de gaulle",
+          "traffic": 2000,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Strikes planned at these key European airports in lead-up to Christmas",
+              "url": "https://www.the-independent.com/travel/news-and-advice/paris-airport-staff-strike-charles-de-gaulle-b3097570.html",
+              "source": "The Independent"
+            },
+            {
+              "title": "Eurostar Strike Delays December 11: Paris Cancellations & Refunds",
+              "url": "https://www.traveltourister.com/news/paris-cdg-orly-strike-december-17-20-2026-adp-cgt-fo-notice-first-christmas-weekend-air-france-crews-december-26-queues-eu261-guide/",
+              "source": "Travel Tourister"
+            }
+          ]
+        },
+        {
+          "title": "hitler nobel barış ödülü",
+          "traffic": 1000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Hangisi, 1901&apos;den beri verilmekte olan Nobel Barış Ödülü&apos;ne aday gösterilenlerden biri değildir?",
+              "url": "https://www.atv.com.tr/kim-milyoner-olmak-ister/hangisi-1901den-beri-verilmekte-olan-nobel-baris-odulune-aday-gosterilenlerden-biri-degildir/ozelvideo/izle",
+              "source": "ATV"
+            },
+            {
+              "title": "Milyoner&apos;de nefes kesen anlar! 1 milyon liralık soruya doğru yanıt verdi",
+              "url": "https://www.ahaber.com.tr/video/televizyon-videolari/milyonerde-nefes-kesen-anlar-1-milyon-liralik-soruya-dogru-yanit-verdi",
+              "source": "A Haber"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
