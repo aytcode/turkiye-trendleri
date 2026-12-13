@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-13",
+  "collectedAt": "2026-12-13T19:49:52.307Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "real madrid vs osasuna",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Osasuna threaten Mourinho with Real Madrid&apos;s favourite weapon: who will have the last laugh at the Bernabéu?",
+              "url": "https://www.goal.com/en/news/osasuna-threaten-mourinho-with-real-madrid-s-favourite-weapon-who-will-have-the-last-laugh-at-the-bernabeu/bltcc04889255b7bff5",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Hasta El Final? | Dec 13th, 2026",
+              "url": "https://www.managingmadrid.com/general/116668/hasta-el-final-dec-13th-2026",
+              "source": "Managing Madrid"
+            }
+          ]
+        },
+        {
+          "title": "ajax",
+          "traffic": 500,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Tolu kan tegen SC Cambuur iets presteren wat bij Ajax in vijftien jaar slechts één speler lukte",
+              "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/tolu-arokodare-ajax-sc-cambuur-sebastien-haller-record",
+              "source": "FCUpdate.nl"
+            },
+            {
+              "title": "Kiest Míchel met Bounida voor de meest logische vervanger van Berghuis?",
+              "url": "https://www.ajaxshowtime.com/bijzaken-en-geruchten/kiest-michel-met-bounida-voor-de-meest-logische-vervanger-van-berghuis",
+              "source": "Ajax Showtime"
+            }
+          ]
+        },
+        {
+          "title": "bein sports özet",
+          "traffic": 500,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Galatasaray&apos;da Batrakov şov: Sneijder&apos;i geride bıraktı, bir ilki başardı!",
+              "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-batrakov-sov-sneijderi-geride-birakti-bir-ilki-basardi-43412029",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Eyüpspor 0-4 Galatasaray",
+              "url": "https://www.galatasaray.org/haber/futbol/eyupspor-0-4-galatasaray/61620",
+              "source": "GALATASARAY.ORG"
+            }
+          ]
+        },
+        {
+          "title": "lyon - marsilya",
+          "traffic": 500,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Olympico yolculuğu TGV ile! Marsilya, Lyon&apos;daki kritik Ligue 1 maçı için hızlı trene geçti",
+              "url": "https://www.goal.com/tr/haber/olympico-yolculugu-tgv-ile-marsilya-lyon-daki-kritik-ligue-1-maci-icin-hizli-trene-gecti/blt12242b051ecc3996",
+              "source": "Goal.com"
+            },
+            {
+              "title": "CANLI SKOR TAKİBİ! Lyon-Marsilya maçı ne zaman, saat kaçta ve hangi kanalda?",
+              "url": "https://www.fotomac.com.tr/fransaligue1/2026/12/13/lyon-marsilya-maci-ne-zaman-saat-kacta-ve-hangi-kanalda",
+              "source": "Fotomaç"
+            }
+          ]
+        },
+        {
+          "title": "real madrid - osasuna maç kadrosu",
+          "traffic": 1000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Vinicius&apos;un durumu ne? Real Madrid&apos;in Osasuna maçı ilk 11&apos;inde dikkat çeken değişiklikler",
+              "url": "https://www.goal.com/tr/haber/vinicius-un-durumu-ne-real-madrid-in-osasuna-maci-ilk-11-inde-dikkat-ceken-degisiklikler/blt8fc851de29b61517",
+              "source": "Goal.com"
+            },
+            {
+              "title": "REAL MADRID - OSASUNA 🔴 || Real Madrid – Osasuna maçı ne zaman, hangi kanalda, saat kaçta? Arda Güler ilk 11’de mi?",
+              "url": "https://www.hurriyet.com.tr/sporarena/real-madrid-osasuna-maci-ne-zaman-hangi-kanalda-saat-kacta-arda-guler-ilk-11de-mi-43412599",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "mbappe",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Mikel Arteta just paid Jose Mourinho the ultimate compliment",
+              "url": "https://therealchamps.com/mikel-arteta-just-paid-jose-mourinho-the-ultimate-compliment",
+              "source": "The Real Champs"
+            },
+            {
+              "title": "Mbappé Hits 108 Goals in First 125 Real Madrid Matches After Arsenal Brace",
+              "url": "https://www.managingmadrid.com/real-madrid-cf-players/116597/mbappe-108-goals-125-matches-real-madrid-arsenal-diomande-psg-comparison",
+              "source": "Managing Madrid"
+            }
+          ]
+        },
+        {
+          "title": "lig tv",
+          "traffic": 200,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Crystal Palace - Manchester United maçı ne zaman, saat kaçta, hangi kanalda?",
+              "url": "https://www.hurriyet.com.tr/sporarena/crystal-palace-manchester-united-maci-ne-zaman-saat-kacta-hangi-kanalda-43413083",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "“Ben teknik direktör DEĞİLİM!” Pochettino, Manchester United&apos;da daha geniş yetki istiyor",
+              "url": "https://www.goal.com/tr/haber/ben-teknik-direktor-degilim-mauricio-pochettino-transferler-ve-performans-uzerinde-soz-sahibi-olmak-isteyerek-manchester-united-daki-unvani-reddetti/blt8ba6acf142c90cab",
+              "source": "Goal.com"
+            }
+          ]
+        },
+        {
+          "title": "الريال ضد أوساسونا",
+          "traffic": 2000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "مباشر مباراة ريال مدريد ضد أوساسونا في الدوري الإسباني",
+              "url": "https://www.aljazeera.net/sport/liveblog/2026/12/13/%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%A3%D9%88%D8%B3%D8%A7%D8%B3%D9%88%D9%86%D8%A7-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1",
+              "source": "الجزيرة نت"
+            },
+            {
+              "title": "موقف فينيسيوس؟ التشكيل المتوقع لريال مدريد أمام أوساسونا",
+              "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%82%D9%81-%D9%81%D9%8A%D9%86%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%94%D9%88%D8%B3%D8%A7%D8%B3%D9%88%D9%86%D8%A7/blt2f34dc8d5cc16876",
+              "source": "Kooora"
+            }
+          ]
+        },
+        {
+          "title": "keanu reeves",
+          "traffic": 500,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Patrick Wilson Joining Keanu Reeves in James Wan’s ‘The Gangster, The Cop, The Devil’ (Exclusive)",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-keanu-reeves-james-wan-1236775024/",
+              "source": "The Hollywood Reporter"
+            },
+            {
+              "title": "Patrick Wilson Reteaming With James Wan on ‘The Gangster, the Cop, the Devil’ Remake",
+              "url": "https://bloody-disgusting.com/movie/3978348/patrick-wilson-reteaming-with-james-wan-on-the-gangster-the-cop-the-devil-remake/",
+              "source": "Bloody Disgusting"
+            }
+          ]
+        },
+        {
+          "title": "özet",
+          "traffic": 1000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Rennes, Monaco&apos;yu ezdi ve Walid Regragui&apos;yi karşılamaya hazırlanıyor",
+              "url": "https://www.goal.com/tr/haber/rennes-monaco-yu-ezdi-ve-walid-regragui-yi-karsilamaya-hazirlaniyor/blt8231723f1501e2bc",
+              "source": "Goal.com"
+            },
+            {
+              "title": "CANLI GOL | Rennes 1-0 Monaco - Eliezer Mayenda Dossou (25. dakika)",
+              "url": "https://www.canligaste.com/canli-gol-rennes-1-0-monaco-eliezer-mayenda-dossou-25-dakika/971254/",
+              "source": "Canlı Gaste"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

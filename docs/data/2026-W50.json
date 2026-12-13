@@ -13,8 +13,8 @@
   "end": "2026-12-13",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-12T20:33:59.870Z",
-  "snapshotDays": 6,
+  "generatedAt": "2026-12-13T19:49:52.307Z",
+  "snapshotDays": 7,
   "activeSources": [
     "google",
     "wikipedia"
@@ -366,6 +366,24 @@
           "score": 2000
         },
         {
+          "title": "الريال ضد أوساسونا",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "مباشر مباراة ريال مدريد ضد أوساسونا في الدوري الإسباني",
+              "url": "https://www.aljazeera.net/sport/liveblog/2026/12/13/%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%B6%D8%AF-%D8%A3%D9%88%D8%B3%D8%A7%D8%B3%D9%88%D9%86%D8%A7-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1",
+              "source": "الجزيرة نت"
+            },
+            {
+              "title": "موقف فينيسيوس؟ التشكيل المتوقع لريال مدريد أمام أوساسونا",
+              "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%82%D9%81-%D9%81%D9%8A%D9%86%D9%8A%D8%B3%D9%8A%D9%88%D8%B3-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%94%D9%88%D8%B3%D8%A7%D8%B3%D9%88%D9%86%D8%A7/blt2f34dc8d5cc16876",
+              "source": "Kooora"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "vergi borcu yapilandirma",
           "traffic": 1000,
           "days": 1,
@@ -508,27 +526,9 @@
             }
           ],
           "score": 1000
-        },
-        {
-          "title": "karagümrük - vanspor",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Fatih Karagümrük - Vanspor maçı ne zaman, saat kaçta, hangi kanalda?",
-              "url": "https://www.hurriyet.com.tr/sporarena/fatih-karagumruk-vanspor-maci-ne-zaman-saat-kacta-hangi-kanalda-43405253",
-              "source": "Hürriyet"
-            },
-            {
-              "title": "Fatih Karagümrük- Vanspor maçının bilet fiyatları tepki çekti",
-              "url": "https://www.vanolay.com/fatih-karagumruk-vanspor-macinin-bilet-fiyatlari-tepki-cekti",
-              "source": "Van Olay"
-            }
-          ],
-          "score": 500
         }
       ],
-      "total": 60
+      "total": 70
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Necati Akpınar",
           "article": "Necati_Akpınar",
-          "views": 264978,
-          "days": 5,
+          "views": 275774,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 264978
+          "score": 275774
         },
         {
           "title": "Bekir Bozdağ",
           "article": "Bekir_Bozdağ",
-          "views": 248344,
-          "days": 5,
+          "views": 250866,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Bekir_Bozda%C4%9F",
-          "score": 248344
+          "score": 250866
         },
         {
           "title": "Muhterem İnce",
           "article": "Muhterem_İnce",
-          "views": 66198,
-          "days": 4,
+          "views": 67481,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Muhterem_%C4%B0nce",
-          "score": 66198
+          "score": 67481
         },
         {
           "title": "2027 UEFA ülkeler sıralaması",
           "article": "2027_UEFA_ülkeler_sıralaması",
-          "views": 46322,
-          "days": 5,
+          "views": 48332,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 46322
+          "score": 48332
         },
         {
           "title": "AEK (futbol takımı)",
           "article": "AEK_(futbol_takımı)",
-          "views": 36228,
-          "days": 5,
+          "views": 36533,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/AEK_(futbol_tak%C4%B1m%C4%B1)",
-          "score": 36228
+          "score": 36533
         },
         {
           "title": "Regaip Kandili",
           "article": "Regaip_Kandili",
-          "views": 29053,
-          "days": 5,
+          "views": 29432,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Regaip_Kandili",
-          "score": 29053
+          "score": 29432
         },
         {
           "title": "Susuz Yaz",
           "article": "Susuz_Yaz",
-          "views": 23998,
-          "days": 5,
+          "views": 25419,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 23998
+          "score": 25419
         },
         {
           "title": "2026 UEFA ülkeler sıralaması",
           "article": "2026_UEFA_ülkeler_sıralaması",
-          "views": 19328,
-          "days": 5,
+          "views": 20156,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/2026_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 19328
+          "score": 20156
         },
         {
           "title": "Gadi Ayzenkot",
           "article": "Gadi_Ayzenkot",
-          "views": 16792,
-          "days": 5,
+          "views": 19504,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Gadi_Ayzenkot",
-          "score": 16792
-        },
-        {
-          "title": "Levent Alpöge",
-          "article": "Levent_Alpöge",
-          "views": 16220,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
-          "score": 16220
-        },
-        {
-          "title": "Leroy Sané",
-          "article": "Leroy_Sané",
-          "views": 14641,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Leroy_San%C3%A9",
-          "score": 14641
-        },
-        {
-          "title": "2016 Beşiktaş saldırıları",
-          "article": "2016_Beşiktaş_saldırıları",
-          "views": 14636,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/2016_Be%C5%9Fikta%C5%9F_sald%C4%B1r%C4%B1lar%C4%B1",
-          "score": 14636
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 14468,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 14468
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 13180,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 13180
-        },
-        {
-          "title": "Binyamin Netanyahu",
-          "article": "Binyamin_Netanyahu",
-          "views": 12602,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Binyamin_Netanyahu",
-          "score": 12602
-        },
-        {
-          "title": "II. Mehmed",
-          "article": "II._Mehmed",
-          "views": 12212,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 12212
-        },
-        {
-          "title": "Recep Tayyip Erdoğan",
-          "article": "Recep_Tayyip_Erdoğan",
-          "views": 11401,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 11401
-        },
-        {
-          "title": "Karamanoğulları Beyliği",
-          "article": "Karamanoğulları_Beyliği",
-          "views": 10481,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Karamano%C4%9Fullar%C4%B1_Beyli%C4%9Fi",
-          "score": 10481
-        },
-        {
-          "title": "Yılmaz Erdoğan",
-          "article": "Yılmaz_Erdoğan",
-          "views": 10465,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Y%C4%B1lmaz_Erdo%C4%9Fan",
-          "score": 10465
+          "score": 19504
         },
         {
           "title": "Recep İvedik 8",
           "article": "Recep_İvedik_8",
-          "views": 9997,
-          "days": 5,
+          "views": 18867,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8",
-          "score": 9997
+          "score": 18867
+        },
+        {
+          "title": "Levent Alpöge",
+          "article": "Levent_Alpöge",
+          "views": 18060,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge",
+          "score": 18060
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 17279,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 17279
+        },
+        {
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 17274,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 17274
+        },
+        {
+          "title": "Leroy Sané",
+          "article": "Leroy_Sané",
+          "views": 15250,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Leroy_San%C3%A9",
+          "score": 15250
+        },
+        {
+          "title": "2016 Beşiktaş saldırıları",
+          "article": "2016_Beşiktaş_saldırıları",
+          "views": 15123,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/2016_Be%C5%9Fikta%C5%9F_sald%C4%B1r%C4%B1lar%C4%B1",
+          "score": 15123
+        },
+        {
+          "title": "Binyamin Netanyahu",
+          "article": "Binyamin_Netanyahu",
+          "views": 14483,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Binyamin_Netanyahu",
+          "score": 14483
+        },
+        {
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 14248,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 14248
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 13289,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 13289
+        },
+        {
+          "title": "Karamanoğulları Beyliği",
+          "article": "Karamanoğulları_Beyliği",
+          "views": 11170,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Karamano%C4%9Fullar%C4%B1_Beyli%C4%9Fi",
+          "score": 11170
+        },
+        {
+          "title": "Yılmaz Erdoğan",
+          "article": "Yılmaz_Erdoğan",
+          "views": 11099,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Y%C4%B1lmaz_Erdo%C4%9Fan",
+          "score": 11099
+        },
+        {
+          "title": "Gülse Birsel",
+          "article": "Gülse_Birsel",
+          "views": 10538,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%BClse_Birsel",
+          "score": 10538
+        },
+        {
+          "title": "Deniz Yavuzyılmaz",
+          "article": "Deniz_Yavuzyılmaz",
+          "views": 10441,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Deniz_Yavuzy%C4%B1lmaz",
+          "score": 10441
         },
         {
           "title": "2028 UEFA ülkeler sıralaması",
           "article": "2028_UEFA_ülkeler_sıralaması",
-          "views": 9791,
-          "days": 4,
+          "views": 10257,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/2028_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 9791
+          "score": 10257
         },
         {
           "title": "Beşiktaş Kültür Merkezi",
           "article": "Beşiktaş_Kültür_Merkezi",
-          "views": 9770,
-          "days": 4,
+          "views": 10168,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_K%C3%BClt%C3%BCr_Merkezi",
-          "score": 9770
-        },
-        {
-          "title": "Sıla Usar İncirli",
-          "article": "Sıla_Usar_İncirli",
-          "views": 9567,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli",
-          "score": 9567
-        },
-        {
-          "title": "Hasan Küçükakyüz",
-          "article": "Hasan_Küçükakyüz",
-          "views": 9497,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Hasan_K%C3%BC%C3%A7%C3%BCkaky%C3%BCz",
-          "score": 9497
+          "score": 10168
         },
         {
           "title": "Âşık Veysel",
           "article": "Âşık_Veysel",
-          "views": 9424,
-          "days": 5,
+          "views": 9995,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/%C3%82%C5%9F%C4%B1k_Veysel",
-          "score": 9424
+          "score": 9995
         }
       ],
-      "coveredDays": 5,
+      "coveredDays": 6,
       "total": 50
     }
   },
@@ -934,7 +934,7 @@
       "total": 70
     },
     {
-      "title": "Levent Alpöge",
+      "title": "Recep İvedik 8",
       "platforms": [
         "wikipedia"
       ],
