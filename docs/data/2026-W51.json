@@ -1,0 +1,376 @@
+{
+  "week": "2026-W51",
+  "days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "final": false,
+  "sample": false,
+  "generatedAt": "2026-12-14T22:15:00.799Z",
+  "snapshotDays": 1,
+  "activeSources": [
+    "google",
+    "wikipedia"
+  ],
+  "sources": {
+    "x": {
+      "id": "x",
+      "name": "X (Twitter)",
+      "color": "#536471",
+      "needs": [
+        "X_BEARER_TOKEN"
+      ],
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil",
+      "items": [],
+      "total": 0
+    },
+    "tiktok": {
+      "id": "tiktok",
+      "name": "TikTok",
+      "color": "#14B8C4",
+      "needs": [
+        "TIKTOK_CLIENT_KEY",
+        "TIKTOK_CLIENT_SECRET"
+      ],
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil",
+      "items": [],
+      "total": 0
+    },
+    "instagram": {
+      "id": "instagram",
+      "name": "Instagram",
+      "color": "#E1306C",
+      "needs": [
+        "IG_USER_ID",
+        "IG_ACCESS_TOKEN"
+      ],
+      "status": "skipped",
+      "reason": "IG_USER_ID, IG_ACCESS_TOKEN tanımlı değil",
+      "items": [],
+      "total": 0
+    },
+    "youtube": {
+      "id": "youtube",
+      "name": "YouTube",
+      "color": "#FF0033",
+      "needs": [
+        "YOUTUBE_API_KEY"
+      ],
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil",
+      "items": [],
+      "total": 0
+    },
+    "google": {
+      "id": "google",
+      "name": "Google Trends",
+      "color": "#4285F4",
+      "needs": [],
+      "status": "ok",
+      "items": [
+        {
+          "title": "f35",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Trump: Türkiye&apos;ye çok sayıda F-35 vereceğiz",
+              "url": "https://www.bbc.com/turkce/articles/cq98x661lyn6o",
+              "source": "BBC"
+            },
+            {
+              "title": "Turkish president departs for US to attend G20 leaders&apos; summit in Miami",
+              "url": "https://www.aa.com.tr/en/turkiye/turkish-president-departs-for-us-to-attend-g20-leaders-summit-in-miami/4157269",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "survivor 2027 kadrosu",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Survivor 2027 yarışmacıları belli oldu: Acun Ilıcalı kadrodaki 8 ismi açıkladı",
+              "url": "https://www.sozcu.com.tr/survivor-2027-yarismacilari-belli-oldu-acun-ilicali-kadrodaki-8-ismi-acikladi-p389563",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Survivor 2027&apos;de elemeler bitti: Yeni sezonun kadın ve erkek kadrosu belli oldu!",
+              "url": "https://t24.com.tr/gundem/survivor-2027de-elemeler-bitti-yeni-sezonun-kadin-ve-erkek-kadrosu-belli-oldu,1364216",
+              "source": "T24"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "premier lig puan durumu",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "İngiliz Premier Ligi 2026/27 Sezonu Puan Durumu - 15. Hafta (Son Durum)",
+              "url": "https://www.vietnam.vn/tr/bxh-ngoai-hang-anh-2026-27-vong-15-moi-nhat",
+              "source": "Vietnam.vn"
+            },
+            {
+              "title": "Premier Lig, bugüne kadarki en zorlu sezonuna giriyor.",
+              "url": "https://www.vietnam.vn/tr/ngoai-hang-anh-buoc-vao-mua-bong-khac-nghiet-nhat",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "ziraat bankası emekli promosyonu",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "EMEKLİ PROMOSYON TUTARLARI 2026 | VAKIFBANK, HALKBANK, ZİRAAT BANKASI EMEKLİ PROMOSYONU ARALIK 2026: Kamu bankalarında emekli promosyonu tutarı ne kadar?",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/vakifbank-halkbank-ziraat-bankasi-emekli-promosyonu-aralik-2026-kamu-bankalarinda-emekli-promosyonu-tutari-ne-kadar-ziraat-7721508",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "Burası Haftasonu - 13 Aralık 2026 (Banka Değiştirecek Emekliler Nelere Dikkat Etmeli?)",
+              "url": "https://www.haberturk.com/video/tv/izle/burasi-haftasonu-13-aralik-2026-/925741",
+              "source": "Habertürk"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "pl",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Paradoks G20. Wprowadza nas tam Trump i właśnie przez Trumpa Brazylia mówi \"nie\"",
+              "url": "https://wiadomosci.wp.pl/paradoks-g20-wprowadza-nas-tam-trump-i-wlasnie-przez-trumpa-brazylia-mowi-nie-7361577205508128a",
+              "source": "WP Wiadomości"
+            },
+            {
+              "title": "Zdarzyło się 14 grudnia - to musisz wiedzieć",
+              "url": "https://www.tvp.info/97041974/przeglad-najwazniejszych-wydarzen-i-informacji-w-poniedzialek-14-grudnia-2026",
+              "source": "TVP Info"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "portekiz ligi",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Benfica - SC Braga Maç Tahmini: İyi formda olan iki takımın karşılaşması.",
+              "url": "https://www.vietnam.vn/tr/nhan-dinh-benfica-vs-sc-braga-man-so-tai-cua-hai-doi-vao-phom",
+              "source": "Vietnam.vn"
+            },
+            {
+              "title": "Avrupa&apos;da futbol gecesi: Üç maç öne çıkıyor",
+              "url": "https://www.alanyaturk.com/avrupada-futbol-gecesi-uc-mac-one-cikiyor",
+              "source": "Alanya Türk"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "ozan güven",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "Ünlü oyuncu Ozan Güven Tatangaların tezahüratlarıyla uyandı",
+              "url": "https://www.akyazihaber.com/sakarya/unlu-oyuncu-ozan-guven-tatangalarin-tezahuratlariyla-uyandi",
+              "source": "Akyazı Haber"
+            },
+            {
+              "title": "Ozan Güven Ankara Yolunda Sakaryaspor Taraftarlarıyla Karşılaştı",
+              "url": "https://www.aksamhaberleri.com.tr/haber/29328206/ozan-guven-ankara-yolunda-sakaryaspor-taraftarlariyla-karsilasti",
+              "source": "Akşam Haberleri"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "influenza",
+          "traffic": 100,
+          "days": 1,
+          "news": [
+            {
+              "title": "Flu activity remains high in Clark County for November",
+              "url": "https://www.fox5vegas.com/2026/12/07/flu-activity-remains-high-clark-county-november/",
+              "source": "FOX5 Vegas"
+            },
+            {
+              "title": "Flu activity rises in Southern Nevada as health officials report 10 deaths",
+              "url": "https://www.ktnv.com/news/flu-activity-rises-in-southern-nevada-as-health-officials-report-10-deaths",
+              "source": "KTNV Las Vegas"
+            }
+          ],
+          "score": 100
+        },
+        {
+          "title": "skydive",
+          "traffic": 100,
+          "days": 1,
+          "news": [
+            {
+              "title": "OpenAI rolls out Skydive, whole new way to control computer",
+              "url": "https://www.dailysabah.com/business/tech/openai-rolls-out-skydive-whole-new-way-to-control-computer",
+              "source": "Daily Sabah"
+            },
+            {
+              "title": "ChatGPT Can Now Use Your Computer While You Tell It What To Do",
+              "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+              "source": "Engadget"
+            }
+          ],
+          "score": 100
+        },
+        {
+          "title": "monza",
+          "traffic": 100,
+          "days": 1,
+          "news": [
+            {
+              "title": "Juventus vs Monza: Italian Serie A stats & head-to-head",
+              "url": "https://www.bbc.com/sport/football/live/cm93r2p273yrt",
+              "source": "BBC"
+            },
+            {
+              "title": "Preview: Juventus vs Monza - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html",
+              "source": "Sports Mole"
+            }
+          ],
+          "score": 100
+        }
+      ],
+      "total": 10
+    },
+    "wikipedia": {
+      "id": "wikipedia",
+      "name": "Vikipedi",
+      "color": "#8E8E93",
+      "needs": [],
+      "status": "ok",
+      "items": [],
+      "coveredDays": 0,
+      "total": 0
+    }
+  },
+  "overall": [
+    {
+      "title": "f35",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 100
+      },
+      "total": 100
+    },
+    {
+      "title": "survivor 2027 kadrosu",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 97
+      },
+      "total": 97
+    },
+    {
+      "title": "premier lig puan durumu",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 93
+      },
+      "total": 93
+    },
+    {
+      "title": "ziraat bankası emekli promosyonu",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 90
+      },
+      "total": 90
+    },
+    {
+      "title": "pl",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 87
+      },
+      "total": 87
+    },
+    {
+      "title": "portekiz ligi",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 83
+      },
+      "total": 83
+    },
+    {
+      "title": "ozan güven",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 80
+      },
+      "total": 80
+    },
+    {
+      "title": "influenza",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 77
+      },
+      "total": 77
+    },
+    {
+      "title": "skydive",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 73
+      },
+      "total": 73
+    },
+    {
+      "title": "monza",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 70
+      },
+      "total": 70
+    }
+  ]
+}

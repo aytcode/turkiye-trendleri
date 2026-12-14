@@ -1,9 +1,27 @@
 [
   {
+    "week": "2026-W51",
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "final": false,
+    "activeSources": [
+      "google",
+      "wikipedia"
+    ],
+    "top": [
+      "f35",
+      "survivor 2027 kadrosu",
+      "premier lig puan durumu",
+      "ziraat bankası emekli promosyonu",
+      "pl"
+    ],
+    "url": "hafta/2026-W51.html"
+  },
+  {
     "week": "2026-W50",
     "start": "2026-12-07",
     "end": "2026-12-13",
-    "final": false,
+    "final": true,
     "activeSources": [
       "google",
       "wikipedia"

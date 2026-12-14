@@ -30,20 +30,20 @@
 ## Son rapor
 
 <!-- SON-RAPOR:BASLA -->
-**2026-W50** (2026-12-07 → 2026-12-13) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W50.html) · [Markdown](reports/2026-W50.md)
+**2026-W51** (2026-12-14 → 2026-12-20) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W51.html) · [Markdown](reports/2026-W51.md)
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | real madrid arsenal | 1 |
-| 2 | Necati Akpınar | 1 |
-| 3 | eş | 1 |
-| 4 | Bekir Bozdağ | 1 |
-| 5 | málaga cf - barselona | 1 |
-| 6 | Muhterem İnce | 1 |
-| 7 | göztepe | 1 |
-| 8 | 2027 UEFA ülkeler sıralaması | 1 |
-| 9 | emeklilik sistemi | 1 |
-| 10 | AEK (futbol takımı) | 1 |
+| 1 | f35 | 1 |
+| 2 | survivor 2027 kadrosu | 1 |
+| 3 | premier lig puan durumu | 1 |
+| 4 | ziraat bankası emekli promosyonu | 1 |
+| 5 | pl | 1 |
+| 6 | portekiz ligi | 1 |
+| 7 | ozan güven | 1 |
+| 8 | influenza | 1 |
+| 9 | skydive | 1 |
+| 10 | monza | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
