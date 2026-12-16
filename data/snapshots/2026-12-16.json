@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-16",
+  "collectedAt": "2026-12-16T01:00:00.853Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "bursa elektrik kesintisi son dakika",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Bursa’nın 13 ilçesinde elektrik kesintisi! UEDAŞ 15 Aralık 2026 listesini açıkladı...",
+              "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-nin-13-ilcesinde-elektrik-kesintisi-uedas-15-aralik-2026-listesini-acikladi-1773776",
+              "source": "Bursa Hakimiyet"
+            },
+            {
+              "title": "Bursa&apos;da elektrikler kesilecek! - Olay Gazetesi Bursa",
+              "url": "https://www.olay.com.tr/bursada-elektrikler-kesilecek-7-1829744",
+              "source": "Olay Gazetesi Bursa"
+            }
+          ]
+        },
+        {
+          "title": "kırşehir hava durumu",
+          "traffic": 100,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Kırşehir’de 2 ilçede okullar tatil edildi",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/kirsehir-de-2-ilcede-okullar-tatil-edildi-2565302",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Kırşehir&apos;de 2 ilçede okullara kar tatili",
+              "url": "https://yerel-haberler.haberturk.com/kirsehir-haberleri/kirsehirde-2-ilcede-okullara-kar-tatili-119553052",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "istanbul deprem",
+          "traffic": 100,
+          "rank": 3,
+          "news": [
+            {
+              "title": "İstanbul’da deprem mi oldu? AFAD Başakşehir verisini paylaştı",
+              "url": "https://www.habercitv.com.tr/istanbulda-deprem-mi-oldu-afad-basaksehir-verisini-paylasti",
+              "source": "Haberci TV"
+            },
+            {
+              "title": "Son dakika l İstanbul’da az önce deprem oldu",
+              "url": "https://www.alanyapostasi.com.tr/son-dakika-l-istanbulda-az-once-deprem-oldu",
+              "source": "Alanya Postası"
+            }
+          ]
+        },
+        {
+          "title": "doomsday ne zaman",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Avengers: Doomsday, daha vizyona girmeden Türkiye’de bir rekora imza attı",
+              "url": "https://www.log.com.tr/avengers-doomsday-daha-vizyona-girmeden-turkiyede-bir-rekora-imza-atti/",
+              "source": "Teknoloji haberleri - LOG"
+            },
+            {
+              "title": "Doomsday nerede yayınlanıyor, hangi platformda izlenebilir? Doomsday filminin konusu ne?",
+              "url": "https://www.evrensel.net/vizyon/4567/doomsday",
+              "source": "Evrensel"
+            }
+          ]
+        },
+        {
+          "title": "anne yarısı son bölüm izle",
+          "traffic": 5000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Anne Yarısı Dizisi 12 Bölüm",
+              "url": "https://www.nowtv.com.tr/Anne-Yarisi/bolum/12",
+              "source": "NOW"
+            },
+            {
+              "title": "Anne Yarısı dizisinin yeni bölümü ne zaman? Anne Yarısı dizisinin son bölümünde ne oldu?",
+              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/anne-yarisi-dizisinin-yeni-bolumu-ne-zaman-anne-yarisi-dizisinin-son-bolumunde-ne-oldu-2565074",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "akaryakıt indirim motorin",
+          "traffic": 500,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Bu gece benzine ve motorine (mazota) indirim mi geliyor? İstanbul, Ankara, İzmir güncel akaryakıt fiyatları 15 Aralık 2026",
+              "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-benzine-ve-motorine-mazota-indirim-geliyor-akaryakit-fiyatlari-15-aralik-2026_ID102305996/",
+              "source": "Bigpara"
+            },
+            {
+              "title": "ÇİFTE İNDİRİM GELİYOR! Benzin ve Motorine kaç lira indirim yapılacak? İstanbul-Ankara-İzmir güncel akaryakıt fiyatları...",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/benzin-ve-motorine-indirim-geliyor-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-15-aralik-7721941",
+              "source": "Uzmanpara"
+            }
+          ]
+        },
+        {
+          "title": "barnsley",
+          "traffic": 100,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Preview: Barnsley vs MK Dons - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/barnsley/preview/barnsley-vs-mk-dons-prediction-team-news-lineups_611157.html",
+              "source": "Sports Mole"
+            },
+            {
+              "title": "Licensable picture: UK: Sky Bet League One: Barnsley v MK Dons",
+              "url": "https://www.reutersconnect.com/item/uk-sky-bet-league-one-barnsley-v-mk-dons/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxTVJSU1k",
+              "source": "Reuters Connect"
+            }
+          ]
+        },
+        {
+          "title": "halil ergün",
+          "traffic": 200,
+          "rank": 8,
+          "news": [
+            {
+              "title": "&apos;Ali Rıza&apos; da &apos;Türkiye sineması&apos; dedi",
+              "url": "https://www.odatv.com/guncel/ali-riza-da-turkiye-sinemasi-dedi-120175543",
+              "source": "Odatv"
+            },
+            {
+              "title": "Usta oyuncudan “Türk sineması” çıkışı",
+              "url": "https://www.manisahaberleri.com/usta-oyuncudan-turk-sinemasi-cikisi",
+              "source": "Manisa Haberleri"
+            }
+          ]
+        },
+        {
+          "title": "16 aralık",
+          "traffic": 100,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Yarın okullar tatil mi? 16 Aralık 2026 Çarşamba hangi illerde okullar tatil edildi?",
+              "url": "https://www.birgun.net/haber/yarin-okullar-tatil-mi-16-aralik-2026-carsamba-hangi-illerde-okullar-tatil-edildi-752240",
+              "source": "BirGün Gazetesi"
+            },
+            {
+              "title": "16 ARALIK OKULLAR TATİL Mİ? İstanbul, Ankara, İzmir, Bursa&apos;da Yarın Okullar Var Mı Yok Mu? Gözler Valiliklerde...",
+              "url": "https://www.cnnturk.com/turkiye/16-aralik-okullar-tatil-mi-istanbul-ankara-izmir-bursada-yarin-okullar-var-mi-yok-mu-gozler-valiliklerde-3507539",
+              "source": "CNN Türk"
+            }
+          ]
+        },
+        {
+          "title": "fb tarfin",
+          "traffic": 200,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Fenerbahçe Tarfin, Tango Bourges Baket&apos;i ağırlıyor",
+              "url": "https://www.fenerbahce.org/haberler/basketbol-kadin/2026/12/fenerbahce-tarfin-tango-bourges-baket-i-agirliyor",
+              "source": "Fenerbahce.org"
+            },
+            {
+              "title": "Fenerbahçe Tarfin, FIBA Kadınlar Avrupa Ligi&apos;nde Tango Bourges Basket&apos;i ağırlayacak",
+              "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-fiba-kadinlar-avrupa-liginde-tango-bourges-basketi-agirlayacak/4159404",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
