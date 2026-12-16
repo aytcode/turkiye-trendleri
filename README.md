@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | anne yarısı son bölüm izle | 1 |
-| 2 | Kiğılı | 1 |
-| 3 | f35 | 1 |
-| 4 | G20 | 1 |
-| 5 | survivor 2027 kadrosu | 1 |
-| 6 | Oğuz Kaan Salıcı | 1 |
-| 7 | premier lig puan durumu | 1 |
-| 8 | Erdal Eren | 1 |
-| 9 | akaryakıt indirim motorin | 1 |
-| 10 | Recep İvedik 8 | 1 |
+| 1 | recep tayyip erdoğan | 2 |
+| 2 | f35 | 1 |
+| 3 | Kiğılı | 1 |
+| 4 | survivor 2027 kadrosu | 1 |
+| 5 | G20 | 1 |
+| 6 | muhammed salah | 1 |
+| 7 | Oğuz Kaan Salıcı | 1 |
+| 8 | tahmin | 1 |
+| 9 | II. Mehmed | 1 |
+| 10 | Hendek operasyonları | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

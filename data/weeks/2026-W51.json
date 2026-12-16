@@ -13,7 +13,7 @@
   "end": "2026-12-20",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-16T01:00:00.853Z",
+  "generatedAt": "2026-12-16T15:53:58.367Z",
   "snapshotDays": 2,
   "activeSources": [
     "google",
@@ -78,24 +78,6 @@
       "status": "ok",
       "items": [
         {
-          "title": "anne yarısı son bölüm izle",
-          "traffic": 5000,
-          "days": 1,
-          "news": [
-            {
-              "title": "Anne Yarısı Dizisi 12 Bölüm",
-              "url": "https://www.nowtv.com.tr/Anne-Yarisi/bolum/12",
-              "source": "NOW"
-            },
-            {
-              "title": "Anne Yarısı dizisinin yeni bölümü ne zaman? Anne Yarısı dizisinin son bölümünde ne oldu?",
-              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/anne-yarisi-dizisinin-yeni-bolumu-ne-zaman-anne-yarisi-dizisinin-son-bolumunde-ne-oldu-2565074",
-              "source": "Cumhuriyet"
-            }
-          ],
-          "score": 5000
-        },
-        {
           "title": "f35",
           "traffic": 2000,
           "days": 1,
@@ -132,6 +114,60 @@
           "score": 1000
         },
         {
+          "title": "muhammed salah",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Futbolcularımız Fabinho ve Mohamed Salah&apos;ın sağlık durumuyla ilgili açıklama",
+              "url": "https://www.trabzonspor.org.tr/news/futbolcularimiz-fabinho-ve-mohamed-salahin-saglik-durumuyla-ilgili-aciklama-16-12-2026",
+              "source": "Trabzonspor Kulübü Resmi Web Sitesi"
+            },
+            {
+              "title": "Trabzonspor&apos;da Salah ve Fabinho olmadan yeni plan!",
+              "url": "https://www.hurriyet.com.tr/sporarena/trabzonsporda-salah-ve-fabinho-olmadan-yeni-plan-43415725",
+              "source": "Hürriyet"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "tahmin",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Nevşehir ve İlçelerinde 5 Günlük Hava Durumu Açıklandı!",
+              "url": "https://www.fibhaber.com/nevsehir-ve-ilcelerinde-5-gunluk-hava-durumu-aciklandi-1",
+              "source": "Fibhaber"
+            },
+            {
+              "title": "Nevşehir’de 16 Aralık Çarşamba Okullar Tatil mi? Valilikten Açıklama Geldi mi?",
+              "url": "https://www.afyonanahaber.com.tr/gundem/nevsehirde-16-aralik-carsamba-okullar-tatil-mi-valilikten-aciklama-geldi-mi/407003",
+              "source": "Afyon Ana Haber"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "recep tayyip erdoğan",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "S-400 düğümü nasıl çözüldü Erdoğan Trump’ı nasıl ikna etti | Abdulkadir SELVİ Köşe Yazısı",
+              "url": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/s-400-dugumu-nasil-cozuldu-erdogan-trumpi-nasil-ikna-etti-43415626",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Cumhurbaşkanı Erdoğan: Türkiye&apos;nin küresel siyasetteki merkezi konumu bir nevi teyit edilmiş oldu",
+              "url": "https://aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-kuresel-siyasetteki-merkezi-konumu-bir-nevi-teyit-edilmis-oldu/4161405",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 1000
+        },
+        {
           "title": "premier lig puan durumu",
           "traffic": 500,
           "days": 1,
@@ -150,19 +186,37 @@
           "score": 500
         },
         {
-          "title": "akaryakıt indirim motorin",
+          "title": "ألفيحاء ضد النصر",
           "traffic": 500,
           "days": 1,
           "news": [
             {
-              "title": "Bu gece benzine ve motorine (mazota) indirim mi geliyor? İstanbul, Ankara, İzmir güncel akaryakıt fiyatları 15 Aralık 2026",
-              "url": "https://bigpara.hurriyet.com.tr/ekonomi-haberleri/galeri-benzine-ve-motorine-mazota-indirim-geliyor-akaryakit-fiyatlari-15-aralik-2026_ID102305996/",
-              "source": "Bigpara"
+              "title": "«الفيحاء» يواجه «النصر» بغياب 3 من مدافعيه",
+              "url": "https://twaslnews1.twaslnews.com/9679461/",
+              "source": "شبكة تواصل الإخبارية"
             },
             {
-              "title": "ÇİFTE İNDİRİM GELİYOR! Benzin ve Motorine kaç lira indirim yapılacak? İstanbul-Ankara-İzmir güncel akaryakıt fiyatları...",
-              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/benzin-ve-motorine-indirim-geliyor-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-15-aralik-7721941",
-              "source": "Uzmanpara"
+              "title": "رونالدو يقود تشكيل النصر ضد الفيحاء في الدوري السعودي",
+              "url": "https://www.almasryalyoum.com/news/details/4439988",
+              "source": "المصري اليوم"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "بي اس جي ضد صن داونز",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "نهائي القارات.. قائد صن داونز يرى مواجهة سان جيرمان بوابة لأحلام أكبر",
+              "url": "https://turkey-breaking.com/news/2026/12/16/%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%82%D8%A7%D8%A6%D8%AF-%D8%B5%D9%86-%D8%AF%D8%A7%D9%88%D9%86%D8%B2/",
+              "source": "تركيا عاجل"
+            },
+            {
+              "title": "صنداونز يهدد عرش أوروبا.. هل ينهي احتكار القارة العجوز للإنتركونتيننتال؟",
+              "url": "https://www.youlyou.com/119881",
+              "source": "https://www.youlyou.com/"
             }
           ],
           "score": 500
@@ -240,73 +294,55 @@
           "score": 200
         },
         {
-          "title": "bursa elektrik kesintisi son dakika",
+          "title": "psg vs mamelodi sundowns",
           "traffic": 200,
           "days": 1,
           "news": [
             {
-              "title": "Bursa’nın 13 ilçesinde elektrik kesintisi! UEDAŞ 15 Aralık 2026 listesini açıkladı...",
-              "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-nin-13-ilcesinde-elektrik-kesintisi-uedas-15-aralik-2026-listesini-acikladi-1773776",
-              "source": "Bursa Hakimiyet"
+              "title": "Preview: Paris Saint-Germain vs Mamelodi Sundowns - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/psg/preview/psg-vs-mamelodi-sundowns-prediction-team-news-lineups_611148.html",
+              "source": "Sports Mole"
             },
             {
-              "title": "Bursa&apos;da elektrikler kesilecek! - Olay Gazetesi Bursa",
-              "url": "https://www.olay.com.tr/bursada-elektrikler-kesilecek-7-1829744",
-              "source": "Olay Gazetesi Bursa"
+              "title": "Intercontinental Cup: only two winners since the new format",
+              "url": "https://foot-africa.com/en/news/intercontinental-cup-only-two-winners-since-the-new-format-1451108/",
+              "source": "Foot-Africa.com"
             }
           ],
           "score": 200
         },
         {
-          "title": "doomsday ne zaman",
+          "title": "jenson button",
           "traffic": 200,
           "days": 1,
           "news": [
             {
-              "title": "Avengers: Doomsday, daha vizyona girmeden Türkiye’de bir rekora imza attı",
-              "url": "https://www.log.com.tr/avengers-doomsday-daha-vizyona-girmeden-turkiyede-bir-rekora-imza-atti/",
-              "source": "Teknoloji haberleri - LOG"
+              "title": "Olympics-Formula One champion Button takes an unexpected turn as fencing ambassador",
+              "url": "https://www.taylorvilledailynews.com/olympics-formula-one-champion-button-takes-an-unexpected-turn-as-fencing-ambassador/",
+              "source": "Taylorville Daily News"
             },
             {
-              "title": "Doomsday nerede yayınlanıyor, hangi platformda izlenebilir? Doomsday filminin konusu ne?",
-              "url": "https://www.evrensel.net/vizyon/4567/doomsday",
-              "source": "Evrensel"
+              "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
+              "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics/",
+              "source": "Glossy"
             }
           ],
           "score": 200
         },
         {
-          "title": "halil ergün",
+          "title": "سوريا",
           "traffic": 200,
           "days": 1,
           "news": [
             {
-              "title": "&apos;Ali Rıza&apos; da &apos;Türkiye sineması&apos; dedi",
-              "url": "https://www.odatv.com/guncel/ali-riza-da-turkiye-sinemasi-dedi-120175543",
-              "source": "Odatv"
+              "title": "قتيلان و15 مصاباً في قصف إسرائيلي لمنشأة للأمم المتحدة جنوبي سورية",
+              "url": "https://www.alaraby.co.uk/politics/%D9%82%D8%AA%D9%8A%D9%84%D8%A7%D9%86-%D9%8815-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7%D9%8B-%D9%81%D9%8A-%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%84%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9",
+              "source": "العربي الجديد"
             },
             {
-              "title": "Usta oyuncudan “Türk sineması” çıkışı",
-              "url": "https://www.manisahaberleri.com/usta-oyuncudan-turk-sinemasi-cikisi",
-              "source": "Manisa Haberleri"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "fb tarfin",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Fenerbahçe Tarfin, Tango Bourges Baket&apos;i ağırlıyor",
-              "url": "https://www.fenerbahce.org/haberler/basketbol-kadin/2026/12/fenerbahce-tarfin-tango-bourges-baket-i-agirliyor",
-              "source": "Fenerbahce.org"
-            },
-            {
-              "title": "Fenerbahçe Tarfin, FIBA Kadınlar Avrupa Ligi&apos;nde Tango Bourges Basket&apos;i ağırlayacak",
-              "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-fiba-kadinlar-avrupa-liginde-tango-bourges-basketi-agirlayacak/4159404",
-              "source": "Anadolu Ajansı"
+              "title": "الجيش الإسرائيلي يعلن إصابة منشأة أممية بقذيفة بالخطأ في سوريا.. وتقارير عن قتلى وجرحى",
+              "url": "https://turkey-breaking.com/news/2026/12/16/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9/",
+              "source": "تركيا عاجل"
             }
           ],
           "score": 200
@@ -366,73 +402,37 @@
           "score": 100
         },
         {
-          "title": "kırşehir hava durumu",
+          "title": "hava durumu van",
           "traffic": 100,
           "days": 1,
           "news": [
             {
-              "title": "Kırşehir’de 2 ilçede okullar tatil edildi",
-              "url": "https://www.cumhuriyet.com.tr/turkiye/kirsehir-de-2-ilcede-okullar-tatil-edildi-2565302",
-              "source": "Cumhuriyet"
+              "title": "Van’da soğuk hava zirve yapacak!",
+              "url": "https://www.vanolay.com/vanda-soguk-hava-zirve-yapacak",
+              "source": "Van Olay"
             },
             {
-              "title": "Kırşehir&apos;de 2 ilçede okullara kar tatili",
-              "url": "https://yerel-haberler.haberturk.com/kirsehir-haberleri/kirsehirde-2-ilcede-okullara-kar-tatili-119553052",
-              "source": "Habertürk"
+              "title": "Van’da yarın kar yağışı bekleniyor",
+              "url": "https://www.wanhaber.com/vanda-yarin-kar-yagisi-bekleniyor",
+              "source": "Van Haber"
             }
           ],
           "score": 100
         },
         {
-          "title": "istanbul deprem",
+          "title": "türkiye cumhuriyet merkez bankası başkanı",
           "traffic": 100,
           "days": 1,
           "news": [
             {
-              "title": "İstanbul’da deprem mi oldu? AFAD Başakşehir verisini paylaştı",
-              "url": "https://www.habercitv.com.tr/istanbulda-deprem-mi-oldu-afad-basaksehir-verisini-paylasti",
-              "source": "Haberci TV"
+              "title": "Türkiye Bankalar Birliği ile Merkez Bankasından 2027 zirvesi",
+              "url": "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/turkiye-bankalar-birligi-ile-merkez-bankasindan-2027-zirvesi_ID102306770/",
+              "source": "Bigpara"
             },
             {
-              "title": "Son dakika l İstanbul’da az önce deprem oldu",
-              "url": "https://www.alanyapostasi.com.tr/son-dakika-l-istanbulda-az-once-deprem-oldu",
-              "source": "Alanya Postası"
-            }
-          ],
-          "score": 100
-        },
-        {
-          "title": "barnsley",
-          "traffic": 100,
-          "days": 1,
-          "news": [
-            {
-              "title": "Preview: Barnsley vs MK Dons - prediction, team news, lineups",
-              "url": "https://www.sportsmole.co.uk/football/barnsley/preview/barnsley-vs-mk-dons-prediction-team-news-lineups_611157.html",
-              "source": "Sports Mole"
-            },
-            {
-              "title": "Licensable picture: UK: Sky Bet League One: Barnsley v MK Dons",
-              "url": "https://www.reutersconnect.com/item/uk-sky-bet-league-one-barnsley-v-mk-dons/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxTVJSU1k",
-              "source": "Reuters Connect"
-            }
-          ],
-          "score": 100
-        },
-        {
-          "title": "16 aralık",
-          "traffic": 100,
-          "days": 1,
-          "news": [
-            {
-              "title": "Yarın okullar tatil mi? 16 Aralık 2026 Çarşamba hangi illerde okullar tatil edildi?",
-              "url": "https://www.birgun.net/haber/yarin-okullar-tatil-mi-16-aralik-2026-carsamba-hangi-illerde-okullar-tatil-edildi-752240",
-              "source": "BirGün Gazetesi"
-            },
-            {
-              "title": "16 ARALIK OKULLAR TATİL Mİ? İstanbul, Ankara, İzmir, Bursa&apos;da Yarın Okullar Var Mı Yok Mu? Gözler Valiliklerde...",
-              "url": "https://www.cnnturk.com/turkiye/16-aralik-okullar-tatil-mi-istanbul-ankara-izmir-bursada-yarin-okullar-var-mi-yok-mu-gozler-valiliklerde-3507539",
-              "source": "CNN Türk"
+              "title": "TCMB Başkanı Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-7723058",
+              "source": "Uzmanpara"
             }
           ],
           "score": 100
@@ -450,211 +450,223 @@
         {
           "title": "Abdullah Kiğılı",
           "article": "Abdullah_Kiğılı",
-          "views": 50083,
-          "days": 1,
+          "views": 64655,
+          "days": 2,
           "url": "https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1",
-          "score": 50083
+          "score": 64655
         },
         {
           "title": "G20",
           "article": "G20",
-          "views": 15625,
-          "days": 1,
+          "views": 32657,
+          "days": 2,
           "url": "https://tr.wikipedia.org/wiki/G20",
-          "score": 15625
+          "score": 32657
         },
         {
           "title": "Oğuz Kaan Salıcı",
           "article": "Oğuz_Kaan_Salıcı",
-          "views": 12555,
-          "days": 1,
+          "views": 16590,
+          "days": 2,
           "url": "https://tr.wikipedia.org/wiki/O%C4%9Fuz_Kaan_Sal%C4%B1c%C4%B1",
-          "score": 12555
-        },
-        {
-          "title": "Erdal Eren",
-          "article": "Erdal_Eren",
-          "views": 7832,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Erdal_Eren",
-          "score": 7832
-        },
-        {
-          "title": "Recep İvedik 8",
-          "article": "Recep_İvedik_8",
-          "views": 5570,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8",
-          "score": 5570
-        },
-        {
-          "title": "Alper Tezcan",
-          "article": "Alper_Tezcan",
-          "views": 5307,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Alper_Tezcan",
-          "score": 5307
-        },
-        {
-          "title": "I. İsmail",
-          "article": "I._İsmail",
-          "views": 3976,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/I._%C4%B0smail",
-          "score": 3976
-        },
-        {
-          "title": "Cemal Gürsel",
-          "article": "Cemal_Gürsel",
-          "views": 3692,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Cemal_G%C3%BCrsel",
-          "score": 3692
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 3612,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 3612
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 3277,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 3277
-        },
-        {
-          "title": "Kiğılı",
-          "article": "Kiğılı",
-          "views": 3136,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Ki%C4%9F%C4%B1l%C4%B1",
-          "score": 3136
-        },
-        {
-          "title": "Necati Akpınar",
-          "article": "Necati_Akpınar",
-          "views": 3114,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 3114
-        },
-        {
-          "title": "Feyyaz Duman",
-          "article": "Feyyaz_Duman",
-          "views": 3075,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
-          "score": 3075
-        },
-        {
-          "title": "Recep Tayyip Erdoğan",
-          "article": "Recep_Tayyip_Erdoğan",
-          "views": 2170,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 2170
-        },
-        {
-          "title": "Ali Ağaoğlu",
-          "article": "Ali_Ağaoğlu",
-          "views": 2093,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Ali_A%C4%9Fao%C4%9Flu",
-          "score": 2093
-        },
-        {
-          "title": "JonBenét Ramsey",
-          "article": "JonBenét_Ramsey",
-          "views": 2091,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-          "score": 2091
+          "score": 16590
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 1970,
-          "days": 1,
+          "views": 12105,
+          "days": 2,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 1970
+          "score": 12105
         },
         {
-          "title": "Ceren Moray",
-          "article": "Ceren_Moray",
-          "views": 1952,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Ceren_Moray",
-          "score": 1952
+          "title": "Hendek operasyonları",
+          "article": "Hendek_operasyonları",
+          "views": 11936,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1",
+          "score": 11936
         },
         {
-          "title": "Cevdet Sunay",
-          "article": "Cevdet_Sunay",
-          "views": 1895,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Cevdet_Sunay",
-          "score": 1895
+          "title": "Feyyaz Duman",
+          "article": "Feyyaz_Duman",
+          "views": 9847,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
+          "score": 9847
         },
         {
-          "title": "Âşık Veysel",
-          "article": "Âşık_Veysel",
-          "views": 1860,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/%C3%82%C5%9F%C4%B1k_Veysel",
-          "score": 1860
+          "title": "Erdal Eren",
+          "article": "Erdal_Eren",
+          "views": 9821,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Erdal_Eren",
+          "score": 9821
         },
         {
-          "title": "Arda Güler",
-          "article": "Arda_Güler",
-          "views": 1859,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Arda_G%C3%BCler",
-          "score": 1859
+          "title": "Recep İvedik 8",
+          "article": "Recep_İvedik_8",
+          "views": 9429,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8",
+          "score": 9429
         },
         {
-          "title": "Altı Üstü İstanbul",
-          "article": "Altı_Üstü_İstanbul",
-          "views": 1858,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Alt%C4%B1_%C3%9Cst%C3%BC_%C4%B0stanbul",
-          "score": 1858
+          "title": "Alper Tezcan",
+          "article": "Alper_Tezcan",
+          "views": 6947,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Alper_Tezcan",
+          "score": 6947
         },
         {
-          "title": "Celâl Bayar",
-          "article": "Celâl_Bayar",
-          "views": 1849,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/Cel%C3%A2l_Bayar",
-          "score": 1849
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 6394,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 6394
+        },
+        {
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 6256,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 6256
+        },
+        {
+          "title": "II. Bayezid",
+          "article": "II._Bayezid",
+          "views": 6132,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/II._Bayezid",
+          "score": 6132
+        },
+        {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 5965,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 5965
+        },
+        {
+          "title": "Necati Akpınar",
+          "article": "Necati_Akpınar",
+          "views": 5681,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
+          "score": 5681
+        },
+        {
+          "title": "Şehzade Mustafa (II. Mehmed'in oğlu)",
+          "article": "Şehzade_Mustafa_(II._Mehmed'in_oğlu)",
+          "views": 5439,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/%C5%9Eehzade_Mustafa_(II._Mehmed'in_o%C4%9Flu)",
+          "score": 5439
+        },
+        {
+          "title": "I. İsmail",
+          "article": "I._İsmail",
+          "views": 5389,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/I._%C4%B0smail",
+          "score": 5389
+        },
+        {
+          "title": "Cemal Gürsel",
+          "article": "Cemal_Gürsel",
+          "views": 5120,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Cemal_G%C3%BCrsel",
+          "score": 5120
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 5114,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 5114
         },
         {
           "title": "VI. Mehmed",
           "article": "VI._Mehmed",
-          "views": 1780,
-          "days": 1,
+          "views": 4451,
+          "days": 2,
           "url": "https://tr.wikipedia.org/wiki/VI._Mehmed",
-          "score": 1780
+          "score": 4451
         },
         {
-          "title": "Türkiye'nin illeri",
-          "article": "Türkiye'nin_illeri",
-          "views": 1769,
-          "days": 1,
-          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye'nin_illeri",
-          "score": 1769
+          "title": "Osmanlı padişahları listesi",
+          "article": "Osmanlı_padişahları_listesi",
+          "views": 4393,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
+          "score": 4393
+        },
+        {
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 4192,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 4192
+        },
+        {
+          "title": "Ceren Moray",
+          "article": "Ceren_Moray",
+          "views": 4083,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Ceren_Moray",
+          "score": 4083
+        },
+        {
+          "title": "M12 (İstanbul Metrosu)",
+          "article": "M12_(İstanbul_Metrosu)",
+          "views": 4027,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/M12_(%C4%B0stanbul_Metrosu)",
+          "score": 4027
+        },
+        {
+          "title": "Cem Sultan",
+          "article": "Cem_Sultan",
+          "views": 4011,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Cem_Sultan",
+          "score": 4011
+        },
+        {
+          "title": "Kiğılı",
+          "article": "Kiğılı",
+          "views": 3980,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Ki%C4%9F%C4%B1l%C4%B1",
+          "score": 3980
         }
       ],
-      "coveredDays": 1,
+      "coveredDays": 2,
       "total": 50
     }
   },
   "overall": [
     {
-      "title": "anne yarısı son bölüm izle",
+      "title": "recep tayyip erdoğan",
+      "platforms": [
+        "google",
+        "wikipedia"
+      ],
+      "parts": {
+        "google": 87,
+        "wikipedia": 43
+      },
+      "total": 130
+    },
+    {
+      "title": "f35",
       "platforms": [
         "google"
       ],
@@ -674,7 +686,7 @@
       "total": 100
     },
     {
-      "title": "f35",
+      "title": "survivor 2027 kadrosu",
       "platforms": [
         "google"
       ],
@@ -694,7 +706,7 @@
       "total": 97
     },
     {
-      "title": "survivor 2027 kadrosu",
+      "title": "muhammed salah",
       "platforms": [
         "google"
       ],
@@ -714,7 +726,7 @@
       "total": 93
     },
     {
-      "title": "premier lig puan durumu",
+      "title": "tahmin",
       "platforms": [
         "google"
       ],
@@ -724,7 +736,7 @@
       "total": 90
     },
     {
-      "title": "Erdal Eren",
+      "title": "II. Mehmed",
       "platforms": [
         "wikipedia"
       ],
@@ -734,17 +746,7 @@
       "total": 90
     },
     {
-      "title": "akaryakıt indirim motorin",
-      "platforms": [
-        "google"
-      ],
-      "parts": {
-        "google": 87
-      },
-      "total": 87
-    },
-    {
-      "title": "Recep İvedik 8",
+      "title": "Hendek operasyonları",
       "platforms": [
         "wikipedia"
       ],
@@ -754,7 +756,7 @@
       "total": 87
     },
     {
-      "title": "ziraat bankası emekli promosyonu",
+      "title": "premier lig puan durumu",
       "platforms": [
         "google"
       ],
@@ -764,7 +766,7 @@
       "total": 83
     },
     {
-      "title": "Alper Tezcan",
+      "title": "Feyyaz Duman",
       "platforms": [
         "wikipedia"
       ],
@@ -774,7 +776,7 @@
       "total": 83
     },
     {
-      "title": "pl",
+      "title": "ألفيحاء ضد النصر",
       "platforms": [
         "google"
       ],
@@ -784,7 +786,7 @@
       "total": 80
     },
     {
-      "title": "I. İsmail",
+      "title": "Erdal Eren",
       "platforms": [
         "wikipedia"
       ],
@@ -794,7 +796,7 @@
       "total": 80
     },
     {
-      "title": "portekiz ligi",
+      "title": "بي اس جي ضد صن داونز",
       "platforms": [
         "google"
       ],
@@ -804,7 +806,7 @@
       "total": 77
     },
     {
-      "title": "Cemal Gürsel",
+      "title": "Recep İvedik 8",
       "platforms": [
         "wikipedia"
       ],
@@ -814,7 +816,7 @@
       "total": 77
     },
     {
-      "title": "ozan güven",
+      "title": "ziraat bankası emekli promosyonu",
       "platforms": [
         "google"
       ],
@@ -824,7 +826,7 @@
       "total": 73
     },
     {
-      "title": "XHamster",
+      "title": "Alper Tezcan",
       "platforms": [
         "wikipedia"
       ],
@@ -834,7 +836,7 @@
       "total": 73
     },
     {
-      "title": "bursa elektrik kesintisi son dakika",
+      "title": "pl",
       "platforms": [
         "google"
       ],
