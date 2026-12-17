@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-17",
+  "collectedAt": "2026-12-17T11:33:14.189Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "meb akademi başvuru sonuçları",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "MEB AGS 15 bin öğretmen alımı sonuçları açıklandı mı? Asıl ve yedek isim listesi ne zaman yayımlanacak?",
+              "url": "https://www.cumhuriyet.com.tr/egitim/meb-ags-15-bin-ogretmen-alimi-sonuclari-aciklandi-mi-asil-ve-yedek-isim-listesi-ne-zaman-yayimlanacak-2565432",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "2027 MEB Akademi - AGS 15 Bin Öğretmen Atama Sonuçları Ne Zaman Açıklanacak?",
+              "url": "https://www.birgun.net/haber/2027-meb-akademi-ags-15-bin-ogretmen-atama-sonuclari-ne-zaman-aciklanacak-752428",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "adıyaman",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Siber takip sonuç verdi: 13 milyonluk yasa dışı bahis vurgununa tutuklama",
+              "url": "https://www.hurriyet.com.tr/gundem/siber-takip-sonuc-verdi-13-milyonluk-yasa-disi-bahis-vurgununa-tutuklama-43417500",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Kırşehir&apos;de yasa dışı bahis operasyonunda bir şüpheli tutuklandı",
+              "url": "https://yerel-haberler.haberturk.com/kirsehir-haberleri/kirsehirde-yasa-disi-bahis-operasyonunda-bir-supheli-tutuklandi-119554583",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "resmi gazete",
+          "traffic": 2000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Hisseli arsa sahiplerini ilgilendiren iptal kararı!",
+              "url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/hisseli-arsa-sahiplerini-ilgilendiren-iptal-karari_ID102307644/",
+              "source": "Bigpara"
+            },
+            {
+              "title": "AYM, hisseli arsada fiili kullanımla ifraz yetkisini iptal etti",
+              "url": "https://www.memurlar.net/haber/1187492/aym-hisseli-arsada-fiili-kullanimla-ifraz-yetkisini-iptal-etti.html",
+              "source": "Memurlar.Net"
+            }
+          ]
+        },
+        {
+          "title": "arda okan kurtulan",
+          "traffic": 100,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Beşiktaş&apos;tan Arda Okan Kurtulan hamlesi!",
+              "url": "https://www.hurriyet.com.tr/sporarena/besiktastan-arda-okan-kurtulan-hamlesi-43416926",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Beşiktaş Göztepe’nin yıldızının peşinde! İşte temasın detayları",
+              "url": "https://www.takvim.com.tr/spor/besiktas/2026/12/17/besiktasin-transfer-listesinde-arda-okan-kurtulan-var",
+              "source": "Takvim"
+            }
+          ]
+        },
+        {
+          "title": "tahliye",
+          "traffic": 500,
+          "rank": 5,
+          "news": [
+            {
+              "title": "PKK&apos;lı Cemil İvrendi 32 yıl sonra tahliye edildi",
+              "url": "https://www.odatv.com/siyaset/32-yil-sonra-tahliye-edilen-pkkli-neden-hapse-girdi-120175738",
+              "source": "Odatv"
+            },
+            {
+              "title": "Tahliyesi 5 kere engellenmişti: Hasta mahpus Cemil İvrendi tahliye oldu",
+              "url": "https://www.evrensel.net/haber/6014175/tahliyesi-5-kere-engellenmisti-hasta-mahpus-cemil-ivrendi-tahliye-oldu",
+              "source": "Evrensel"
+            }
+          ]
+        },
+        {
+          "title": "beşiktaş haberleri",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Beşiktaş&apos;ın gündeminde olan Lukebakio transfer açıklaması! &apos;Kendimize saklıyoruz&apos;",
+              "url": "https://www.fanatik.com.tr/besiktas/besiktasin-gundeminde-olan-lukebakio-transfer-aciklamasi-kendime-sakliyorum-2648404",
+              "source": "Fanatik"
+            },
+            {
+              "title": "Beşiktaş&apos;ın gündeminde olan Dodi Lukebakio için transfer açıklaması! - Beşiktaş - Spor Haberleri",
+              "url": "https://www.milliyet.com.tr/skorer/besiktasin-gundeminde-olan-dodi-lukebakio-icin-transfer-aciklamasi-7723244",
+              "source": "Milliyet"
+            }
+          ]
+        },
+        {
+          "title": "tuba ünsal",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Ciddi bir hastalığım var",
+              "url": "https://www.hurriyet.com.tr/kelebek/televizyon/ciddi-bir-hastaligim-var-43417113",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Ödül töreninde atak geçirmişti! Tuba Ünsal hastalığını açıkladı",
+              "url": "https://www.cumhuriyet.com.tr/yasam/odul-toreninde-atak-gecirmisti-tuba-unsal-hastaligini-acikladi-2565426",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "ömür gedik",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Ömür Gedik&apos;in acı günü",
+              "url": "https://www.haberturk.com/magazin/omur-gedik-in-aci-gunu-3935524",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Babaya en acı veda: Ferhat Göçer, Ömür Gedik&apos;in gözyaşlarına ortak oldu",
+              "url": "https://www.sozcu.com.tr/babaya-en-aci-veda-ferhat-gocer-omur-gedik-in-gozyaslarina-ortak-oldu-p390445",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "zülal zehra malkoç",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Trabzon’u yasa boğan ölüm! Genç doktor 24 yaşında hayatını kaybetti",
+              "url": "https://www.61saat.com/trabzonu-yasa-bogan-olum-genc-doktor-24-yasinda-hayatini-kaybetti",
+              "source": "61SAAT"
+            },
+            {
+              "title": "Trabzon’a Bursa’dan Acı Haber! 24 Yaşındaki Genç Doktor Hayatını Kaybetti",
+              "url": "https://www.takagazete.com.tr/trabzona-bursadan-aci-haber-24-yasindaki-genc-doktor-hayatini-kaybetti",
+              "source": "Taka Gazete"
+            }
+          ]
+        },
+        {
+          "title": "hastalık",
+          "traffic": 200,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Sakarya hastalıktan kırılıyor... Hastanelerin acil servisleri ana baba günü!",
+              "url": "https://medyabar.com/haber/29348015/sakarya-hastaliktan-kiriliyor-hastanelerin-acil-servisleri-ana-baba-gunu",
+              "source": "Medyabar"
+            },
+            {
+              "title": "Van’ın Sağlık Yükü Bu Görüntülerde! Hastane Koridorlarında Adım Atacak Yer Kalmadı",
+              "url": "https://www.van65haber.com/vanin-saglik-yuku-bu-goruntulerde-hastane-koridorlarinda-adim-atacak-yer-kalmadi",
+              "source": "Van 65 Haber"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
