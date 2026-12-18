@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-18",
+  "collectedAt": "2026-12-18T11:05:43.452Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "yükseköğretim kurumları sınavı",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "YÖKDİL 2027 ne zaman? ÖSYM YÖKDİL/1 ve YÖKDİL/2 sınav ve başvuru tarihi",
+              "url": "http://mobil.hurriyet.com.tr/bilgi/galeri/yokdil-2027-ne-zaman-osym-yokdil-1-ve-yokdil-2-sinav-ve-basvuru-tarihi-43418615",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "2027-ALES/1 Ne Zaman? ALES Başvuru ve Sınav Tarihi",
+              "url": "https://www.birgun.net/haber/2027-ales-1-ne-zaman-ales-basvuru-ve-sinav-tarihi-752600",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "matviy ponomarenko",
+          "traffic": 100,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;den Galatasaray&apos;a yılın transfer çalımı",
+              "url": "https://www.sondakika.com/spor/haber-fenerbahce-galatasarayin-istedigi-golcu-icin-pimi-20538179/",
+              "source": "Son Dakika"
+            },
+            {
+              "title": "Fenerbahçe&apos;ye Galatasaray tarifesi: 30 milyon",
+              "url": "https://www.fotospor.com.tr/fenerbahce/fenerbahceye-galatasaray-tarifesi-30-milyon-719491",
+              "source": "Fotospor"
+            }
+          ]
+        },
+        {
+          "title": "t.c. resmî gazete",
+          "traffic": 100,
+          "rank": 3,
+          "news": []
+        },
+        {
+          "title": "buse varol",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Buse Varol, Gelin Evi programına veda ediyor: Yerine gelecek isim ortaya çıktı",
+              "url": "https://www.sozcu.com.tr/sevilen-sunucu-gelin-evi-programina-veda-ediyor-yerine-gelecek-isim-ortaya-cikti-p390674",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Buse Varol, Show TV&apos;deki Gelin Evi programından ayrılıyor: Yerine kim gelecek?",
+              "url": "https://www.internethaber.com/buse-varol-show-tvdeki-gelin-evi-programindan-ayriliyor-yerine-kim-gelecek-2472506h.htm",
+              "source": "İnternet Haber"
+            }
+          ]
+        },
+        {
+          "title": "kavşak",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "3 kavşaklı yol 1 dakikaya iniyor: Açılış tarihi belli oldu",
+              "url": "https://www.sozcu.com.tr/3-kavsakli-yol-1-dakikaya-iniyor-acilis-tarihi-belli-oldu-p390724",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Bakan Uraloğlu: \"Antalya’mızda Uncalı, Duraliler ve Kocayatak farklı seviyeli kavşaklarımızı 22 Aralık Salı günü hizmete açacağız\" İhlas Haber Ajansı",
+              "url": "https://www.iha.com.tr/ankara-haberleri/bakan-uraloglu-antalyamizda-uncali-duraliler-ve-kocayatak-farkli-seviyeli-kavsaklarimizi-22-aralik-sali-gunu-hizmete-acacagiz-533117834",
+              "source": "İhlas Haber Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "japonya merkez bankası",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Japonya Merkez Bankası faizleri 1995’ten bu yana en yüksek seviyeye çıkardı",
+              "url": "https://www.bloomberght.com/japonya-merkez-bankasi-faizleri-1995ten-bu-yana-en-yuksek-seviyeye-cikardi-3798183",
+              "source": "Bloomberght"
+            },
+            {
+              "title": "BoJ&apos;un Fed&apos;in izinde temkinli adımlar atması bekleniyor",
+              "url": "https://www.aa.com.tr/tr/ekonomi/bojun-fedin-izinde-temkinli-adimlar-atmasi-bekleniyor/4163566",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "sydney fc",
+          "traffic": 100,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Prediction Sydney vs Perth Glory: analysis, odds and betting tips",
+              "url": "https://betmines.com/match-preview/sydney-vs-perth-glory-prediction-match-preview-and-analysis-a-league-men-18-12-2026",
+              "source": "BetMines"
+            },
+            {
+              "title": "ALW Match Preview: Fully focused Glory ready to shore up top spot by downing Wanderers",
+              "url": "https://perthglory.com.au/news/alw-match-preview-fully-focused-glory-ready-to-shore-up-top-spot-by-downing-wanderers/",
+              "source": "Perth Glory"
+            }
+          ]
+        },
+        {
+          "title": "500 euro kaç tl",
+          "traffic": 200,
+          "rank": 8,
+          "news": []
+        },
+        {
+          "title": "füze",
+          "traffic": 500,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Avrupa’nın gözü bu küçük bölgede: Kritik füze gerçeği! ‘Geniş çaplı bir çatışmaya neden olabilir, çok önemli bir sinir ucu’",
+              "url": "https://www.hurriyet.com.tr/dunya/avrupanin-gozu-bu-kucuk-bolgede-kritik-fuze-gercegi-genis-capli-bir-catismaya-neden-olabilir-cok-onemli-bir-sinir-ucu-43415908",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Danimarka ve Finlandiya istihbaratlarından Rusya&apos;dan gelen hibrit saldırı ve casusluk girişimi uyarısı",
+              "url": "https://www.trthaber.com/haber/dunya/danimarka-ve-finlandiya-istihbaratlarindan-rusyadan-gelen-hibrit-saldiri-ve-casusluk-girisimi-uyarisi-967057.html",
+              "source": "TRT Haber"
+            }
+          ]
+        },
+        {
+          "title": "zuhal topal",
+          "traffic": 1000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Zuhal Topal yeni bölümde yok: Programa neden çıkmadığı açıklandı",
+              "url": "https://www.sozcu.com.tr/zuhal-topal-in-yerine-gelen-isim-belli-oldu-programa-neden-cikmadigi-aciklandi-p390630",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Zuhal Topal bugün neden yok, hasta mı? Zuhal Topal Yemekteyiz&apos;den ayrıldı mı, Yeni sunucu Tuğba Ülker kimdir?",
+              "url": "https://www.hurriyet.com.tr/galeri-zuhal-topal-bugun-neden-yok-hasta-mi-zuhal-topal-yemekteyizden-ayrildi-mi-yeni-sunucu-tugba-ulker-kimdir-43418710",
+              "source": "Hürriyet"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
