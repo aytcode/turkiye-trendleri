@@ -13,8 +13,8 @@
   "end": "2026-12-20",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-18T11:05:43.452Z",
-  "snapshotDays": 4,
+  "generatedAt": "2026-12-19T10:36:44.808Z",
+  "snapshotDays": 5,
   "activeSources": [
     "google",
     "wikipedia"
@@ -77,6 +77,42 @@
       "needs": [],
       "status": "ok",
       "items": [
+        {
+          "title": "konyaspor - eyüpspor",
+          "traffic": 10000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Konyaspor - Eyüpspor maçı ne zaman, saat kaçta, hangi kanalda? Süper Lig TÜMOSAN Konyaspor Eyüpspor muhtemel 11&apos;ler",
+              "url": "https://www.hurriyet.com.tr/sporarena/konyaspor-eyupspor-maci-ne-zaman-saat-kacta-hangi-kanalda-super-lig-tumosan-konyaspor-eyupspor-muhtemel-11ler-43419765",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Konyaspor ile Eyüpspor 5. randevuda",
+              "url": "https://yerel-haberler.haberturk.com/konya-haberleri/konyaspor-ile-eyupspor-5-randevuda-119555616",
+              "source": "Habertürk"
+            }
+          ],
+          "score": 10000
+        },
+        {
+          "title": "batman petrolspor - antalyaspor",
+          "traffic": 5000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Batman Petrolspor - Antalyaspor maçı canlı izle: Batman Petrolspor - Antalyaspor maçı hangi kanalda, nereden izlenir? Batman Petrolspor - Antalyaspor maç kadrosu, ilk 11 | Futbol Haberleri",
+              "url": "https://www.gzt.com/spor/batman-petrolspor-antalyaspor-maci-canli-izle-batman-petrolspor-antalyaspor-maci-hangi-kanalda-nereden-izlenir-batman-petrolspor-antalyaspor-mac-kadrosu-ilk-11-4290991",
+              "source": "GZT"
+            },
+            {
+              "title": "Tribünlere Kırmızı-Beyaz jest…",
+              "url": "https://www.batmancagdas.com/tribunlere-kirmizi-beyaz-jest",
+              "source": "Batman Çağdaş"
+            }
+          ],
+          "score": 5000
+        },
         {
           "title": "f35",
           "traffic": 2000,
@@ -217,6 +253,24 @@
               "title": "Zuhal Topal bugün neden yok, hasta mı? Zuhal Topal Yemekteyiz&apos;den ayrıldı mı, Yeni sunucu Tuğba Ülker kimdir?",
               "url": "https://www.hurriyet.com.tr/galeri-zuhal-topal-bugun-neden-yok-hasta-mi-zuhal-topal-yemekteyizden-ayrildi-mi-yeni-sunucu-tugba-ulker-kimdir-43418710",
               "source": "Hürriyet"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "asgari ücret 2027",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "2027 Asgari ücrette masadaki son rakam belli oldu: Zam pazarlığında düğüm çözülüyor",
+              "url": "https://www.sozcu.com.tr/2027-asgari-ucrette-masadaki-son-rakam-belli-oldu-zam-pazarliginda-dugum-cozuluyor-p391933",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "ASGARİ ÜCRET ZAMMI SON TAHMİNLER: Asgari ücret 3. toplantı ne zaman, hangi gün? Gözler kritik toplantıda",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/asgari-ucret-zammi-son-tahminler-asgari-ucret-3-toplanti-ne-zaman-hangi-gun-gozler-kritik-toplantida-7724951",
+              "source": "Uzmanpara"
             }
           ],
           "score": 1000
@@ -472,63 +526,9 @@
             }
           ],
           "score": 200
-        },
-        {
-          "title": "adıyaman",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Siber takip sonuç verdi: 13 milyonluk yasa dışı bahis vurgununa tutuklama",
-              "url": "https://www.hurriyet.com.tr/gundem/siber-takip-sonuc-verdi-13-milyonluk-yasa-disi-bahis-vurgununa-tutuklama-43417500",
-              "source": "Hürriyet"
-            },
-            {
-              "title": "Kırşehir&apos;de yasa dışı bahis operasyonunda bir şüpheli tutuklandı",
-              "url": "https://yerel-haberler.haberturk.com/kirsehir-haberleri/kirsehirde-yasa-disi-bahis-operasyonunda-bir-supheli-tutuklandi-119554583",
-              "source": "Habertürk"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "beşiktaş haberleri",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Beşiktaş&apos;ın gündeminde olan Lukebakio transfer açıklaması! &apos;Kendimize saklıyoruz&apos;",
-              "url": "https://www.fanatik.com.tr/besiktas/besiktasin-gundeminde-olan-lukebakio-transfer-aciklamasi-kendime-sakliyorum-2648404",
-              "source": "Fanatik"
-            },
-            {
-              "title": "Beşiktaş&apos;ın gündeminde olan Dodi Lukebakio için transfer açıklaması! - Beşiktaş - Spor Haberleri",
-              "url": "https://www.milliyet.com.tr/skorer/besiktasin-gundeminde-olan-dodi-lukebakio-icin-transfer-aciklamasi-7723244",
-              "source": "Milliyet"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "zülal zehra malkoç",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Trabzon’u yasa boğan ölüm! Genç doktor 24 yaşında hayatını kaybetti",
-              "url": "https://www.61saat.com/trabzonu-yasa-bogan-olum-genc-doktor-24-yasinda-hayatini-kaybetti",
-              "source": "61SAAT"
-            },
-            {
-              "title": "Trabzon’a Bursa’dan Acı Haber! 24 Yaşındaki Genç Doktor Hayatını Kaybetti",
-              "url": "https://www.takagazete.com.tr/trabzona-bursadan-aci-haber-24-yasindaki-genc-doktor-hayatini-kaybetti",
-              "source": "Taka Gazete"
-            }
-          ],
-          "score": 200
         }
       ],
-      "total": 40
+      "total": 50
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Abdullah Kiğılı",
           "article": "Abdullah_Kiğılı",
-          "views": 71941,
-          "days": 4,
+          "views": 75078,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1",
-          "score": 71941
+          "score": 75078
         },
         {
           "title": "G20",
           "article": "G20",
-          "views": 44781,
-          "days": 4,
+          "views": 46070,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/G20",
-          "score": 44781
+          "score": 46070
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 22211,
-          "days": 4,
+          "views": 24397,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 22211
-        },
-        {
-          "title": "Oğuz Kaan Salıcı",
-          "article": "Oğuz_Kaan_Salıcı",
-          "views": 18982,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/O%C4%9Fuz_Kaan_Sal%C4%B1c%C4%B1",
-          "score": 18982
-        },
-        {
-          "title": "Hendek operasyonları",
-          "article": "Hendek_operasyonları",
-          "views": 17193,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1",
-          "score": 17193
-        },
-        {
-          "title": "Recep İvedik 8",
-          "article": "Recep_İvedik_8",
-          "views": 15456,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8",
-          "score": 15456
+          "score": 24397
         },
         {
           "title": "M12 (İstanbul Metrosu)",
           "article": "M12_(İstanbul_Metrosu)",
-          "views": 13939,
-          "days": 4,
+          "views": 20196,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/M12_(%C4%B0stanbul_Metrosu)",
-          "score": 13939
+          "score": 20196
         },
         {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 13101,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 13101
-        },
-        {
-          "title": "Feyyaz Duman",
-          "article": "Feyyaz_Duman",
-          "views": 12100,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
-          "score": 12100
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 11576,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 11576
-        },
-        {
-          "title": "Erdal Eren",
-          "article": "Erdal_Eren",
-          "views": 11522,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Erdal_Eren",
-          "score": 11522
-        },
-        {
-          "title": "II. Bayezid",
-          "article": "II._Bayezid",
-          "views": 11416,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/II._Bayezid",
-          "score": 11416
-        },
-        {
-          "title": "Yapay zekâ",
-          "article": "Yapay_zekâ",
-          "views": 11185,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2",
-          "score": 11185
+          "title": "Oğuz Kaan Salıcı",
+          "article": "Oğuz_Kaan_Salıcı",
+          "views": 19442,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/O%C4%9Fuz_Kaan_Sal%C4%B1c%C4%B1",
+          "score": 19442
         },
         {
           "title": "2027 UEFA ülkeler sıralaması",
           "article": "2027_UEFA_ülkeler_sıralaması",
-          "views": 11049,
-          "days": 4,
+          "views": 19164,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1",
-          "score": 11049
+          "score": 19164
         },
         {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 10263,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 10263
+          "title": "Recep İvedik 8",
+          "article": "Recep_İvedik_8",
+          "views": 18581,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8",
+          "score": 18581
         },
         {
-          "title": "Recep Tayyip Erdoğan",
-          "article": "Recep_Tayyip_Erdoğan",
-          "views": 9969,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 9969
+          "title": "Hendek operasyonları",
+          "article": "Hendek_operasyonları",
+          "views": 17917,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1",
+          "score": 17917
         },
         {
-          "title": "Alparslan Bayraktar",
-          "article": "Alparslan_Bayraktar",
-          "views": 9830,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Alparslan_Bayraktar",
-          "score": 9830
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 16429,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 16429
         },
         {
-          "title": "Cinsel ilişki",
-          "article": "Cinsel_ilişki",
-          "views": 8996,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 8996
-        },
-        {
-          "title": "VI. Mehmed",
-          "article": "VI._Mehmed",
-          "views": 8958,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/VI._Mehmed",
-          "score": 8958
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 14274,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 14274
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 8701,
-          "days": 4,
+          "views": 14237,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 8701
+          "score": 14237
+        },
+        {
+          "title": "II. Bayezid",
+          "article": "II._Bayezid",
+          "views": 12724,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/II._Bayezid",
+          "score": 12724
+        },
+        {
+          "title": "Yapay zekâ",
+          "article": "Yapay_zekâ",
+          "views": 12534,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2",
+          "score": 12534
+        },
+        {
+          "title": "Feyyaz Duman",
+          "article": "Feyyaz_Duman",
+          "views": 12499,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
+          "score": 12499
+        },
+        {
+          "title": "Erdal Eren",
+          "article": "Erdal_Eren",
+          "views": 12173,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Erdal_Eren",
+          "score": 12173
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 11595,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 11595
+        },
+        {
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 11178,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 11178
+        },
+        {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 11031,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 11031
+        },
+        {
+          "title": "Alparslan Bayraktar",
+          "article": "Alparslan_Bayraktar",
+          "views": 10561,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Alparslan_Bayraktar",
+          "score": 10561
+        },
+        {
+          "title": "VI. Mehmed",
+          "article": "VI._Mehmed",
+          "views": 10503,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/VI._Mehmed",
+          "score": 10503
+        },
+        {
+          "title": "Nesrin Cavadzade",
+          "article": "Nesrin_Cavadzade",
+          "views": 10039,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Nesrin_Cavadzade",
+          "score": 10039
         },
         {
           "title": "Necati Akpınar",
           "article": "Necati_Akpınar",
-          "views": 8657,
-          "days": 4,
+          "views": 9775,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 8657
-        },
-        {
-          "title": "Şehzade Mustafa (II. Mehmed'in oğlu)",
-          "article": "Şehzade_Mustafa_(II._Mehmed'in_oğlu)",
-          "views": 8652,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/%C5%9Eehzade_Mustafa_(II._Mehmed'in_o%C4%9Flu)",
-          "score": 8652
+          "score": 9775
         },
         {
           "title": "Osmanlı padişahları listesi",
           "article": "Osmanlı_padişahları_listesi",
-          "views": 8297,
-          "days": 4,
+          "views": 9636,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
-          "score": 8297
+          "score": 9636
         },
         {
-          "title": "Alper Tezcan",
-          "article": "Alper_Tezcan",
-          "views": 8208,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Alper_Tezcan",
-          "score": 8208
+          "title": "Şehzade Mustafa (II. Mehmed'in oğlu)",
+          "article": "Şehzade_Mustafa_(II._Mehmed'in_oğlu)",
+          "views": 9288,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/%C5%9Eehzade_Mustafa_(II._Mehmed'in_o%C4%9Flu)",
+          "score": 9288
         },
         {
           "title": "I. Selim",
           "article": "I._Selim",
-          "views": 7462,
-          "days": 4,
+          "views": 8601,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/I._Selim",
-          "score": 7462
+          "score": 8601
         }
       ],
-      "coveredDays": 4,
+      "coveredDays": 5,
       "total": 50
     }
   },
@@ -750,13 +750,13 @@
         "wikipedia"
       ],
       "parts": {
-        "google": 80,
+        "google": 73,
         "wikipedia": 50
       },
-      "total": 130
+      "total": 123
     },
     {
-      "title": "f35",
+      "title": "konyaspor - eyüpspor",
       "platforms": [
         "google"
       ],
@@ -776,7 +776,7 @@
       "total": 100
     },
     {
-      "title": "resmi gazete",
+      "title": "batman petrolspor - antalyaspor",
       "platforms": [
         "google"
       ],
@@ -796,7 +796,7 @@
       "total": 97
     },
     {
-      "title": "tuba ünsal",
+      "title": "f35",
       "platforms": [
         "google"
       ],
@@ -816,7 +816,7 @@
       "total": 93
     },
     {
-      "title": "survivor 2027 kadrosu",
+      "title": "resmi gazete",
       "platforms": [
         "google"
       ],
@@ -826,7 +826,7 @@
       "total": 90
     },
     {
-      "title": "Oğuz Kaan Salıcı",
+      "title": "M12 (İstanbul Metrosu)",
       "platforms": [
         "wikipedia"
       ],
@@ -836,7 +836,7 @@
       "total": 90
     },
     {
-      "title": "muhammed salah",
+      "title": "tuba ünsal",
       "platforms": [
         "google"
       ],
@@ -846,7 +846,7 @@
       "total": 87
     },
     {
-      "title": "Hendek operasyonları",
+      "title": "Oğuz Kaan Salıcı",
       "platforms": [
         "wikipedia"
       ],
@@ -856,7 +856,7 @@
       "total": 87
     },
     {
-      "title": "tahmin",
+      "title": "survivor 2027 kadrosu",
       "platforms": [
         "google"
       ],
@@ -866,7 +866,7 @@
       "total": 83
     },
     {
-      "title": "Recep İvedik 8",
+      "title": "2027 UEFA ülkeler sıralaması",
       "platforms": [
         "wikipedia"
       ],
@@ -876,7 +876,17 @@
       "total": 83
     },
     {
-      "title": "M12 (İstanbul Metrosu)",
+      "title": "muhammed salah",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 80
+      },
+      "total": 80
+    },
+    {
+      "title": "Recep İvedik 8",
       "platforms": [
         "wikipedia"
       ],
@@ -886,7 +896,7 @@
       "total": 80
     },
     {
-      "title": "zuhal topal",
+      "title": "tahmin",
       "platforms": [
         "google"
       ],
@@ -896,7 +906,7 @@
       "total": 77
     },
     {
-      "title": "Bir sonraki Türkiye genel seçimleri",
+      "title": "Hendek operasyonları",
       "platforms": [
         "wikipedia"
       ],
@@ -906,17 +916,7 @@
       "total": 77
     },
     {
-      "title": "premier lig puan durumu",
-      "platforms": [
-        "google"
-      ],
-      "parts": {
-        "google": 73
-      },
-      "total": 73
-    },
-    {
-      "title": "Feyyaz Duman",
+      "title": "Bir sonraki Türkiye genel seçimleri",
       "platforms": [
         "wikipedia"
       ],
@@ -926,7 +926,7 @@
       "total": 73
     },
     {
-      "title": "ألفيحاء ضد النصر",
+      "title": "zuhal topal",
       "platforms": [
         "google"
       ],
