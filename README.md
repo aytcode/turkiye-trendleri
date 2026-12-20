@@ -37,13 +37,13 @@
 | 1 | recep tayyip erdoğan | 2 |
 | 2 | konyaspor - eyüpspor | 1 |
 | 3 | Abdullah Kiğılı | 1 |
-| 4 | batman petrolspor - antalyaspor | 1 |
+| 4 | gençlerbirliği - çorum | 1 |
 | 5 | G20 | 1 |
-| 6 | f35 | 1 |
-| 7 | II. Mehmed | 1 |
-| 8 | resmi gazete | 1 |
-| 9 | M12 (İstanbul Metrosu) | 1 |
-| 10 | tuba ünsal | 1 |
+| 6 | batman petrolspor - antalyaspor | 1 |
+| 7 | M12 (İstanbul Metrosu) | 1 |
+| 8 | f35 | 1 |
+| 9 | II. Mehmed | 1 |
+| 10 | resmi gazete | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

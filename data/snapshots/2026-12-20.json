@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-20",
+  "collectedAt": "2026-12-20T10:42:02.252Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "zeytinyağı",
+          "traffic": 500,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Üç zeytinyağı markası taklit-tağşiş listesinde",
+              "url": "https://www.diken.com.tr/uc-zeytinyagi-markasi-taklit-tagsis-listesinde/",
+              "source": "Diken"
+            },
+            {
+              "title": "Zeytinyağında tohum hilesi: Üç marka taklit-tağşiş listesinde",
+              "url": "https://www.evrensel.net/haber/6014749/zeytinyaginda-tohum-hilesi-uc-marka-taklit-tagsis-listesinde",
+              "source": "Evrensel"
+            }
+          ]
+        },
+        {
+          "title": "vadeli mevduat",
+          "traffic": 500,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Mevduat faizlerinde son durum: 1 milyon TL&apos;nin aylık getirisi ne kadar? İşte banka banka oranlar...",
+              "url": "https://www.ekonomim.com/foto-galeri/ekonomi/mevduat-faizlerinde-son-durum-1-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-oranlar-galeri-938656",
+              "source": "Ekonomim"
+            },
+            {
+              "title": "2 milyon TL&apos;nin aylık getirisi ne kadar? İşte banka banka aralık ayı mevduat faizleri",
+              "url": "https://www.dunya.com/foto-galeri/ekonomi/2-milyon-tlnin-aylik-getirisi-ne-kadar-iste-banka-banka-aralik-ayi-mevduat-faizleri-galeri-851619",
+              "source": "Dünya Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "asiana havayolları",
+          "traffic": 100,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Köklü havayolu şirketi faaliyetine son veriyor! Bir dönem kapanıyor",
+              "url": "https://www.haber7.com/yasam/haber/3686467-koklu-havayolu-sirketi-faaliyetine-son-veriyor-bir-donem-kapaniyor",
+              "source": "Haber 7"
+            },
+            {
+              "title": "38 yıllık dev marka gökyüzüne veda etti: Son uçuşunu yaptı",
+              "url": "https://halktv.com.tr/dunya/38-yillik-dev-marka-gokyuzune-veda-etti-son-ucusunu-yapti-1065549h",
+              "source": "Halk TV"
+            }
+          ]
+        },
+        {
+          "title": "zeynep tuğçe bayat",
+          "traffic": 1000,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Moda sırrını açıkladı! Zeynep Tuğçe Bayat’tan samimi itiraf: Onun beğendiği şeyleri alıp giyiyorum",
+              "url": "https://www.sabah.com.tr/trend/galeri/magazin/moda-sirrini-acikladi-zeynep-tugce-bayattan-samimi-itiraf-onun-begendigi-seyleri-alip-giyiyorum",
+              "source": "Sabah"
+            },
+            {
+              "title": "Cansel Elçin eşi kimdir, kaç yaşında? Zeynep Tuğçe Bayat kaç yaşında? Eşi kimdir? Cansel Elçin kaç yaşında?",
+              "url": "https://www.hakimiyet.com/cansel-elcin-esi-kimdir-kac-yasinda-zeynep-tugce-bayat-kac-yasinda-esi-kimdir-cansel-elcin-kac-yasinda/130935/",
+              "source": "www.hakimiyet.com"
+            }
+          ]
+        },
+        {
+          "title": "astor enerji",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "BIST endekslerinde 2027 ilk çeyrek değişiklikleri belli oldu",
+              "url": "https://www.bloomberght.com/bist-endekslerinde-2027-ilk-ceyrek-degisiklikleri-belli-oldu-3798308",
+              "source": "Bloomberght"
+            },
+            {
+              "title": "Borsada 2027&apos;nin ilk endeks değişikliği: İşte BIST 30, BIST 50 ve BIST 100&apos;e giren ve çıkan hisseler",
+              "url": "https://www.cnbce.com/borsa/borsada-2027nin-ilk-endeks-degisikligi-iste-bist-30-bist-50-ve-bist-100e-giren-ve-cikan-hisseler-g44422",
+              "source": "CNBC-e"
+            }
+          ]
+        },
+        {
+          "title": "gençlerbirliği - çorum",
+          "traffic": 10000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Canlı Anlatım: Gençlerbirliği - Çorum FK maçı",
+              "url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-genclerbirligi-corum-fk-maci-43420523",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Çorum FK, Süper Lig&apos;de yarın Gençlerbirliği ile karşılaşacak",
+              "url": "https://yerel-haberler.haberturk.com/corum-haberleri/corum-fk-super-ligde-yarin-genclerbirligi-ile-karsilasacak-119556338",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "istanbulspor - sivasspor",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Sivasspor Teknik Sorumlusu Erdal&apos;dan \"Sivaslılara\" çağrı",
+              "url": "https://www.trtspor.com.tr/haber/futbol/sivasspor-teknik-sorumlusu-erdaldan-sivaslilara-cagri-34604904",
+              "source": "TRTSpor"
+            },
+            {
+              "title": "Sivasspor, İstanbulspor deplasmanında",
+              "url": "https://www.ntvspor.net/futbol/sivasspor-istanbulspor-deplasmaninda-435055",
+              "source": "NTVSpor"
+            }
+          ]
+        },
+        {
+          "title": "öğrenci",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu",
+              "url": "https://www.aa.com.tr/tr/gundem/ogrenci-affiyla-443-bin-869-kisi-yeniden-universiteli-oldu-/4165009",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "title": "Öğrenci affıyla 80 yaş üzeri 17 kişi üniversiteli oldu",
+              "url": "https://www.hurriyet.com.tr/gundem/ogrenci-affiyla-80-yas-uzeri-17-kisi-universiteli-oldu-43419388",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "vincenzo montella",
+          "traffic": 500,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Süper Lig ekibinden Montella&apos;ya çılgın teklif: Kimse bu kadarını beklemiyordu",
+              "url": "https://www.sozcu.com.tr/super-lig-ekibinden-montella-ya-cilgin-teklif-kimse-bu-kadarini-beklemiyordu-p392146",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Süper Lig ekibinden Montella&apos;ya dev teklif! Düşünmek için süre istedi",
+              "url": "https://www.haberler.com/haberler/super-lig-ekibinden-montellaya-dev-teklif-20543585-haberi/",
+              "source": "Haberler"
+            }
+          ]
+        },
+        {
+          "title": "ömer yurtseven",
+          "traffic": 200,
+          "rank": 10,
+          "news": [
+            {
+              "title": "NBA G-League’de Ömer Faruk Yurtseven şovu devam ediyor!",
+              "url": "https://www.hurriyet.com.tr/sporarena/nba-g-leaguede-omer-faruk-yurtseven-sovu-devam-ediyor-43420692",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Ömer Faruk Yurtseven, G League&apos;i domine ediyor: 31 sayı, 13 ribaunt",
+              "url": "https://www.birgun.net/haber/omer-faruk-yurtseven-g-league-i-domine-ediyor-31-sayi-13-ribaunt-753094",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
