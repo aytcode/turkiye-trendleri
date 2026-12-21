@@ -1,10 +1,10 @@
-# Türkiye Trendleri — 2026-W51
+# Türkiye Trendleri — 2026-W52
 
-**14 Aralık 2026 – 20 Aralık 2026** · Tamamlanan hafta · 7/7 günlük anlık görüntü
+**21 Aralık 2026 – 27 Aralık 2026** · Tamamlanan hafta · 7/7 günlük anlık görüntü
 
 > **Örnek veri.** Bu rapor tasarımı göstermek için uydurma verilerle üretilmiştir.
 
-Grafikli sürüm: https://aytcode.github.io/turkiye-trendleri/hafta/2026-W51.html
+Grafikli sürüm: https://aytcode.github.io/turkiye-trendleri/hafta/2026-W52.html
 
 Aktif kaynaklar: X (Twitter), TikTok, Instagram, YouTube, Google Trends, Vikipedi
 
@@ -119,4 +119,4 @@ Aktif kaynaklar: X (Twitter), TikTok, Instagram, YouTube, Google Trends, Vikiped
 | 10 | [Konser takvimi](#) | 79.000 | 7/7 |
 
 ---
-_Oluşturulma: 2026-12-20 10:42 UTC · [turkiye-trendleri](https://github.com/aytcode/turkiye-trendleri)_
+_Oluşturulma: 2026-12-21 12:50 UTC · [turkiye-trendleri](https://github.com/aytcode/turkiye-trendleri)_

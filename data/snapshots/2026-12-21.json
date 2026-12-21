@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-21",
+  "collectedAt": "2026-12-21T12:50:27.053Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "giovanni guidetti",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Giovanni Guidetti&apos;nin acı günü",
+              "url": "https://www.sozcu.com.tr/giovanni-guidetti-nin-aci-gunu-p392470",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "VakıfBank&apos;ta Giovanni Guidetti&apos;nin acı günü! Babası hayatını kaybetti",
+              "url": "https://www.milliyet.com.tr/skorer/vakifbankta-giovanni-guidettinin-aci-gunu-babasi-hayatini-kaybetti-7726235",
+              "source": "Milliyet"
+            }
+          ]
+        },
+        {
+          "title": "katar",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Yunan basını yazdı: Türkiye&apos;nin Eurofighter planı çıkmaza girdi",
+              "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/yunan-basini-yazdi-turkiyenin-eurofighter-plani-cikmaza-girdi-haberi-938869",
+              "source": "Ekonomim"
+            },
+            {
+              "title": "Katar&apos;a öfke kustular: Türkiye&apos;yi Rafale savaş uçaklarına hazırlıyorlar",
+              "url": "https://www.star.com.tr/dunya/katara-ofke-kustular-turkiyeyi-rafale-savas-ucaklarina-hazirliyorlar-haber-2060870/",
+              "source": "STAR - Haberler"
+            }
+          ]
+        },
+        {
+          "title": "1 ocak",
+          "traffic": 100,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Başkanımız Aziz Yıldırım ve Teknik Direktörümüz Emre Belözoğlu, Gazze yürüyüşünün basın toplantısına katıldı",
+              "url": "https://www.fenerbahce.org/haberler/kulup/2026/12/baskanimiz-aziz-yildirim-ve-teknik-direktorumuz-emre-belozoglu-gazze-yuruyusunun-basin-toplantisina",
+              "source": "Fenerbahce.org"
+            },
+            {
+              "title": "Galata Köprüsü’nde tarihi buluşma: 1 Ocak sabahı binlerce kişi bir araya gelecek",
+              "url": "https://www.hurriyet.com.tr/gundem/galata-koprusunde-tarihi-bulusma-1-ocak-sabahi-binlerce-kisi-bir-araya-gelecek-43421555",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "fenerbahçe kadın voleybol takımı",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Fenerbahçe Medicana, Manisa&apos;da galip!",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-manisada-galip-43421049",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Manisa Büyükşehir Belediye Spor 1-3 Fenerbahçe Medicana",
+              "url": "https://www.fenerbahce.org/haberler/voleybol-kadin/2026/12/manisa-buyuksehir-belediye-spor-1-3-fenerbahce-medicana",
+              "source": "Fenerbahce.org"
+            }
+          ]
+        },
+        {
+          "title": "motogp",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Yamaha&apos;nın 2027 MotoGP motosikleti ilk sınavını verdi: Peki Toprak Razgatlıoğlu&apos;nu nasıl bir sezon bekliyor?",
+              "url": "https://tr.motorsport.com/motogp/news/yamahanin-2027-motogp-motosikleti-ilk-sinavini-verdi-peki-toprak-razgatlioglunu-nasil-bir-sezon-bek/10884139/",
+              "source": "Motorsport.com - Türkiye"
+            },
+            {
+              "title": "Toprak Razgatlıoğlu’nun 2027 takım arkadaşı kim olacak? Tüm MotoGP kadroları",
+              "url": "https://trf1.net/motor-sporlari/motogp/toprak-razgatlioglunun-2027-takim-arkadasi-kim-olacak-motogp-kadrolari/130308/",
+              "source": "TRF1.net"
+            }
+          ]
+        },
+        {
+          "title": "federico chiesa",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Günün bomba gelişmesi Federico Chiesa! Beşiktaş \"Oynatmıyorsanız bize verin\" dedi",
+              "url": "https://www.ntvspor.net/futbol/galeri-gunun-bomba-gelismesi-federico-chiesa-besiktas-oynatmiyorsaniz-bize-verin-dedi-435175",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Liverpool&apos;dan ayrılmak isteyen Chiesa, İtalya&apos;da hangi takıma gidebilir?",
+              "url": "https://www.goal.com/tr/haber/liverpool-dan-ayrilmak-isteyen-chiesa-serie-a-ya-donmeyi-hedefliyor-italiano-ise-onu-besiktas-a-cagiriyor/blt133826d8a6d47f9c",
+              "source": "Goal.com"
+            }
+          ]
+        },
+        {
+          "title": "hasat",
+          "traffic": 1000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Osmaniye&apos;de kış ayında hasat edilen karpuz tezgahta yerini aldı",
+              "url": "https://yerel-haberler.haberturk.com/osmaniye-haberleri/osmaniyede-kis-ayinda-hasat-edilen-karpuz-tezgahta-yerini-aldi-119557866",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Aralıkta karpuz hasadı yapan Düziçili çiftçi 200 tonun üzerinde ürün aldı",
+              "url": "https://www.sondakika.com/cevre/haber-aralikta-karpuz-hasadi-yapan-duzicili-ciftci-200-20546011/",
+              "source": "Son Dakika"
+            }
+          ]
+        },
+        {
+          "title": "richarlison",
+          "traffic": 5000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Süper Lig devi dünyaca ünlü yıldızı bitirdi: Yarın imza için Türkiye&apos;ye geliyor",
+              "url": "https://www.sozcu.com.tr/super-lig-devi-dunyaca-unlu-yildizi-bitirdi-yarin-imza-icin-turkiye-ye-geliyor-p392481",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Richarlison adım adım Trabzonspor&apos;a! Tottenham&apos;la anlaşma tamam, işte bonservis bedeli",
+              "url": "https://www.hurriyet.com.tr/sporarena/richarlison-adim-adim-trabzonspora-tottenhamla-anlasma-tamam-iste-bonservis-bedeli-43421752",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "ığdır fk - vanspor fk",
+          "traffic": 5000,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Iğdır FK evinde kazandı",
+              "url": "https://www.trtspor.com.tr/haber/futbol/igdir-fk-evinde-kazandi-34620355",
+              "source": "TRTSpor"
+            },
+            {
+              "title": "Iğdır FK, Van Spor FK maçının hazırlıklarını tamamladı",
+              "url": "https://yerel-haberler.haberturk.com/igdir-haberleri/igdir-fk-van-spor-fk-macinin-hazirliklarini-tamamladi-119556891",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "ernest muçi",
+          "traffic": 500,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Kocaelispor&apos;dan Trabzonspor maçı öncesi flaş açıklama: &apos;Adaletin rengi tüm takımlar için tektir&apos;",
+              "url": "https://www.cumhuriyet.com.tr/spor/kocaelispor-dan-trabzonspor-maci-oncesi-flas-aciklama-adaletin-rengi-tum-takimlar-icin-tektir-2566844",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Ernest Muçi&apos;den Trabzonspor&apos;a kötü haber",
+              "url": "https://www.birgun.net/haber/ernest-muci-den-trabzonspor-a-kotu-haber-753257",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

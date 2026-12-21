@@ -1,9 +1,27 @@
 [
   {
+    "week": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "final": false,
+    "activeSources": [
+      "google",
+      "wikipedia"
+    ],
+    "top": [
+      "richarlison",
+      "ığdır fk - vanspor fk",
+      "hasat",
+      "ernest muçi",
+      "giovanni guidetti"
+    ],
+    "url": "hafta/2026-W52.html"
+  },
+  {
     "week": "2026-W51",
     "start": "2026-12-14",
     "end": "2026-12-20",
-    "final": false,
+    "final": true,
     "activeSources": [
       "google",
       "wikipedia"

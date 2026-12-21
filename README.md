@@ -30,20 +30,20 @@
 ## Son rapor
 
 <!-- SON-RAPOR:BASLA -->
-**2026-W51** (2026-12-14 → 2026-12-20) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W51.html) · [Markdown](reports/2026-W51.md)
+**2026-W52** (2026-12-21 → 2026-12-27) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W52.html) · [Markdown](reports/2026-W52.md)
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | recep tayyip erdoğan | 2 |
-| 2 | konyaspor - eyüpspor | 1 |
-| 3 | Abdullah Kiğılı | 1 |
-| 4 | gençlerbirliği - çorum | 1 |
-| 5 | G20 | 1 |
-| 6 | batman petrolspor - antalyaspor | 1 |
-| 7 | M12 (İstanbul Metrosu) | 1 |
-| 8 | f35 | 1 |
-| 9 | II. Mehmed | 1 |
-| 10 | resmi gazete | 1 |
+| 1 | richarlison | 1 |
+| 2 | ığdır fk - vanspor fk | 1 |
+| 3 | hasat | 1 |
+| 4 | ernest muçi | 1 |
+| 5 | giovanni guidetti | 1 |
+| 6 | katar | 1 |
+| 7 | fenerbahçe kadın voleybol takımı | 1 |
+| 8 | motogp | 1 |
+| 9 | federico chiesa | 1 |
+| 10 | 1 ocak | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
