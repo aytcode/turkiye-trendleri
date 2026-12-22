@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-22",
+  "collectedAt": "2026-12-22T12:31:44.296Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "tübitak",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "TÜBİTAK Bursları Artırıldı | TÜBİTAK | Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+              "url": "https://tubitak.gov.tr/tr/haber/tubitak-burslari-artirildi-2",
+              "source": "TÜBİTAK"
+            },
+            {
+              "title": "TÜBİTAK&apos;ın araştırmacı ve öğrencilere sunduğu burs miktarları artırıldı",
+              "url": "https://www.aa.com.tr/tr/ekonomi/tubitakin-arastirmaci-ve-ogrencilere-sundugu-burs-miktarlari-artirildi/4165585",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "honor",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Wreaths Across America Program Honors Military Service",
+              "url": "https://www.loudounnow.com/news/wreaths-across-america-program-honors-military-service/article_b676c7a4-5a8c-48f6-9ee5-382097be56d6.html",
+              "source": "LoudounNow.com"
+            },
+            {
+              "title": "Wreaths Across America honors 2,400 veterans at North Huntingdon cemeteries",
+              "url": "https://triblive.com/local/westmoreland/wreaths-across-america-honors-2400-veterans-at-north-huntingdon-cemeteries/",
+              "source": "TribLIVE.com"
+            }
+          ]
+        },
+        {
+          "title": "ztk",
+          "traffic": 1000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Futbol Takımımız kampa girdi",
+              "url": "https://www.fenerbahce.org/haberler/futbol/2026/12/futbol-takimimiz-kampa-girdi-1",
+              "source": "Fenerbahce.org"
+            },
+            {
+              "title": "Fenerbahçe, Türkiye Kupası&apos;nda Erzincanspor&apos;u konuk edecek! Maçın heyecanı canlı sohbet ile Misli&apos;de",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-turkiye-kupasinda-erzincansporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43422472",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "adana 01 amed hangi kanalda",
+          "traffic": 100,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Adana 01 FK - Amedspor maçı ne zaman, saat kaçta, hangi kanalda?",
+              "url": "https://www.hurriyet.com.tr/sporarena/adana-01-fk-amedspor-maci-ne-zaman-saat-kacta-hangi-kanalda-43422613",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Adana 01 FK, Amed Sportif Faaliyetler maçının hazırlıklarını tamamladı",
+              "url": "https://yerel-haberler.haberturk.com/adana-haberleri/adana-01-fk-amed-sportif-faaliyetler-macinin-hazirliklarini-tamamladi-119558396",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "van dijk",
+          "traffic": 100,
+          "rank": 5,
+          "news": [
+            {
+              "title": "TeamNL Kunstschaatsen voor EK Lausanne bekend",
+              "url": "https://knsb.nl/nieuws/teamnl-kunstschaatsen-voor-ek-lausanne-bekend/",
+              "source": "KNSB"
+            },
+            {
+              "title": "Tilburgse kunstschaatsster Julia van Dijk geselecteerd voor het EK in Lausanne",
+              "url": "https://tilburg.com/nieuws/tilburgse-kunstschaatsster-julia-van-dijk-geselecteerd-voor-het-ek-in-lausanne/",
+              "source": "Tilburg.com"
+            }
+          ]
+        },
+        {
+          "title": "a spor canlı izle",
+          "traffic": 2000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu",
+              "url": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-43421589",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Erzincan Futbol Yatırımları ile oynayacağımız ZTK 5. Tur maçını yönetecek hakemler belli oldu",
+              "url": "https://www.fenerbahce.org/haberler/futbol/2026/12/erzincan-futbol-yatirimlari-ile-oynayacagimiz-ztk-5-tur-macini-yonetecek-hakemler-belli-oldu",
+              "source": "Fenerbahce.org"
+            }
+          ]
+        },
+        {
+          "title": "karga",
+          "traffic": 200,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Van&apos;da beyaz tüylü karga görüldü",
+              "url": "https://www.diken.com.tr/vanda-beyaz-tuylu-karga-goruldu/",
+              "source": "Diken"
+            },
+            {
+              "title": "Van’da nadir görülen beyaz karga objektiflere yansıdı",
+              "url": "https://www.iha.com.tr/van-haberleri/vanda-nadir-gorulen-beyaz-karga-objektiflere-yansidi-1000014109",
+              "source": "İhlas Haber Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "kanal istanbul",
+          "traffic": 100,
+          "rank": 8,
+          "news": [
+            {
+              "title": "İstanbul&apos;da ulaşım sürelerini kısaltacak dev projede geri sayım başladı! Son 30 metre",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/istanbulda-ulasim-surelerini-kisaltacak-dev-projede-geri-sayim-basladi-son-30-metre-7726820",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "İstanbul&apos;un yeni köprüsünde iki yakanın birleşmesine metreler kaldı",
+              "url": "https://www.dunya.com/gundem/istanbulun-yeni-koprusunde-iki-yakanin-birlesmesine-metreler-kaldi-haberi-851825",
+              "source": "Dünya Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "a spor canlı",
+          "traffic": 1000,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Süper Lig için dikkat çeken şampiyonluk tahmini",
+              "url": "https://www.cumhuriyet.com.tr/spor/super-lig-icin-dikkat-ceken-sampiyonluk-tahmini-2567125",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Süper Lig&apos;de şampiyonluk oranları güncellendi! Beşiktaş, Fenerbahçe, Galatasaray, Trabzonspor...",
+              "url": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/22/super-ligde-sampiyonluk-oranlari-guncellendi-besiktas-fenerbahce-galatasaray-trabzonspor",
+              "source": "A Spor"
+            }
+          ]
+        },
+        {
+          "title": "haber 7",
+          "traffic": 500,
+          "rank": 10,
+          "news": [
+            {
+              "title": "İran’da kara gün: Stratejik isim hedef alındı, \"intikam\" sesleri yükseldi!",
+              "url": "https://www.haber7.com/dunya/haber/3686975-iranda-kara-gun-stratejik-isim-hedef-alindi-intikam-sesleri-yukseldi",
+              "source": "Haber 7"
+            },
+            {
+              "title": "Tahran&apos;da suikasta uğrayan bilim insanının, İran&apos;ın kimyasal silah projesini yürüttüğü iddia edildi",
+              "url": "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

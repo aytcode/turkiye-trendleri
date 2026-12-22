@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | richarlison | 1 |
-| 2 | ığdır fk - vanspor fk | 1 |
-| 3 | hasat | 1 |
-| 4 | ernest muçi | 1 |
-| 5 | giovanni guidetti | 1 |
-| 6 | katar | 1 |
-| 7 | fenerbahçe kadın voleybol takımı | 1 |
-| 8 | motogp | 1 |
-| 9 | federico chiesa | 1 |
-| 10 | 1 ocak | 1 |
+| 1 | richarlison | 2 |
+| 2 | Ekim 2011 Van depremi | 1 |
+| 3 | ığdır fk - vanspor fk | 1 |
+| 4 | M12 (İstanbul Metrosu) | 1 |
+| 5 | a spor canlı | 1 |
+| 6 | Nardugan | 1 |
+| 7 | hasat | 1 |
+| 8 | 2023 Kahramanmaraş depremleri | 1 |
+| 9 | ztk | 1 |
+| 10 | Feyyaz Duman | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
