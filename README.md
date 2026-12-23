@@ -35,15 +35,15 @@
 | # | Konu | Platform sayısı |
 |---:|---|---:|
 | 1 | richarlison | 2 |
-| 2 | Ekim 2011 Van depremi | 1 |
-| 3 | ığdır fk - vanspor fk | 1 |
+| 2 | sivasspor - samsunspor | 1 |
+| 3 | Ekim 2011 Van depremi | 1 |
 | 4 | M12 (İstanbul Metrosu) | 1 |
-| 5 | a spor canlı | 1 |
-| 6 | Nardugan | 1 |
-| 7 | hasat | 1 |
-| 8 | 2023 Kahramanmaraş depremleri | 1 |
-| 9 | ztk | 1 |
-| 10 | Feyyaz Duman | 1 |
+| 5 | ığdır fk - vanspor fk | 1 |
+| 6 | Feyyaz Duman | 1 |
+| 7 | a spor canlı | 1 |
+| 8 | Has Murad Paşa | 1 |
+| 9 | marco asensio | 1 |
+| 10 | Bir sonraki Türkiye genel seçimleri | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

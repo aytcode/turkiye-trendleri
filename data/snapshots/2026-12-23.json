@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-23",
+  "collectedAt": "2026-12-23T12:07:12.377Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "marco asensio",
+          "traffic": 2000,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;den büyük ses getirecek Asensio kararı",
+              "url": "https://www.ntvspor.net/futbol/galeri-fenerbahceden-buyuk-ses-getirecek-asensio-karari-435272",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Fenerbahçe&apos;de beklenmedik ayrılık! Taraftarlar deli olacak",
+              "url": "https://www.sondakika.com/spor/haber-fenerbahcede-beklenmedik-ayrilik-taraftarlar-deli-20550289/",
+              "source": "Son Dakika"
+            }
+          ]
+        },
+        {
+          "title": "masterchef 2. ceketi kim kazandı",
+          "traffic": 2000,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Final ekibi belli oluyor: MasterChef&apos;te ikinci ceket sahibini buldu!",
+              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-turkiye-de-22-aralik-gunu-kim-kazandi-masterchef-te-ceketin-sahibi-kim-oldu-2567317",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "MasterChef&apos;te ikinci beyaz ceketi kim kazandı? 50,5 puanla ceketi giyen isim belli oldu",
+              "url": "https://www.sozcu.com.tr/masterchef-te-ikinci-beyaz-ceketi-kim-kazandi-50-5-puanla-ceketi-giyen-isim-belli-oldu-p392874",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "merdan yanardağ",
+          "traffic": 100,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Casusluk davası: Ekrem İmamoğlu&apos;na tutukluluk, Merdan Yanardağ&apos;a tahliye talebi",
+              "url": "https://www.dw.com/tr/casusluk-davas%C4%B1nda-i%CC%87mamo%C4%9Fluna-tutukluluk-yanarda%C4%9Fa-tahliye-talebi/a-80275617",
+              "source": "DW.com"
+            },
+            {
+              "title": "&apos;Siyasi casusluk&apos; davasında 4’üncü duruşma: Savcı, Merdan Yanardağ&apos;ın ev hapsiyle tahliyesini istedi",
+              "url": "https://www.birgun.net/haber/siyasi-casusluk-davasinda-4uncu-durusma-savci-merdan-yanardag-in-ev-hapsiyle-tahliyesini-istedi-753561",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "sivasspor - samsunspor",
+          "traffic": 10000,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Sivasspor - Samsunspor maçı ne zaman, hangi kanalda, saat kaçta?",
+              "url": "https://www.hurriyet.com.tr/sporarena/sivasspor-samsunspor-maci-ne-zaman-hangi-kanalda-saat-kacta-43423785",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Sivasspor kupada Samsunspor&apos;u konuk edecek",
+              "url": "https://mobile.aa.com.tr/tr/spor/sivasspor-kupada-samsunsporu-konuk-edecek-/4166787",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        },
+        {
+          "title": "mauro icardi",
+          "traffic": 1000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Mauro Icardi dönüyor! Görüşmeler başladı",
+              "url": "https://www.hurriyet.com.tr/sporarena/mauro-icardi-donuyor-gorusmeler-basladi-43423881",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Icardi yuvasına geri dönüyor",
+              "url": "https://www.sozcu.com.tr/icardi-yuvasina-geri-donuyor-p393029",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "rockstar",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+              "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+              "source": "Video Games Chronicle"
+            },
+            {
+              "title": "Why GTA 6 Has No Post-Game After the Ending, According to Rockstar",
+              "url": "https://shiftdelete.net/en/why-gta-6-has-no-post-game-rockstar-rob-nelson",
+              "source": "ShiftDelete.Net"
+            }
+          ]
+        },
+        {
+          "title": "hsk",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "HSK’DA BEKLEYİŞ BİTİYOR! Adli yargı müstemir yetki kararlarının yarın açıklanması bekleniyor!",
+              "url": "https://www.son.tv/hskda-bekleyis-bitiyor-adli-yargi-mustemir-yetki-kararlarinin-yarin-aciklanmasi-bekleniyor/",
+              "source": "SON TV"
+            },
+            {
+              "title": "HSK kararname SON DAKİKA! HSK kararları açıklandı mı, hangi hakim nereye atandı?",
+              "url": "https://www.haberler.com/haber/hsk-kararname-son-dakika-hsk-kararlari-aciklandi-20554139-haberi/",
+              "source": "Haberler"
+            }
+          ]
+        },
+        {
+          "title": "akın gürlek",
+          "traffic": 2000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Son dakika... Akın Gürlek&apos;ten &apos;Tayfun Kahraman&apos; açıklaması: &apos;AYM&apos;nin kararını yanlış anlıyorsunuz&apos;",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-akin-gurlek-ten-tayfun-kahraman-aciklamasi-aym-nin-kararini-yanlis-anliyorsunuz-2567431",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Prof. Dr. İzzet Özgenç: AYM, suç duyurusunda bulunmalı",
+              "url": "https://www.yeniasya.com.tr/gundem/prof-dr-izzet-ozgenc-aym-suc-duyurusunda-bulunmali_629672",
+              "source": "Yeni Asya"
+            }
+          ]
+        },
+        {
+          "title": "eskişehirspor",
+          "traffic": 500,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Beşiktaş, Türkiye Kupası&apos;nda Eskişehirspor&apos;u konuk edecek",
+              "url": "https://www.hurriyet.com.tr/sporarena/besiktas-turkiye-kupasinda-eskisehirsporu-konuk-edecek-43423997",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Eskişehirspor, Beşiktaş maçı için hazırlanıyor",
+              "url": "https://yerel-haberler.haberturk.com/eskisehir-haberleri/eskisehirspor-besiktas-maci-icin-hazirlaniyor-119559728",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "engelli maaşı ne kadar oldu 2027",
+          "traffic": 2000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "ENGELLİ MAAŞI 2027 OCAK ZAMMI | Yeni engelli maaşı ne kadar oldu? 2027 engelli aylığı tutarları belli oldu",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/engelli-maasi-2027-ocak-zammi-yeni-engelli-maasi-ne-kadar-oldu-2027-engelli-ayligi-tutarlari-7727308",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "65 YAŞ AYLIĞI, EVDE BAKIM MAAŞI VE ENGELLİ AYLIĞI NE KADAR OLACAK? 2027 Yılı Zamlı Sosyal Yardım Ödemeleri",
+              "url": "https://www.cnnturk.com/ekonomi/65-yas-ayligi-evde-bakim-maasi-ve-engelli-ayligi-ne-kadar-olacak-2027-yili-zamli-sosyal-yardim-odemeleri-3511065",
+              "source": "CNN Türk"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
