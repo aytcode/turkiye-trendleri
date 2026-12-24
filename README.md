@@ -34,15 +34,15 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | richarlison | 2 |
-| 2 | sivasspor - samsunspor | 1 |
-| 3 | Ekim 2011 Van depremi | 1 |
-| 4 | M12 (İstanbul Metrosu) | 1 |
-| 5 | ığdır fk - vanspor fk | 1 |
-| 6 | Feyyaz Duman | 1 |
-| 7 | a spor canlı | 1 |
-| 8 | Has Murad Paşa | 1 |
-| 9 | marco asensio | 1 |
+| 1 | sivasspor - samsunspor | 1 |
+| 2 | Clint Eastwood | 1 |
+| 3 | keçiörengücü - kocaelispor | 1 |
+| 4 | Has Murad Paşa | 1 |
+| 5 | richarlison | 1 |
+| 6 | M12 (İstanbul Metrosu) | 1 |
+| 7 | ığdır fk - vanspor fk | 1 |
+| 8 | Ekim 2011 Van depremi | 1 |
+| 9 | otomobil | 1 |
 | 10 | Bir sonraki Türkiye genel seçimleri | 1 |
 <!-- SON-RAPOR:BITIR -->
 

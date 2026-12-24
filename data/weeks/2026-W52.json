@@ -13,8 +13,8 @@
   "end": "2026-12-27",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-23T12:07:12.377Z",
-  "snapshotDays": 3,
+  "generatedAt": "2026-12-24T12:16:07.385Z",
+  "snapshotDays": 4,
   "activeSources": [
     "google",
     "wikipedia"
@@ -96,9 +96,27 @@
           "score": 10000
         },
         {
-          "title": "richarlison",
-          "traffic": 5000,
+          "title": "keçiörengücü - kocaelispor",
+          "traffic": 10000,
           "days": 1,
+          "news": [
+            {
+              "title": "Keçtaş Ankara Keçiörengücü - Kocaelispor CANLI İZLE | Ziraat Türkiye Kupası A SPOR CANLI YAYIN",
+              "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/24/kectas-ankara-keciorengucu-kocaelispor-canli-izle-ziraat-turkiye-kupasi-a-spor-canli-yayin",
+              "source": "A Spor"
+            },
+            {
+              "title": "Ankara Keçiörengücü, Ziraat Türkiye Kupası&apos;nda bugün Kocaelispor&apos;u ağırlayacak",
+              "url": "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-bugun-kocaelisporu-agirlayacak/4167981",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 10000
+        },
+        {
+          "title": "richarlison",
+          "traffic": 7000,
+          "days": 2,
           "news": [
             {
               "title": "Süper Lig devi dünyaca ünlü yıldızı bitirdi: Yarın imza için Türkiye&apos;ye geliyor",
@@ -111,7 +129,7 @@
               "source": "Hürriyet"
             }
           ],
-          "score": 5000
+          "score": 7000
         },
         {
           "title": "ığdır fk - vanspor fk",
@@ -127,6 +145,24 @@
               "title": "Iğdır FK, Van Spor FK maçının hazırlıklarını tamamladı",
               "url": "https://yerel-haberler.haberturk.com/igdir-haberleri/igdir-fk-van-spor-fk-macinin-hazirliklarini-tamamladi-119556891",
               "source": "Habertürk"
+            }
+          ],
+          "score": 5000
+        },
+        {
+          "title": "otomobil",
+          "traffic": 5000,
+          "days": 1,
+          "news": [
+            {
+              "title": "İlk arabasını alacaklara daha ucuz Togg modeli geliyor",
+              "url": "https://www.sozcu.com.tr/bakan-kacir-dan-togg-aciklamasi-ilk-arabasini-alacaklara-daha-ucuz-model-geliyor-p393169",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Bakan Kacır, ilk arabasını alacaklara müjdeyi verdi",
+              "url": "https://www.sondakika.com/guncel/haber-bakan-kacir-ilk-arabasini-alacaklara-mujdeyi-verdi-20557228/",
+              "source": "Son Dakika"
             }
           ],
           "score": 5000
@@ -240,6 +276,42 @@
           "score": 2000
         },
         {
+          "title": "altın fiyatları gram altın",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Gece yarısı harekete geçti: Altında ibre yeniden döndü",
+              "url": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altinda-ibre-yeniden-dondu-p393165",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Altın güne yükselişle başladı",
+              "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html",
+              "source": "TRT Haber"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "bilecik",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Bilecik&apos;te &apos;Bir yabancıyı ülkeye sokma&apos; suçundan aranan şahıs yakalandı",
+              "url": "https://yerel-haberler.haberturk.com/bilecik-haberleri/bilecikte-bir-yabanciyi-ulkeye-sokma-sucundan-aranan-sahis-yakalandi-119560778",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Bilecik&apos;te aranan şahıs Pazaryeri&apos;de yakalanıp ceza infaz kurumuna teslim edildi",
+              "url": "https://www.sondakika.com/3-sayfa/haber-bilecik-te-aranan-sahis-pazaryeri-de-yakalanip-20556580/",
+              "source": "Son Dakika"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "hasat",
           "traffic": 1000,
           "days": 1,
@@ -307,6 +379,42 @@
               "title": "Icardi yuvasına geri dönüyor",
               "url": "https://www.sozcu.com.tr/icardi-yuvasina-geri-donuyor-p393029",
               "source": "Sözcü Gazetesi"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "sevdiğim sensin",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Sevdiğim Sensin bu akşam final mi yapıyor? Sevdiğim Sensin final bölümünde neler olacak?",
+              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/sevdigim-sensin-bu-aksam-final-mi-yapiyor-sevdigim-sensin-final-bolumunde-neler-olacak-2567756",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Sevilen dizi bu akşam final yapıyor: Sevdiğim Sensin başrolünden ilk açıklama",
+              "url": "https://www.sozcu.com.tr/sevilen-dizi-final-karari-aldi-boyle-bir-karari-kimse-beklemiyordu-p393178",
+              "source": "Sözcü Gazetesi"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "arda okan kurtulan",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Ve \"Acaba hangi takım alacak?\" derken Arda Okan Kurtulan bombası patladı! Resmen görüşmeler başlıyor",
+              "url": "https://www.ntvspor.net/futbol/galeri-ve-acaba-hangi-takim-alacak-derken-arda-okan-kurtulan-bombasi-patladi-resmen-gorusmeler-basliyor-435314",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Bursaspor&apos;dan Süper Lig&apos;e! Hüseyin Maldar için transfer ortaya çıktı",
+              "url": "https://www.gazetevatan.com/galeri/bursaspordan-super-lige-huseyin-maldar-icin-transfer-ortaya-cikti-2480345",
+              "source": "Gazete Vatan"
             }
           ],
           "score": 1000
@@ -418,117 +526,9 @@
             }
           ],
           "score": 200
-        },
-        {
-          "title": "motogp",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Yamaha&apos;nın 2027 MotoGP motosikleti ilk sınavını verdi: Peki Toprak Razgatlıoğlu&apos;nu nasıl bir sezon bekliyor?",
-              "url": "https://tr.motorsport.com/motogp/news/yamahanin-2027-motogp-motosikleti-ilk-sinavini-verdi-peki-toprak-razgatlioglunu-nasil-bir-sezon-bek/10884139/",
-              "source": "Motorsport.com - Türkiye"
-            },
-            {
-              "title": "Toprak Razgatlıoğlu’nun 2027 takım arkadaşı kim olacak? Tüm MotoGP kadroları",
-              "url": "https://trf1.net/motor-sporlari/motogp/toprak-razgatlioglunun-2027-takim-arkadasi-kim-olacak-motogp-kadrolari/130308/",
-              "source": "TRF1.net"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "federico chiesa",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Günün bomba gelişmesi Federico Chiesa! Beşiktaş \"Oynatmıyorsanız bize verin\" dedi",
-              "url": "https://www.ntvspor.net/futbol/galeri-gunun-bomba-gelismesi-federico-chiesa-besiktas-oynatmiyorsaniz-bize-verin-dedi-435175",
-              "source": "NTVSpor"
-            },
-            {
-              "title": "Liverpool&apos;dan ayrılmak isteyen Chiesa, İtalya&apos;da hangi takıma gidebilir?",
-              "url": "https://www.goal.com/tr/haber/liverpool-dan-ayrilmak-isteyen-chiesa-serie-a-ya-donmeyi-hedefliyor-italiano-ise-onu-besiktas-a-cagiriyor/blt133826d8a6d47f9c",
-              "source": "Goal.com"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "tübitak",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "TÜBİTAK Bursları Artırıldı | TÜBİTAK | Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
-              "url": "https://tubitak.gov.tr/tr/haber/tubitak-burslari-artirildi-2",
-              "source": "TÜBİTAK"
-            },
-            {
-              "title": "TÜBİTAK&apos;ın araştırmacı ve öğrencilere sunduğu burs miktarları artırıldı",
-              "url": "https://www.aa.com.tr/tr/ekonomi/tubitakin-arastirmaci-ve-ogrencilere-sundugu-burs-miktarlari-artirildi/4165585",
-              "source": "Anadolu Ajansı"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "honor",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Wreaths Across America Program Honors Military Service",
-              "url": "https://www.loudounnow.com/news/wreaths-across-america-program-honors-military-service/article_b676c7a4-5a8c-48f6-9ee5-382097be56d6.html",
-              "source": "LoudounNow.com"
-            },
-            {
-              "title": "Wreaths Across America honors 2,400 veterans at North Huntingdon cemeteries",
-              "url": "https://triblive.com/local/westmoreland/wreaths-across-america-honors-2400-veterans-at-north-huntingdon-cemeteries/",
-              "source": "TribLIVE.com"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "karga",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Van&apos;da beyaz tüylü karga görüldü",
-              "url": "https://www.diken.com.tr/vanda-beyaz-tuylu-karga-goruldu/",
-              "source": "Diken"
-            },
-            {
-              "title": "Van’da nadir görülen beyaz karga objektiflere yansıdı",
-              "url": "https://www.iha.com.tr/van-haberleri/vanda-nadir-gorulen-beyaz-karga-objektiflere-yansidi-1000014109",
-              "source": "İhlas Haber Ajansı"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "rockstar",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
-              "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-              "source": "Video Games Chronicle"
-            },
-            {
-              "title": "Why GTA 6 Has No Post-Game After the Ending, According to Rockstar",
-              "url": "https://shiftdelete.net/en/why-gta-6-has-no-post-game-rockstar-rob-nelson",
-              "source": "ShiftDelete.Net"
-            }
-          ],
-          "score": 200
         }
       ],
-      "total": 30
+      "total": 39
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -538,223 +538,211 @@
       "status": "ok",
       "items": [
         {
-          "title": "Ekim 2011 Van depremi",
-          "article": "Ekim_2011_Van_depremi",
-          "views": 13410,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi",
-          "score": 13410
-        },
-        {
-          "title": "M12 (İstanbul Metrosu)",
-          "article": "M12_(İstanbul_Metrosu)",
-          "views": 12802,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/M12_(%C4%B0stanbul_Metrosu)",
-          "score": 12802
-        },
-        {
-          "title": "Feyyaz Duman",
-          "article": "Feyyaz_Duman",
-          "views": 9871,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
-          "score": 9871
+          "title": "Clint Eastwood",
+          "article": "Clint_Eastwood",
+          "views": 19138,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Clint_Eastwood",
+          "score": 19138
         },
         {
           "title": "Has Murad Paşa",
           "article": "Has_Murad_Paşa",
-          "views": 9587,
-          "days": 2,
+          "views": 18712,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa",
-          "score": 9587
+          "score": 18712
+        },
+        {
+          "title": "M12 (İstanbul Metrosu)",
+          "article": "M12_(İstanbul_Metrosu)",
+          "views": 16431,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/M12_(%C4%B0stanbul_Metrosu)",
+          "score": 16431
+        },
+        {
+          "title": "Ekim 2011 Van depremi",
+          "article": "Ekim_2011_Van_depremi",
+          "views": 14401,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi",
+          "score": 14401
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 8402,
-          "days": 2,
+          "views": 13516,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 8402
+          "score": 13516
         },
         {
-          "title": "Nardugan",
-          "article": "Nardugan",
-          "views": 7268,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Nardugan",
-          "score": 7268
+          "title": "Feyyaz Duman",
+          "article": "Feyyaz_Duman",
+          "views": 12277,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
+          "score": 12277
         },
         {
           "title": "Sarıkamış Harekâtı",
           "article": "Sarıkamış_Harekâtı",
-          "views": 7109,
-          "days": 2,
+          "views": 9276,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1",
-          "score": 7109
-        },
-        {
-          "title": "2023 Kahramanmaraş depremleri",
-          "article": "2023_Kahramanmaraş_depremleri",
-          "views": 6614,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
-          "score": 6614
+          "score": 9276
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 6188,
-          "days": 2,
+          "views": 9212,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 6188
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 5916,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 5916
-        },
-        {
-          "title": "Necati Akpınar",
-          "article": "Necati_Akpınar",
-          "views": 5673,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 5673
-        },
-        {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 5113,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 5113
+          "score": 9212
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 5006,
-          "days": 2,
+          "views": 8406,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 5006
+          "score": 8406
         },
         {
-          "title": "Masonluk",
-          "article": "Masonluk",
-          "views": 4653,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Masonluk",
-          "score": 4653
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 8361,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 8361
         },
         {
-          "title": "Cinsel ilişki",
-          "article": "Cinsel_ilişki",
-          "views": 4461,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 4461
+          "title": "2023 Kahramanmaraş depremleri",
+          "article": "2023_Kahramanmaraş_depremleri",
+          "views": 8019,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
+          "score": 8019
         },
         {
-          "title": "Tayfun Kahraman",
-          "article": "Tayfun_Kahraman",
-          "views": 4185,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Tayfun_Kahraman",
-          "score": 4185
+          "title": "Nardugan",
+          "article": "Nardugan",
+          "views": 7996,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Nardugan",
+          "score": 7996
+        },
+        {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 7472,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 7472
         },
         {
           "title": "Uzun Hasan",
           "article": "Uzun_Hasan",
-          "views": 4184,
-          "days": 2,
+          "views": 7000,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
-          "score": 4184
+          "score": 7000
         },
         {
-          "title": "Ümit Özat",
-          "article": "Ümit_Özat",
-          "views": 4165,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/%C3%9Cmit_%C3%96zat",
-          "score": 4165
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 6954,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 6954
         },
         {
-          "title": "Justin.tv",
-          "article": "Justin.tv",
-          "views": 4086,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Justin.tv",
-          "score": 4086
+          "title": "Necati Akpınar",
+          "article": "Necati_Akpınar",
+          "views": 6786,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
+          "score": 6786
         },
         {
-          "title": "Altı Üstü İstanbul",
-          "article": "Altı_Üstü_İstanbul",
-          "views": 4041,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Alt%C4%B1_%C3%9Cst%C3%BC_%C4%B0stanbul",
-          "score": 4041
+          "title": "Masonluk",
+          "article": "Masonluk",
+          "views": 6689,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Masonluk",
+          "score": 6689
         },
         {
-          "title": "Abdullah Çatlı",
-          "article": "Abdullah_Çatlı",
-          "views": 4034,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Abdullah_%C3%87atl%C4%B1",
-          "score": 4034
+          "title": "Otlukbeli Muharebesi",
+          "article": "Otlukbeli_Muharebesi",
+          "views": 5972,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
+          "score": 5972
+        },
+        {
+          "title": "Tayfun Kahraman",
+          "article": "Tayfun_Kahraman",
+          "views": 5971,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Tayfun_Kahraman",
+          "score": 5971
         },
         {
           "title": "Turabi Çamkıran",
           "article": "Turabi_Çamkıran",
-          "views": 4006,
-          "days": 2,
+          "views": 5929,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Turabi_%C3%87amk%C4%B1ran",
-          "score": 4006
+          "score": 5929
+        },
+        {
+          "title": "Ümit Özat",
+          "article": "Ümit_Özat",
+          "views": 5885,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/%C3%9Cmit_%C3%96zat",
+          "score": 5885
+        },
+        {
+          "title": "Özgür Çevik",
+          "article": "Özgür_Çevik",
+          "views": 5430,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/%C3%96zg%C3%BCr_%C3%87evik",
+          "score": 5430
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
-          "views": 3568,
-          "days": 2,
+          "views": 5346,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
-          "score": 3568
+          "score": 5346
         },
         {
-          "title": "Tansu Çiller",
-          "article": "Tansu_Çiller",
-          "views": 3530,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Tansu_%C3%87iller",
-          "score": 3530
+          "title": "Abdullah Çatlı",
+          "article": "Abdullah_Çatlı",
+          "views": 5296,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Abdullah_%C3%87atl%C4%B1",
+          "score": 5296
         },
         {
-          "title": "Akil Dağı Muharebesi",
-          "article": "Akil_Dağı_Muharebesi",
-          "views": 3464,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Akil_Da%C4%9F%C4%B1_Muharebesi",
-          "score": 3464
+          "title": "Hamdi Ulukaya",
+          "article": "Hamdi_Ulukaya",
+          "views": 5270,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Hamdi_Ulukaya",
+          "score": 5270
         }
       ],
-      "coveredDays": 2,
+      "coveredDays": 3,
       "total": 50
     }
   },
   "overall": [
-    {
-      "title": "richarlison",
-      "platforms": [
-        "google",
-        "wikipedia"
-      ],
-      "parts": {
-        "google": 97,
-        "wikipedia": 17
-      },
-      "total": 114
-    },
     {
       "title": "sivasspor - samsunspor",
       "platforms": [
@@ -766,7 +754,7 @@
       "total": 100
     },
     {
-      "title": "Ekim 2011 Van depremi",
+      "title": "Clint Eastwood",
       "platforms": [
         "wikipedia"
       ],
@@ -776,7 +764,17 @@
       "total": 100
     },
     {
-      "title": "M12 (İstanbul Metrosu)",
+      "title": "keçiörengücü - kocaelispor",
+      "platforms": [
+        "google"
+      ],
+      "parts": {
+        "google": 97
+      },
+      "total": 97
+    },
+    {
+      "title": "Has Murad Paşa",
       "platforms": [
         "wikipedia"
       ],
@@ -786,7 +784,7 @@
       "total": 97
     },
     {
-      "title": "ığdır fk - vanspor fk",
+      "title": "richarlison",
       "platforms": [
         "google"
       ],
@@ -796,7 +794,7 @@
       "total": 93
     },
     {
-      "title": "Feyyaz Duman",
+      "title": "M12 (İstanbul Metrosu)",
       "platforms": [
         "wikipedia"
       ],
@@ -806,7 +804,7 @@
       "total": 93
     },
     {
-      "title": "a spor canlı",
+      "title": "ığdır fk - vanspor fk",
       "platforms": [
         "google"
       ],
@@ -816,7 +814,7 @@
       "total": 90
     },
     {
-      "title": "Has Murad Paşa",
+      "title": "Ekim 2011 Van depremi",
       "platforms": [
         "wikipedia"
       ],
@@ -826,7 +824,7 @@
       "total": 90
     },
     {
-      "title": "marco asensio",
+      "title": "otomobil",
       "platforms": [
         "google"
       ],
@@ -846,7 +844,7 @@
       "total": 87
     },
     {
-      "title": "masterchef 2. ceketi kim kazandı",
+      "title": "a spor canlı",
       "platforms": [
         "google"
       ],
@@ -856,7 +854,7 @@
       "total": 83
     },
     {
-      "title": "Nardugan",
+      "title": "Feyyaz Duman",
       "platforms": [
         "wikipedia"
       ],
@@ -866,7 +864,7 @@
       "total": 83
     },
     {
-      "title": "hsk",
+      "title": "marco asensio",
       "platforms": [
         "google"
       ],
@@ -886,7 +884,7 @@
       "total": 80
     },
     {
-      "title": "akın gürlek",
+      "title": "masterchef 2. ceketi kim kazandı",
       "platforms": [
         "google"
       ],
@@ -896,7 +894,7 @@
       "total": 77
     },
     {
-      "title": "2023 Kahramanmaraş depremleri",
+      "title": "II. Mehmed",
       "platforms": [
         "wikipedia"
       ],
@@ -906,7 +904,7 @@
       "total": 77
     },
     {
-      "title": "engelli maaşı ne kadar oldu 2027",
+      "title": "hsk",
       "platforms": [
         "google"
       ],
@@ -916,7 +914,7 @@
       "total": 73
     },
     {
-      "title": "II. Mehmed",
+      "title": "Güneşli Günler",
       "platforms": [
         "wikipedia"
       ],
@@ -926,7 +924,7 @@
       "total": 73
     },
     {
-      "title": "hasat",
+      "title": "akın gürlek",
       "platforms": [
         "google"
       ],
