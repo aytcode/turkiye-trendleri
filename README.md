@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | sivasspor - samsunspor | 1 |
-| 2 | Clint Eastwood | 1 |
-| 3 | keçiörengücü - kocaelispor | 1 |
-| 4 | Has Murad Paşa | 1 |
-| 5 | richarlison | 1 |
+| 1 | richarlison | 2 |
+| 2 | sivasspor - samsunspor | 1 |
+| 3 | Clint Eastwood | 1 |
+| 4 | keçiörengücü - kocaelispor | 1 |
+| 5 | Has Murad Paşa | 1 |
 | 6 | M12 (İstanbul Metrosu) | 1 |
 | 7 | ığdır fk - vanspor fk | 1 |
-| 8 | Ekim 2011 Van depremi | 1 |
+| 8 | Bir sonraki Türkiye genel seçimleri | 1 |
 | 9 | otomobil | 1 |
-| 10 | Bir sonraki Türkiye genel seçimleri | 1 |
+| 10 | Güneşli Günler | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

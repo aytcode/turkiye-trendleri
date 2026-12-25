@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-25",
+  "collectedAt": "2026-12-25T12:01:28.850Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "tesla cybercab",
+          "traffic": 100,
+          "rank": 1,
+          "news": [
+            {
+              "title": "How Waymo Was Upstaged by Tesla Cybercab in 2026",
+              "url": "https://www.businessinsider.com/waymo-vs-tesla-cybercab-robotaxi-issues-2027-expansion-plans-2026-12",
+              "source": "Business Insider"
+            },
+            {
+              "title": "Waymo now runs more than 7,000 robotaxis across 15 US cities",
+              "url": "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review",
+              "source": "The Next Web"
+            }
+          ]
+        },
+        {
+          "title": "matteo politano",
+          "traffic": 500,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Serdal Adalı \"Sağ kanat için görüştüğümüz 1-2 isim var\" demişti! Italiano Politano&apos;yu işaret etti",
+              "url": "https://www.haberturk.com/spor/foto/serdal-adali-sag-kanat-icin-gorustugumuz-1-2-isim-var-demisti-vincenzo-italiano-matteo-politano-yu-isaret-etti-3937705",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Beşiktaş&apos;ın 1 numaralı transfer hedefi için Vlahovic devreye girdi: &apos;Alo ben Dusan, Beşiktaş&apos;a gel!&apos;",
+              "url": "https://www.hurriyet.com.tr/sporarena/besiktasin-1-numarali-transfer-hedefi-icin-vlahovic-devreye-girdi-alo-ben-dusan-besiktasa-gel-43423691",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "süt",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Cezvedeki süt taşmasına pratik çözüm! Basitçe uygulanıyor hızlıca çözüyor",
+              "url": "https://www.star.com.tr/ekstra/cezvedeki-sut-tasmasina-pratik-cozum-basitce-uygulaniyor-hizlica-cozuyor-haber-2062343/",
+              "source": "STAR - Haberler"
+            },
+            {
+              "title": "Süt kaynarken neden taşar da su taşmaz? İşte bilimsel nedeni",
+              "url": "https://abcgazetesi.com.tr/yasam/sut-kaynarken-neden-tasar-da-su-tasmaz-iste-bilimsel-nedeni-881029",
+              "source": "ABC Haber"
+            }
+          ]
+        },
+        {
+          "title": "tanju özcan",
+          "traffic": 500,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Tanju Özcan davasında gerekçeli karar açıklandı: Market, ruhsat ve kurban detayları",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/tanju-ozcan-davasinda-gerekceli-karar-aciklandi-market-ruhsat-ve-kurban-detaylari-2568015",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Bolu&apos;da İrtikap Davası Sonucu 203 Sayfalık Gerekçeli Kararla Açıklandı",
+              "url": "https://www.mersinhaber.com/haber-bolu-belediyesine-yonelik-irtikap-davasinda-gerekceli-karar-aciklandi/880803",
+              "source": "Mersin Haber"
+            }
+          ]
+        },
+        {
+          "title": "kamulaştırma",
+          "traffic": 5000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Tapusu olanları ilgilendiriyor: 10 ilde yüz binlerce metrekare arazi kamulaştırılacak",
+              "url": "https://www.sozcu.com.tr/tapusu-olanlari-ilgilendiriyor-10-ilde-yuz-binlerce-metrekare-arazi-kamulastirilacak-p393588",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete&apos;de",
+              "url": "https://www.cumhuriyet.com.tr/ekonomi/tapu-sahiplerini-ilgilendiriyor-10-ilde-acele-kamulastirma-karari-resmi-gazete-de-2567988",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "ekrem imamoğlu",
+          "traffic": 1000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "İmamoğlu&apos;nun &apos;diploma&apos; davası ertelendi... &apos;Mutabakat içinde rekabet&apos; sözlerine sert tepki: &apos;Recep Tayyip Kılıçdaroğlu&apos;nu tebrik ederim!&apos;",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-nun-diploma-davasi-ertelendi-mutabakat-icinde-rekabet-sozlerine-sert-tepki-recep-tayyip-kilicdaroglu-nu-tebrik-ederim-2567986",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Ekrem İmamoğlu’na “KVKK” davası: İlk duruşma görülüyor",
+              "url": "https://medyascope.tv/2026/12/25/ekrem-imamogluna-kvkk-davasi-ilk-durusma-goruluyor/",
+              "source": "Medyascope"
+            }
+          ]
+        },
+        {
+          "title": "ahmet akın",
+          "traffic": 200,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Trabzon&apos;da pes dedirten dolandırıcılık! Başkan Genç&apos;in adıyla para istediler",
+              "url": "https://www.haber61.net/trabzon/trabzon-da-pes-dedirten-dolandiricilik-baskan-genc-in-adiyla-para-istediler/653759",
+              "source": "Haber61"
+            },
+            {
+              "title": "Belediye Uyardı! Balıkesir’de Başkanın Adını Kullanıp Para İstiyorlar!",
+              "url": "https://gazetemerhaba.com/populer-haberler/yasam-etkinlik/ahmet-akinin-ismini-kullaniyorlar-balikesir-buyuksehir-uyardi-128204",
+              "source": "Gazete Merhaba"
+            }
+          ]
+        },
+        {
+          "title": "saida mirziyoyeva",
+          "traffic": 200,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Saudi Crown Prince meets Uzbekistan’s presidential administration chief in Riyadh",
+              "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/23/saudi-crown-prince-meets-uzbekistan-s-presidential-administration-chief-in-riyadh",
+              "source": "Al Arabiya English"
+            },
+            {
+              "title": "Saudi crown prince receives Uzbek official in Riyadh",
+              "url": "https://www.arabnews.com/saudi-arabia/saudi-crown-prince-receives-uzbek-official-in-riyadh-3017527",
+              "source": "Arab News"
+            }
+          ]
+        },
+        {
+          "title": "andrey karlov",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Türkiye ile Rusya’yı savaşa sokacaklardı",
+              "url": "https://www.sabah.com.tr/yazarlar/melihaltinok/2026/12/25/turkiye-ile-rusyayi-savasa-sokacaklardi",
+              "source": "Sabah"
+            },
+            {
+              "title": "FETÖ&apos;nün beş kademeli ağı: &apos;Mason&apos; talimatı deşifre oldu... Hangi kurumlar hedefte",
+              "url": "https://www.odatv.com/guncel/fetonun-bes-kademeli-agi-mason-talimati-desifre-oldu-hangi-kurumlar-hedefte-120176767",
+              "source": "Odatv"
+            }
+          ]
+        },
+        {
+          "title": "epic games store",
+          "traffic": 200,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Epic Games Store&apos;un 8. Gizemli Oyunu - Sea of Stars: Sunset Edition",
+              "url": "https://oyungezer.com.tr/haber/epic-games-storeun-8-gizemli-oyunu-sea-of-stars-sunset-edition",
+              "source": "Oyungezer Online"
+            },
+            {
+              "title": "Epic Games&apos;te yıl sonu sürprizi: 9. ücretsiz oyun belli oldu!",
+              "url": "https://www.donanimhaber.com/epic-games-te-yil-sonu-surprizi-iste-9-ucretsiz-oyun--214630",
+              "source": "DonanımHaber"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
