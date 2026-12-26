@@ -13,8 +13,8 @@
   "end": "2026-12-27",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-25T12:01:28.850Z",
-  "snapshotDays": 5,
+  "generatedAt": "2026-12-26T11:33:10.426Z",
+  "snapshotDays": 6,
   "activeSources": [
     "google",
     "wikipedia"
@@ -330,6 +330,60 @@
           "score": 2000
         },
         {
+          "title": "atlético madrid",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Aziz Yıldırım&apos;ın santrfor planını Dursun Özbek bozdu! Fenerbahçe ve Galatasaray transferde bir kez daha karşı karşıya",
+              "url": "https://www.hurriyet.com.tr/sporarena/aziz-yildirimin-santrfor-planini-dursun-ozbek-bozdu-fenerbahce-ve-galatasaray-transferde-bir-kez-daha-karsi-karsiya-43425020",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fenerbahçe çok istiyordu! Galatasaray&apos;dan yıldız isim için transfer hamlesi",
+              "url": "https://www.ahaber.com.tr/spor/fenerbahce/2026/12/24/galatasaraydan-fenerbahceye-golcu-transferi-calimi-transferde-okan-buruk-ve-emre-belozoglu-karsi-karsiya",
+              "source": "A Haber"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "telesiyej",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Son dakika... Uludağ&apos;da 72 kişi mahsur kaldı: Kurtarma çalışmaları sürüyor",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-uludag-da-72-kisi-mahsur-kaldi-kurtarma-calismalari-suruyor-2568222",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Uludağ&apos;da arızalanan telesiyejde mahsur kalanlar için kurtarma çalışması başlatıldı",
+              "url": "https://www.aa.com.tr/tr/vg/video-galeri/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/160315",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "covid salgını",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Salgın erken başladı: Türkiye&apos;de vakalar %28&apos;e fırladı: Bu belirtiler varsa hemen acile gidin!",
+              "url": "https://www.sozcu.com.tr/salgin-erken-basladi-turkiye-de-vakalar-28-e-firladi-bu-belirtiler-varsa-hemen-acile-gidin-p393741",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Gribi hafife almayın! İlk 48 saat tedavide kritik eşik",
+              "url": "https://www.ekonomim.com/saglik/gribi-hafife-almayin-ilk-48-saat-tedavide-kritik-esik-haberi-939957",
+              "source": "Ekonomim"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "hasat",
           "traffic": 1000,
           "days": 1,
@@ -456,79 +510,25 @@
           "score": 1000
         },
         {
-          "title": "ernest muçi",
-          "traffic": 500,
+          "title": "erdoğan izmir",
+          "traffic": 1000,
           "days": 1,
           "news": [
             {
-              "title": "Kocaelispor&apos;dan Trabzonspor maçı öncesi flaş açıklama: &apos;Adaletin rengi tüm takımlar için tektir&apos;",
-              "url": "https://www.cumhuriyet.com.tr/spor/kocaelispor-dan-trabzonspor-maci-oncesi-flas-aciklama-adaletin-rengi-tum-takimlar-icin-tektir-2566844",
-              "source": "Cumhuriyet"
+              "title": "Cumhurbaşkanı Recep Tayyip Erdoğan konuşuyor",
+              "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html",
+              "source": "TRT Haber"
             },
             {
-              "title": "Ernest Muçi&apos;den Trabzonspor&apos;a kötü haber",
-              "url": "https://www.birgun.net/haber/ernest-muci-den-trabzonspor-a-kotu-haber-753257",
-              "source": "BirGün Gazetesi"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "haber 7",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "İran’da kara gün: Stratejik isim hedef alındı, \"intikam\" sesleri yükseldi!",
-              "url": "https://www.haber7.com/dunya/haber/3686975-iranda-kara-gun-stratejik-isim-hedef-alindi-intikam-sesleri-yukseldi",
-              "source": "Haber 7"
-            },
-            {
-              "title": "Tahran&apos;da suikasta uğrayan bilim insanının, İran&apos;ın kimyasal silah projesini yürüttüğü iddia edildi",
-              "url": "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818",
-              "source": "Anadolu Ajansı"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "eskişehirspor",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Beşiktaş, Türkiye Kupası&apos;nda Eskişehirspor&apos;u konuk edecek",
-              "url": "https://www.hurriyet.com.tr/sporarena/besiktas-turkiye-kupasinda-eskisehirsporu-konuk-edecek-43423997",
-              "source": "Hürriyet"
-            },
-            {
-              "title": "Eskişehirspor, Beşiktaş maçı için hazırlanıyor",
-              "url": "https://yerel-haberler.haberturk.com/eskisehir-haberleri/eskisehirspor-besiktas-maci-icin-hazirlaniyor-119559728",
+              "title": "CANLI | Cumhurbaşkanı Erdoğan İzmir&apos;de konuşuyor - Son dakika haberi | Son dakika haberleri",
+              "url": "https://www.haberturk.com/gundem/canli-cumhurbaskani-erdogan-izmir-de-konusuyor-3938005",
               "source": "Habertürk"
             }
           ],
-          "score": 500
-        },
-        {
-          "title": "matteo politano",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Serdal Adalı \"Sağ kanat için görüştüğümüz 1-2 isim var\" demişti! Italiano Politano&apos;yu işaret etti",
-              "url": "https://www.haberturk.com/spor/foto/serdal-adali-sag-kanat-icin-gorustugumuz-1-2-isim-var-demisti-vincenzo-italiano-matteo-politano-yu-isaret-etti-3937705",
-              "source": "Habertürk"
-            },
-            {
-              "title": "Beşiktaş&apos;ın 1 numaralı transfer hedefi için Vlahovic devreye girdi: &apos;Alo ben Dusan, Beşiktaş&apos;a gel!&apos;",
-              "url": "https://www.hurriyet.com.tr/sporarena/besiktasin-1-numarali-transfer-hedefi-icin-vlahovic-devreye-girdi-alo-ben-dusan-besiktasa-gel-43423691",
-              "source": "Hürriyet"
-            }
-          ],
-          "score": 500
+          "score": 1000
         }
       ],
-      "total": 49
+      "total": 59
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Clint Eastwood",
           "article": "Clint_Eastwood",
-          "views": 24175,
-          "days": 2,
+          "views": 26811,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Clint_Eastwood",
-          "score": 24175
+          "score": 26811
         },
         {
           "title": "Has Murad Paşa",
           "article": "Has_Murad_Paşa",
-          "views": 22526,
-          "days": 4,
+          "views": 24347,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa",
-          "score": 22526
+          "score": 24347
         },
         {
           "title": "M12 (İstanbul Metrosu)",
           "article": "M12_(İstanbul_Metrosu)",
-          "views": 19609,
-          "days": 4,
+          "views": 22480,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/M12_(%C4%B0stanbul_Metrosu)",
-          "score": 19609
+          "score": 22480
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 17246,
-          "days": 4,
+          "views": 20568,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 17246
+          "score": 20568
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 16023,
-          "days": 4,
+          "views": 20226,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 16023
-        },
-        {
-          "title": "Ekim 2011 Van depremi",
-          "article": "Ekim_2011_Van_depremi",
-          "views": 15223,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi",
-          "score": 15223
-        },
-        {
-          "title": "Feyyaz Duman",
-          "article": "Feyyaz_Duman",
-          "views": 13395,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
-          "score": 13395
+          "score": 20226
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 12749,
-          "days": 4,
+          "views": 17624,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 12749
+          "score": 17624
+        },
+        {
+          "title": "Ekim 2011 Van depremi",
+          "article": "Ekim_2011_Van_depremi",
+          "views": 15789,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi",
+          "score": 15789
+        },
+        {
+          "title": "Feyyaz Duman",
+          "article": "Feyyaz_Duman",
+          "views": 14193,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
+          "score": 14193
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 11745,
-          "days": 4,
+          "views": 13846,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 11745
+          "score": 13846
         },
         {
           "title": "Cinsel ilişki",
           "article": "Cinsel_ilişki",
-          "views": 10113,
-          "days": 4,
+          "views": 13024,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 10113
-        },
-        {
-          "title": "Sarıkamış Harekâtı",
-          "article": "Sarıkamış_Harekâtı",
-          "views": 9974,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1",
-          "score": 9974
-        },
-        {
-          "title": "2023 Kahramanmaraş depremleri",
-          "article": "2023_Kahramanmaraş_depremleri",
-          "views": 9166,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
-          "score": 9166
+          "score": 13024
         },
         {
           "title": "Masonluk",
           "article": "Masonluk",
-          "views": 8828,
-          "days": 4,
+          "views": 11364,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Masonluk",
-          "score": 8828
-        },
-        {
-          "title": "Necati Akpınar",
-          "article": "Necati_Akpınar",
-          "views": 8600,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 8600
-        },
-        {
-          "title": "Nardugan",
-          "article": "Nardugan",
-          "views": 8554,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Nardugan",
-          "score": 8554
-        },
-        {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 8499,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 8499
-        },
-        {
-          "title": "Uzun Hasan",
-          "article": "Uzun_Hasan",
-          "views": 8488,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
-          "score": 8488
+          "score": 11364
         },
         {
           "title": "Olgun Şimşek",
           "article": "Olgun_Şimşek",
-          "views": 8341,
-          "days": 4,
+          "views": 10731,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Olgun_%C5%9Eim%C5%9Fek",
-          "score": 8341
+          "score": 10731
+        },
+        {
+          "title": "Necati Akpınar",
+          "article": "Necati_Akpınar",
+          "views": 10507,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
+          "score": 10507
+        },
+        {
+          "title": "Sarıkamış Harekâtı",
+          "article": "Sarıkamış_Harekâtı",
+          "views": 10443,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1",
+          "score": 10443
+        },
+        {
+          "title": "2023 Kahramanmaraş depremleri",
+          "article": "2023_Kahramanmaraş_depremleri",
+          "views": 10201,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
+          "score": 10201
+        },
+        {
+          "title": "Uzun Hasan",
+          "article": "Uzun_Hasan",
+          "views": 9669,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
+          "score": 9669
         },
         {
           "title": "Richarlison",
           "article": "Richarlison",
-          "views": 7688,
-          "days": 4,
+          "views": 9511,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Richarlison",
-          "score": 7688
+          "score": 9511
         },
         {
-          "title": "Turabi Çamkıran",
-          "article": "Turabi_Çamkıran",
-          "views": 7158,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Turabi_%C3%87amk%C4%B1ran",
-          "score": 7158
+          "title": "Nardugan",
+          "article": "Nardugan",
+          "views": 9221,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Nardugan",
+          "score": 9221
         },
         {
-          "title": "Otlukbeli Muharebesi",
-          "article": "Otlukbeli_Muharebesi",
-          "views": 7148,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
-          "score": 7148
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 9160,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 9160
         },
         {
-          "title": "Tayfun Kahraman",
-          "article": "Tayfun_Kahraman",
-          "views": 7049,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Tayfun_Kahraman",
-          "score": 7049
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
-          "views": 6973,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
-          "score": 6973
+          "title": "Mina Demirtaş",
+          "article": "Mina_Demirtaş",
+          "views": 8694,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Mina_Demirta%C5%9F",
+          "score": 8694
         },
         {
           "title": "Recep Tayyip Erdoğan",
           "article": "Recep_Tayyip_Erdoğan",
-          "views": 6888,
-          "days": 4,
+          "views": 8504,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 6888
+          "score": 8504
         },
         {
-          "title": "Özgür Çevik",
-          "article": "Özgür_Çevik",
-          "views": 6773,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/%C3%96zg%C3%BCr_%C3%87evik",
-          "score": 6773
+          "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
+          "views": 8492,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
+          "score": 8492
+        },
+        {
+          "title": "2026-27 Türkiye Kupası",
+          "article": "2026-27_Türkiye_Kupası",
+          "views": 8486,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/2026-27_T%C3%BCrkiye_Kupas%C4%B1",
+          "score": 8486
+        },
+        {
+          "title": "Tayfun Kahraman",
+          "article": "Tayfun_Kahraman",
+          "views": 8147,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Tayfun_Kahraman",
+          "score": 8147
+        },
+        {
+          "title": "Turabi Çamkıran",
+          "article": "Turabi_Çamkıran",
+          "views": 8111,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Turabi_%C3%87amk%C4%B1ran",
+          "score": 8111
         }
       ],
-      "coveredDays": 4,
+      "coveredDays": 5,
       "total": 50
     }
   },
@@ -751,9 +751,9 @@
       ],
       "parts": {
         "google": 93,
-        "wikipedia": 40
+        "wikipedia": 47
       },
-      "total": 133
+      "total": 140
     },
     {
       "title": "sivasspor - samsunspor",
@@ -856,7 +856,7 @@
       "total": 83
     },
     {
-      "title": "Ekim 2011 Van depremi",
+      "title": "XHamster",
       "platforms": [
         "wikipedia"
       ],
@@ -876,7 +876,7 @@
       "total": 80
     },
     {
-      "title": "Feyyaz Duman",
+      "title": "Ekim 2011 Van depremi",
       "platforms": [
         "wikipedia"
       ],
@@ -896,7 +896,7 @@
       "total": 77
     },
     {
-      "title": "XHamster",
+      "title": "Feyyaz Duman",
       "platforms": [
         "wikipedia"
       ],
