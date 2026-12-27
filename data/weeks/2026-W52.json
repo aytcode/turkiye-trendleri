@@ -13,8 +13,8 @@
   "end": "2026-12-27",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-26T11:33:10.426Z",
-  "snapshotDays": 6,
+  "generatedAt": "2026-12-27T11:41:02.522Z",
+  "snapshotDays": 7,
   "activeSources": [
     "google",
     "wikipedia"
@@ -384,6 +384,42 @@
           "score": 2000
         },
         {
+          "title": "bjk transfer",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Süper Lig devi onun için gemileri yaktı: Tarihe geçecek transfer",
+              "url": "https://www.sozcu.com.tr/super-lig-devi-onun-icin-gemileri-yakti-tarihe-gececek-transfer-p393870",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Hadj Moussa’da kıran kırana pazarlık! Cezayirli yıldız Beşiktaş&apos;ı bekliyor",
+              "url": "https://www.fanatik.com.tr/besiktas/hadj-moussada-kiran-kirana-pazarlik-cezayirli-yildiz-besiktasi-bekliyor-2649718",
+              "source": "Fanatik"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "melissa vargas",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Zehra Güneş&apos;e büyük onur! Yılın en iyi ikinci oyuncusu seçildi",
+              "url": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Melissa Vargas 2026&apos;nın en iyi kadın voleybolcusu seçildi",
+              "url": "https://tr.euronews.com/2026/12/27/melissa-vargas-2026nin-en-iyi-kadin-voleybolcusu-secildi",
+              "source": "Euronews.com"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "hasat",
           "traffic": 1000,
           "days": 1,
@@ -490,45 +526,9 @@
             }
           ],
           "score": 1000
-        },
-        {
-          "title": "ekrem imamoğlu",
-          "traffic": 1000,
-          "days": 1,
-          "news": [
-            {
-              "title": "İmamoğlu&apos;nun &apos;diploma&apos; davası ertelendi... &apos;Mutabakat içinde rekabet&apos; sözlerine sert tepki: &apos;Recep Tayyip Kılıçdaroğlu&apos;nu tebrik ederim!&apos;",
-              "url": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-nun-diploma-davasi-ertelendi-mutabakat-icinde-rekabet-sozlerine-sert-tepki-recep-tayyip-kilicdaroglu-nu-tebrik-ederim-2567986",
-              "source": "Cumhuriyet"
-            },
-            {
-              "title": "Ekrem İmamoğlu’na “KVKK” davası: İlk duruşma görülüyor",
-              "url": "https://medyascope.tv/2026/12/25/ekrem-imamogluna-kvkk-davasi-ilk-durusma-goruluyor/",
-              "source": "Medyascope"
-            }
-          ],
-          "score": 1000
-        },
-        {
-          "title": "erdoğan izmir",
-          "traffic": 1000,
-          "days": 1,
-          "news": [
-            {
-              "title": "Cumhurbaşkanı Recep Tayyip Erdoğan konuşuyor",
-              "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html",
-              "source": "TRT Haber"
-            },
-            {
-              "title": "CANLI | Cumhurbaşkanı Erdoğan İzmir&apos;de konuşuyor - Son dakika haberi | Son dakika haberleri",
-              "url": "https://www.haberturk.com/gundem/canli-cumhurbaskani-erdogan-izmir-de-konusuyor-3938005",
-              "source": "Habertürk"
-            }
-          ],
-          "score": 1000
         }
       ],
-      "total": 59
+      "total": 69
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Clint Eastwood",
           "article": "Clint_Eastwood",
-          "views": 26811,
-          "days": 3,
+          "views": 28957,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Clint_Eastwood",
-          "score": 26811
+          "score": 28957
         },
         {
           "title": "Has Murad Paşa",
           "article": "Has_Murad_Paşa",
-          "views": 24347,
-          "days": 5,
+          "views": 25762,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa",
-          "score": 24347
+          "score": 25762
         },
         {
           "title": "M12 (İstanbul Metrosu)",
           "article": "M12_(İstanbul_Metrosu)",
-          "views": 22480,
-          "days": 5,
+          "views": 24601,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/M12_(%C4%B0stanbul_Metrosu)",
-          "score": 22480
+          "score": 24601
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 20568,
-          "days": 5,
+          "views": 24101,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 20568
+          "score": 24101
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 20226,
-          "days": 5,
+          "views": 23924,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 20226
+          "score": 23924
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 17624,
-          "days": 5,
+          "views": 23009,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 17624
+          "score": 23009
         },
         {
           "title": "Ekim 2011 Van depremi",
           "article": "Ekim_2011_Van_depremi",
-          "views": 15789,
-          "days": 5,
+          "views": 16304,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi",
-          "score": 15789
-        },
-        {
-          "title": "Feyyaz Duman",
-          "article": "Feyyaz_Duman",
-          "views": 14193,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
-          "score": 14193
-        },
-        {
-          "title": "II. Mehmed",
-          "article": "II._Mehmed",
-          "views": 13846,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 13846
+          "score": 16304
         },
         {
           "title": "Cinsel ilişki",
           "article": "Cinsel_ilişki",
-          "views": 13024,
-          "days": 5,
+          "views": 16291,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 13024
+          "score": 16291
+        },
+        {
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 16253,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 16253
+        },
+        {
+          "title": "Feyyaz Duman",
+          "article": "Feyyaz_Duman",
+          "views": 14963,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
+          "score": 14963
         },
         {
           "title": "Masonluk",
           "article": "Masonluk",
-          "views": 11364,
-          "days": 5,
+          "views": 13721,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Masonluk",
-          "score": 11364
+          "score": 13721
         },
         {
           "title": "Olgun Şimşek",
           "article": "Olgun_Şimşek",
-          "views": 10731,
-          "days": 5,
+          "views": 12708,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Olgun_%C5%9Eim%C5%9Fek",
-          "score": 10731
+          "score": 12708
         },
         {
           "title": "Necati Akpınar",
           "article": "Necati_Akpınar",
-          "views": 10507,
-          "days": 5,
+          "views": 12306,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 10507
-        },
-        {
-          "title": "Sarıkamış Harekâtı",
-          "article": "Sarıkamış_Harekâtı",
-          "views": 10443,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1",
-          "score": 10443
+          "score": 12306
         },
         {
           "title": "2023 Kahramanmaraş depremleri",
           "article": "2023_Kahramanmaraş_depremleri",
-          "views": 10201,
-          "days": 5,
+          "views": 11155,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/2023_Kahramanmara%C5%9F_depremleri",
-          "score": 10201
+          "score": 11155
         },
         {
           "title": "Uzun Hasan",
           "article": "Uzun_Hasan",
-          "views": 9669,
-          "days": 5,
+          "views": 10883,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
-          "score": 9669
+          "score": 10883
         },
         {
-          "title": "Richarlison",
-          "article": "Richarlison",
-          "views": 9511,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Richarlison",
-          "score": 9511
+          "title": "Sarıkamış Harekâtı",
+          "article": "Sarıkamış_Harekâtı",
+          "views": 10797,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1",
+          "score": 10797
         },
         {
-          "title": "Nardugan",
-          "article": "Nardugan",
-          "views": 9221,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Nardugan",
-          "score": 9221
-        },
-        {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 9160,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 9160
-        },
-        {
-          "title": "Mina Demirtaş",
-          "article": "Mina_Demirtaş",
-          "views": 8694,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Mina_Demirta%C5%9F",
-          "score": 8694
+          "title": "Nene Hatun",
+          "article": "Nene_Hatun",
+          "views": 10727,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Nene_Hatun",
+          "score": 10727
         },
         {
           "title": "Recep Tayyip Erdoğan",
           "article": "Recep_Tayyip_Erdoğan",
-          "views": 8504,
-          "days": 5,
+          "views": 10483,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
-          "score": 8504
+          "score": 10483
+        },
+        {
+          "title": "Mina Demirtaş",
+          "article": "Mina_Demirtaş",
+          "views": 10373,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Mina_Demirta%C5%9F",
+          "score": 10373
+        },
+        {
+          "title": "Richarlison",
+          "article": "Richarlison",
+          "views": 10344,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Richarlison",
+          "score": 10344
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri için yapılan anketler",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri_için_yapılan_anketler",
-          "views": 8492,
-          "days": 5,
+          "views": 10142,
+          "days": 6,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri_i%C3%A7in_yap%C4%B1lan_anketler",
-          "score": 8492
+          "score": 10142
         },
         {
-          "title": "2026-27 Türkiye Kupası",
-          "article": "2026-27_Türkiye_Kupası",
-          "views": 8486,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/2026-27_T%C3%BCrkiye_Kupas%C4%B1",
-          "score": 8486
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 9930,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 9930
         },
         {
-          "title": "Tayfun Kahraman",
-          "article": "Tayfun_Kahraman",
-          "views": 8147,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Tayfun_Kahraman",
-          "score": 8147
+          "title": "Pakize Barışta",
+          "article": "Pakize_Barışta",
+          "views": 9836,
+          "days": 2,
+          "url": "https://tr.wikipedia.org/wiki/Pakize_Bar%C4%B1%C5%9Fta",
+          "score": 9836
         },
         {
-          "title": "Turabi Çamkıran",
-          "article": "Turabi_Çamkıran",
-          "views": 8111,
-          "days": 5,
-          "url": "https://tr.wikipedia.org/wiki/Turabi_%C3%87amk%C4%B1ran",
-          "score": 8111
+          "title": "Abdullah Çatlı",
+          "article": "Abdullah_Çatlı",
+          "views": 9768,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Abdullah_%C3%87atl%C4%B1",
+          "score": 9768
+        },
+        {
+          "title": "Nardugan",
+          "article": "Nardugan",
+          "views": 9601,
+          "days": 6,
+          "url": "https://tr.wikipedia.org/wiki/Nardugan",
+          "score": 9601
         }
       ],
-      "coveredDays": 5,
+      "coveredDays": 6,
       "total": 50
     }
   },
@@ -751,9 +751,9 @@
       ],
       "parts": {
         "google": 93,
-        "wikipedia": 47
+        "wikipedia": 37
       },
-      "total": 140
+      "total": 130
     },
     {
       "title": "sivasspor - samsunspor",
@@ -896,7 +896,7 @@
       "total": 77
     },
     {
-      "title": "Feyyaz Duman",
+      "title": "Cinsel ilişki",
       "platforms": [
         "wikipedia"
       ],
@@ -936,7 +936,7 @@
       "total": 70
     },
     {
-      "title": "Cinsel ilişki",
+      "title": "Feyyaz Duman",
       "platforms": [
         "wikipedia"
       ],
