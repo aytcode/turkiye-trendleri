@@ -30,20 +30,20 @@
 ## Son rapor
 
 <!-- SON-RAPOR:BASLA -->
-**2026-W52** (2026-12-21 → 2026-12-27) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W52.html) · [Markdown](reports/2026-W52.md)
+**2026-W53** (2026-12-28 → 2027-01-03) · hafta devam ediyor — [grafikli rapor](https://aytcode.github.io/turkiye-trendleri/hafta/2026-W53.html) · [Markdown](reports/2026-W53.md)
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | richarlison | 2 |
-| 2 | sivasspor - samsunspor | 1 |
-| 3 | Clint Eastwood | 1 |
-| 4 | keçiörengücü - kocaelispor | 1 |
-| 5 | Has Murad Paşa | 1 |
-| 6 | M12 (İstanbul Metrosu) | 1 |
-| 7 | ığdır fk - vanspor fk | 1 |
-| 8 | Bir sonraki Türkiye genel seçimleri | 1 |
-| 9 | otomobil | 1 |
-| 10 | Güneşli Günler | 1 |
+| 1 | ösym | 1 |
+| 2 | uyarı | 1 |
+| 3 | asensio | 1 |
+| 4 | esenyurt yıkılan bina | 1 |
+| 5 | tağşiş | 1 |
+| 6 | 28 aralık | 1 |
+| 7 | belarus | 1 |
+| 8 | selim erdoğan | 1 |
+| 9 | türk lirası | 1 |
+| 10 | toki kiralık konut sonuçları | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

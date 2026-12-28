@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-28",
+  "collectedAt": "2026-12-28T14:01:48.563Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "belarus",
+          "traffic": 200,
+          "rank": 1,
+          "news": [
+            {
+              "title": "New border posts, combat readiness checks, prisoner exchanges and humanitarian mission in Aleshki: summarizing military results of the year",
+              "url": "https://eia.media/article/society/novye-pogranzastavy-proverki-boegotovnosti-obmeny-plennymi-i-gumanitarnaja-missi",
+              "source": "eia.media"
+            },
+            {
+              "title": "Belarus Puts Security Forces on High Alert and Deploys Troops Near Ukraine",
+              "url": "https://united24media.com/war-in-ukraine/belarus-puts-security-forces-on-high-alert-and-deploys-troops-near-ukraine-25589",
+              "source": "UNITED24 Media"
+            }
+          ]
+        },
+        {
+          "title": "selim erdoğan",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Çiçek Taksi ve İnci Taneleri&apos;nin yıldızıydı: Oyuncu Selim Erdoğan hastaneye kaldırıldı",
+              "url": "https://www.sozcu.com.tr/cicek-taksi-ve-inci-taneleri-nin-yildiziydi-oyuncu-selim-erdogan-hastaneye-kaldirildi-p394379",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Çiçek Taksi ve İnci Taneleri&apos;nin ünlü oyuncusu hastaneye kaldırıldı",
+              "url": "https://halktv.com.tr/magazin/cicek-taksi-ve-inci-tanelerinin-unlu-oyuncusu-hastaneye-kaldirildi-1067162h",
+              "source": "Halk TV"
+            }
+          ]
+        },
+        {
+          "title": "türk lirası",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Türk lirası karşısında 1 yılda sadece yüzde 9 yükseldi! Bu para birimi şaşırttı",
+              "url": "https://www.merhabahaber.com/turk-lirasi-karsisinda-1-yilda-sadece-yuzde-9-yukseldi-bu-para-birimi-sasirtti-1956120h.htm",
+              "source": "Merhaba Gazetesi"
+            },
+            {
+              "title": "Enflasyon ile döviz sepeti arasındaki makas 15 puana çıktı, TL ilk 11 ayda reel olarak yüzde 13,2 değerlendi",
+              "url": "https://www.patronlardunyasi.com/enflasyon-ile-doviz-sepeti-arasindaki-makas-15-puana-cikti-tl-ilk-11-ayda-reel-olarak-yuzde-13-2-degerlendi",
+              "source": "Patronlar Dünyası"
+            }
+          ]
+        },
+        {
+          "title": "esenyurt yıkılan bina",
+          "traffic": 1000,
+          "rank": 4,
+          "news": [
+            {
+              "title": "İstanbul&apos;da kentsel dönüşüm yıkımında tehlikeli anlar! Binanın parçaları E-5&apos;e savruldu",
+              "url": "https://www.sozcu.com.tr/istanbul-da-kentsel-donusum-yikiminda-tehlikeli-anlar-molozlar-e-5-e-savruldu-p394372",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Esenyurt&apos;ta yıkımı yapılan bina çöktü: O anlar kamerada",
+              "url": "https://www.trthaber.com/videolar/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-78388.html",
+              "source": "TRT Haber"
+            }
+          ]
+        },
+        {
+          "title": "tağşiş",
+          "traffic": 1000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Tağşiş listesine giren dönerci kepenk indirdi: Tek tırnaklı tespit edilmişti",
+              "url": "https://www.diken.com.tr/tagsis-listesine-giren-donerci-kepenk-indirdi-tek-tirnakli-tespit-edilmisti/",
+              "source": "Diken"
+            },
+            {
+              "title": "Tağşiş listesine giren dönerci kepenk indiriyor: &apos;Güven zor kazanılır, kolay kaybedilir&apos;",
+              "url": "https://www.gidabulteni.com/sektorden/tagsis-listesine-giren-donerci-kepenk-indiriyor-guven-zor-kazanilir-kolay-kaybedilir/4816",
+              "source": "Gıda Bülteni"
+            }
+          ]
+        },
+        {
+          "title": "asensio",
+          "traffic": 2000,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Fenerbahçe kamp kadrosunu açıkladı - Dört futbolcu Antalya’ya götürülmeyecek",
+              "url": "https://www.transfermarkt.com.tr/fenerbahce-kamp-kadrosunu-acikladi-dort-futbolcu-antalyaya-goturulmeyecek/view/news/493073",
+              "source": "Transfermarkt"
+            },
+            {
+              "title": "Fenerbahçe 4 ismi kampa dahil etmedi",
+              "url": "https://www.sozcu.com.tr/fenerbahce-4-ismi-kampa-dahil-etmedi-p394348",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "28 aralık",
+          "traffic": 500,
+          "rank": 7,
+          "news": [
+            {
+              "title": "28 Aralık 2026 Pazartesi gününün son dakika önemli gelişmeleri! (CNN TÜRK 16.30 bülteni)",
+              "url": "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onemli-gelismeleri-cnn-turk-16-30-bulteni-3514833",
+              "source": "CNN Türk"
+            },
+            {
+              "title": "28 Aralık 2026&apos;dan önemli gündem başlıkları",
+              "url": "https://www.memurlar.net/haber/1188624/28-aralik-2026-dan-onemli-gundem-basliklari.html",
+              "source": "Memurlar.Net"
+            }
+          ]
+        },
+        {
+          "title": "ösym",
+          "traffic": 50000,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Son dakika... KPSS yerleştirme sonuçları açıklandı",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-kpss-yerlestirme-sonuclari-aciklandi-2568716",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "KPSS 2026/2 TERCİH SONUÇLARI BELLİ OLDU! KPSS merkezi atama yerleştirme sonuçları sorgulama ekranı (osym.gov.tr)",
+              "url": "https://www.hurriyet.com.tr/bilgi/galeri/kpss-2026-2-tercih-sonuclari-kpss-merkezi-atama-yerlestirme-sonuclari-aciklandi-mi-ne-zaman-aciklanacak-43429743",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "toki kiralık konut sonuçları",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "İstanbul&apos;un TOKİ konut belirleme kurası ne zaman? İstanbul 100.000 TOKİ konut belirleme kura çekiliş tarihi belli oldu mu?",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/istanbulun-toki-konut-belirleme-kurasi-ne-zaman-istanbul-100-000-toki-konut-belirleme-kura-cekilis-tarihi-belli-oldu-mu-7828613",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "TOKİ İstanbul Kiralık Konut Kura Çekilişi Ne Zaman? 1.071 Kiralık Konut Kurası Bu Hafta Hangi Gün Çekilecek?",
+              "url": "https://www.birgun.net/haber/toki-istanbul-kiralik-konut-kura-cekilisi-ne-zaman-1-071-kiralik-konut-kurasi-bu-hafta-hangi-gun-cekilecek-754500",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "uyarı",
+          "traffic": 10000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Meteoroloji bölge bölge uyardı: Kuvvetli yağış ve kuvvetli kar yağışı uyarısı... İşte eğitime ara verilen yerler",
+              "url": "https://www.hurriyet.com.tr/gundem/meteoroloji-bolge-bolge-uyardi-kuvvetli-yagis-ve-kuvvetli-kar-yagisi-uyarisi-iste-egitime-ara-verilen-yerler-43429139",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "40 ilde yağış bekleniyor: Üçüne sarı kodlu kar uyarısı",
+              "url": "https://www.diken.com.tr/40-ilde-yagis-bekleniyor-ucune-sari-kodlu-kar-uyarisi/",
+              "source": "Diken"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}
