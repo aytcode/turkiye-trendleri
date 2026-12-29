@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-29",
+  "collectedAt": "2026-12-29T13:25:38.258Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "abdullah öcalan",
+          "traffic": 100,
+          "rank": 1,
+          "news": [
+            {
+              "title": "&apos;Süreç&apos;te yeni aşama: Abdullah Öcalan &apos;koordinatör&apos; oldu",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/surec-te-yeni-asama-abdullah-ocalan-koordinator-oldu-2568972",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "İmralı&apos;daki ilk toplantıda Öcalan koordinatör, Günay ve Oluç sözcü olarak belirlendi",
+              "url": "https://www.haberler.com/guncel/imrali-daki-ilk-toplantida-ocalan-koordinator-20572393-haberi/",
+              "source": "Haberler"
+            }
+          ]
+        },
+        {
+          "title": "fenerbahçe transfer",
+          "traffic": 2000,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;de ayrılık yakın! Transfer listesine girdi",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ayrilik-yakin-transfer-listesine-girdi-43430357",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Lukaku ayrılık için şart koştu! Belçikalı golcüden Aziz Yıldırım’ı kızdıracak talep",
+              "url": "https://www.sozcu.com.tr/lukaku-ayrilik-icin-sart-kostu-belcikali-golcuden-aziz-yildirim-i-kizdiracak-talep-p394443",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "tatil",
+          "traffic": 1000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Okullarda ara tatil tartışması sürüyor: ‘Çocuğun kendini geliştireceği şekilde düzenlenmeli’",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/okullarda-ara-tatil-tartismasi-suruyor-cocugun-kendini-gelistirecegi-sekilde-duzenlenmeli-2568751",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Okullar 16 gün kapanacak! MEB, milyonlarca öğrencinin beklediği tatil günlerini açıkladı",
+              "url": "https://www.sondakika.com/guncel/haber-okullar-16-gun-kapanacak-meb-milyonlarca-20572171/",
+              "source": "Son Dakika"
+            }
+          ]
+        },
+        {
+          "title": "zeytin",
+          "traffic": 500,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Türkiye&apos;nin en yaşlı zeytin ağacı 1665 yaşında",
+              "url": "https://www.diken.com.tr/turkiyenin-en-yasli-zeytin-agaci-1665-yasinda/",
+              "source": "Diken"
+            },
+            {
+              "title": "Dünyanın en yaşlı 3. zeytin ağacı Türkiye&apos;de: Hasat katlandı",
+              "url": "https://www.sozcu.com.tr/dunyanin-en-yasli-3-zeytin-agaci-turkiye-de-hasat-katlandi-p394628",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "peynir",
+          "traffic": 500,
+          "rank": 5,
+          "news": [
+            {
+              "title": "1 Ocak’tan itibaren artık zorunlu: Market raflarından restoran menülerine kadar her şey değişiyor",
+              "url": "https://www.sozcu.com.tr/2027-de-uygulanmaya-baslayacak-kurala-uymayan-urunler-satilamayacak-p394603",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Tarım Bakanı Yumaklı, gıda üretiminde yeni standartları duyurdu",
+              "url": "https://www.bbc.com/turkce/articles/cq144jkzdz4no",
+              "source": "BBC"
+            }
+          ]
+        },
+        {
+          "title": "fenerbahçe transfer haberleri",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "İngilizler duyurdu: Fenerbahçe, İspanyol golcü için Premier Lig ekipleriyle yarışıyor! Serbest kalma bedeli var",
+              "url": "https://www.hurriyet.com.tr/sporarena/ingilizler-duyurdu-fenerbahce-ispanyol-golcu-icin-premier-lig-ekipleriyle-yarisiyor-serbest-kalma-bedeli-var-43430388",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fenerbahçe için 35 milyon euroluk golcü duyuruldu! Ama 15 Ocak&apos;tan sonra işler değişiyor",
+              "url": "https://www.ntvspor.net/futbol/galeri-fenerbahce-icin-35-milyon-euroluk-golcu-duyuruldu-ama-15-ocaktan-sonra-isler-degisiyor-435566",
+              "source": "NTVSpor"
+            }
+          ]
+        },
+        {
+          "title": "nilperi şahinkaya",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan &apos;Nilperi Şahinkaya&apos; açıklaması",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Tolga Şardan | Büyüteç | Uyuşturucu operasyonunda gözaltına alınan ünlülerin takipsizlik kararında ikinci perde: “Sehven” yapılan hata ortaya çıktı!",
+              "url": "https://t24.com.tr/yazarlar/tolga-sardan-buyutec/uyusturucu-operasyonunda-gozaltina-alinan-unlulerin-takipsizlik-kararinda-ikinci-perde-sehven-yapilan-hata-ortaya-cikti,60515",
+              "source": "T24"
+            }
+          ]
+        },
+        {
+          "title": "iller arası tayin sağlık bakanlığı 2027",
+          "traffic": 100,
+          "rank": 8,
+          "news": []
+        },
+        {
+          "title": "diego carlos",
+          "traffic": 500,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;ye Diego Carlos şoku! Gönderiyorlar",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-diego-carlos-soku-gonderiyorlar-43430702",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fenerbahçe&apos;de hesapta olmayan gelişme! Bu beklenmiyordu",
+              "url": "https://www.sozcu.com.tr/fenerbahce-de-hesapta-olmayan-gelisme-bu-beklenmiyordu-p394658",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "vestel",
+          "traffic": 2000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Vestel&apos;in borç yapılandırma müzakereleri tamamlandı",
+              "url": "https://www.bloomberght.com/vestel-den-banka-borclarini-yeniden-yapilandirma-3799061",
+              "source": "Bloomberght"
+            },
+            {
+              "title": "Vestel&apos;de Finansal Yeniden Yapılandırma süreci tamamlandı",
+              "url": "https://www.aa.com.tr/tr/isdunyasi/holding/vestelde-finansal-yeniden-yapilandirma-sureci-tamamlandi/706470",
+              "source": "Anadolu Ajansı"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

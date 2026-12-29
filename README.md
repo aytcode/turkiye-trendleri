@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | ösym | 1 |
-| 2 | uyarı | 1 |
-| 3 | asensio | 1 |
-| 4 | esenyurt yıkılan bina | 1 |
-| 5 | tağşiş | 1 |
-| 6 | 28 aralık | 1 |
-| 7 | belarus | 1 |
-| 8 | selim erdoğan | 1 |
-| 9 | türk lirası | 1 |
-| 10 | toki kiralık konut sonuçları | 1 |
+| 1 | selim erdoğan | 2 |
+| 2 | ösym | 1 |
+| 3 | Küba | 1 |
+| 4 | uyarı | 1 |
+| 5 | Uludere Olayı | 1 |
+| 6 | asensio | 1 |
+| 7 | Fidel Castro | 1 |
+| 8 | fenerbahçe transfer | 1 |
+| 9 | Miguel Díaz-Canel | 1 |
+| 10 | nilperi şahinkaya | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

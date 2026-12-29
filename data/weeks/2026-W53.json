@@ -13,8 +13,8 @@
   "end": "2027-01-03",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-28T14:01:48.563Z",
-  "snapshotDays": 1,
+  "generatedAt": "2026-12-29T13:25:38.258Z",
+  "snapshotDays": 2,
   "activeSources": [
     "google",
     "wikipedia"
@@ -132,6 +132,60 @@
           "score": 2000
         },
         {
+          "title": "fenerbahçe transfer",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;de ayrılık yakın! Transfer listesine girdi",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ayrilik-yakin-transfer-listesine-girdi-43430357",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Lukaku ayrılık için şart koştu! Belçikalı golcüden Aziz Yıldırım’ı kızdıracak talep",
+              "url": "https://www.sozcu.com.tr/lukaku-ayrilik-icin-sart-kostu-belcikali-golcuden-aziz-yildirim-i-kizdiracak-talep-p394443",
+              "source": "Sözcü Gazetesi"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "nilperi şahinkaya",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Uyuşturucu testi pozitif çıkmıştı... Başsavcılıktan &apos;Nilperi Şahinkaya&apos; açıklaması",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/uyusturucu-testi-pozitif-cikmisti-bassavciliktan-nilperi-sahinkaya-aciklamasi-2568999",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Tolga Şardan | Büyüteç | Uyuşturucu operasyonunda gözaltına alınan ünlülerin takipsizlik kararında ikinci perde: “Sehven” yapılan hata ortaya çıktı!",
+              "url": "https://t24.com.tr/yazarlar/tolga-sardan-buyutec/uyusturucu-operasyonunda-gozaltina-alinan-unlulerin-takipsizlik-kararinda-ikinci-perde-sehven-yapilan-hata-ortaya-cikti,60515",
+              "source": "T24"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "vestel",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Vestel&apos;in borç yapılandırma müzakereleri tamamlandı",
+              "url": "https://www.bloomberght.com/vestel-den-banka-borclarini-yeniden-yapilandirma-3799061",
+              "source": "Bloomberght"
+            },
+            {
+              "title": "Vestel&apos;de Finansal Yeniden Yapılandırma süreci tamamlandı",
+              "url": "https://www.aa.com.tr/tr/isdunyasi/holding/vestelde-finansal-yeniden-yapilandirma-sureci-tamamlandi/706470",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "esenyurt yıkılan bina",
           "traffic": 1000,
           "days": 1,
@@ -168,6 +222,24 @@
           "score": 1000
         },
         {
+          "title": "tatil",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Okullarda ara tatil tartışması sürüyor: ‘Çocuğun kendini geliştireceği şekilde düzenlenmeli’",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/okullarda-ara-tatil-tartismasi-suruyor-cocugun-kendini-gelistirecegi-sekilde-duzenlenmeli-2568751",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Okullar 16 gün kapanacak! MEB, milyonlarca öğrencinin beklediği tatil günlerini açıkladı",
+              "url": "https://www.sondakika.com/guncel/haber-okullar-16-gun-kapanacak-meb-milyonlarca-20572171/",
+              "source": "Son Dakika"
+            }
+          ],
+          "score": 1000
+        },
+        {
           "title": "28 aralık",
           "traffic": 500,
           "days": 1,
@@ -181,6 +253,60 @@
               "title": "28 Aralık 2026&apos;dan önemli gündem başlıkları",
               "url": "https://www.memurlar.net/haber/1188624/28-aralik-2026-dan-onemli-gundem-basliklari.html",
               "source": "Memurlar.Net"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "zeytin",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Türkiye&apos;nin en yaşlı zeytin ağacı 1665 yaşında",
+              "url": "https://www.diken.com.tr/turkiyenin-en-yasli-zeytin-agaci-1665-yasinda/",
+              "source": "Diken"
+            },
+            {
+              "title": "Dünyanın en yaşlı 3. zeytin ağacı Türkiye&apos;de: Hasat katlandı",
+              "url": "https://www.sozcu.com.tr/dunyanin-en-yasli-3-zeytin-agaci-turkiye-de-hasat-katlandi-p394628",
+              "source": "Sözcü Gazetesi"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "peynir",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "1 Ocak’tan itibaren artık zorunlu: Market raflarından restoran menülerine kadar her şey değişiyor",
+              "url": "https://www.sozcu.com.tr/2027-de-uygulanmaya-baslayacak-kurala-uymayan-urunler-satilamayacak-p394603",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Tarım Bakanı Yumaklı, gıda üretiminde yeni standartları duyurdu",
+              "url": "https://www.bbc.com/turkce/articles/cq144jkzdz4no",
+              "source": "BBC"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "diego carlos",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;ye Diego Carlos şoku! Gönderiyorlar",
+              "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-diego-carlos-soku-gonderiyorlar-43430702",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fenerbahçe&apos;de hesapta olmayan gelişme! Bu beklenmiyordu",
+              "url": "https://www.sozcu.com.tr/fenerbahce-de-hesapta-olmayan-gelisme-bu-beklenmiyordu-p394658",
+              "source": "Sözcü Gazetesi"
             }
           ],
           "score": 500
@@ -256,9 +382,52 @@
             }
           ],
           "score": 200
+        },
+        {
+          "title": "fenerbahçe transfer haberleri",
+          "traffic": 200,
+          "days": 1,
+          "news": [
+            {
+              "title": "İngilizler duyurdu: Fenerbahçe, İspanyol golcü için Premier Lig ekipleriyle yarışıyor! Serbest kalma bedeli var",
+              "url": "https://www.hurriyet.com.tr/sporarena/ingilizler-duyurdu-fenerbahce-ispanyol-golcu-icin-premier-lig-ekipleriyle-yarisiyor-serbest-kalma-bedeli-var-43430388",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fenerbahçe için 35 milyon euroluk golcü duyuruldu! Ama 15 Ocak&apos;tan sonra işler değişiyor",
+              "url": "https://www.ntvspor.net/futbol/galeri-fenerbahce-icin-35-milyon-euroluk-golcu-duyuruldu-ama-15-ocaktan-sonra-isler-degisiyor-435566",
+              "source": "NTVSpor"
+            }
+          ],
+          "score": 200
+        },
+        {
+          "title": "abdullah öcalan",
+          "traffic": 100,
+          "days": 1,
+          "news": [
+            {
+              "title": "&apos;Süreç&apos;te yeni aşama: Abdullah Öcalan &apos;koordinatör&apos; oldu",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/surec-te-yeni-asama-abdullah-ocalan-koordinator-oldu-2568972",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "İmralı&apos;daki ilk toplantıda Öcalan koordinatör, Günay ve Oluç sözcü olarak belirlendi",
+              "url": "https://www.haberler.com/guncel/imrali-daki-ilk-toplantida-ocalan-koordinator-20572393-haberi/",
+              "source": "Haberler"
+            }
+          ],
+          "score": 100
+        },
+        {
+          "title": "iller arası tayin sağlık bakanlığı 2027",
+          "traffic": 100,
+          "days": 1,
+          "news": [],
+          "score": 100
         }
       ],
-      "total": 10
+      "total": 20
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -266,12 +435,225 @@
       "color": "#8E8E93",
       "needs": [],
       "status": "ok",
-      "items": [],
-      "coveredDays": 0,
-      "total": 0
+      "items": [
+        {
+          "title": "Küba",
+          "article": "Küba",
+          "views": 17596,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/K%C3%BCba",
+          "score": 17596
+        },
+        {
+          "title": "Uludere Olayı",
+          "article": "Uludere_Olayı",
+          "views": 6138,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
+          "score": 6138
+        },
+        {
+          "title": "Fidel Castro",
+          "article": "Fidel_Castro",
+          "views": 5060,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Fidel_Castro",
+          "score": 5060
+        },
+        {
+          "title": "Miguel Díaz-Canel",
+          "article": "Miguel_Díaz-Canel",
+          "views": 4378,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "score": 4378
+        },
+        {
+          "title": "Che Guevara",
+          "article": "Che_Guevara",
+          "views": 3853,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Che_Guevara",
+          "score": 3853
+        },
+        {
+          "title": "Arek cevizi",
+          "article": "Arek_cevizi",
+          "views": 3805,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Arek_cevizi",
+          "score": 3805
+        },
+        {
+          "title": "Raúl Castro",
+          "article": "Raúl_Castro",
+          "views": 3688,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+          "score": 3688
+        },
+        {
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 3237,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 3237
+        },
+        {
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 3115,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 3115
+        },
+        {
+          "title": "Küba Devrimci Silahlı Kuvvetleri",
+          "article": "Küba_Devrimci_Silahlı_Kuvvetleri",
+          "views": 3007,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/K%C3%BCba_Devrimci_Silahl%C4%B1_Kuvvetleri",
+          "score": 3007
+        },
+        {
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 2619,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 2619
+        },
+        {
+          "title": "Kâzım Koyuncu",
+          "article": "Kâzım_Koyuncu",
+          "views": 2587,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/K%C3%A2z%C4%B1m_Koyuncu",
+          "score": 2587
+        },
+        {
+          "title": "Cem Yiğit Üzümoğlu",
+          "article": "Cem_Yiğit_Üzümoğlu",
+          "views": 2246,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Cem_Yi%C4%9Fit_%C3%9Cz%C3%BCmo%C4%9Flu",
+          "score": 2246
+        },
+        {
+          "title": "Kadınlar Türkiye Kupası (basketbol)",
+          "article": "Kadınlar_Türkiye_Kupası_(basketbol)",
+          "views": 2233,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Kad%C4%B1nlar_T%C3%BCrkiye_Kupas%C4%B1_(basketbol)",
+          "score": 2233
+        },
+        {
+          "title": "Selim Erdoğan (oyuncu)",
+          "article": "Selim_Erdoğan_(oyuncu)",
+          "views": 2195,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Selim_Erdo%C4%9Fan_(oyuncu)",
+          "score": 2195
+        },
+        {
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 1993,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 1993
+        },
+        {
+          "title": "Deniz Baysal",
+          "article": "Deniz_Baysal",
+          "views": 1956,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Deniz_Baysal",
+          "score": 1956
+        },
+        {
+          "title": "Feyyaz Duman",
+          "article": "Feyyaz_Duman",
+          "views": 1921,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Feyyaz_Duman",
+          "score": 1921
+        },
+        {
+          "title": "Doğu Türkistan",
+          "article": "Doğu_Türkistan",
+          "views": 1899,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Do%C4%9Fu_T%C3%BCrkistan",
+          "score": 1899
+        },
+        {
+          "title": "Kadınlar Basketbol Süper Ligi",
+          "article": "Kadınlar_Basketbol_Süper_Ligi",
+          "views": 1811,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Kad%C4%B1nlar_Basketbol_S%C3%BCper_Ligi",
+          "score": 1811
+        },
+        {
+          "title": "Güneşli Günler",
+          "article": "Güneşli_Günler",
+          "views": 1683,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
+          "score": 1683
+        },
+        {
+          "title": "Küba Devrimi",
+          "article": "Küba_Devrimi",
+          "views": 1681,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/K%C3%BCba_Devrimi",
+          "score": 1681
+        },
+        {
+          "title": "Domuzlar Körfezi Çıkarması",
+          "article": "Domuzlar_Körfezi_Çıkarması",
+          "views": 1654,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Domuzlar_K%C3%B6rfezi_%C3%87%C4%B1karmas%C4%B1",
+          "score": 1654
+        },
+        {
+          "title": "Altı Üstü İstanbul",
+          "article": "Altı_Üstü_İstanbul",
+          "views": 1616,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/Alt%C4%B1_%C3%9Cst%C3%BC_%C4%B0stanbul",
+          "score": 1616
+        },
+        {
+          "title": "XNXX",
+          "article": "XNXX",
+          "views": 1612,
+          "days": 1,
+          "url": "https://tr.wikipedia.org/wiki/XNXX",
+          "score": 1612
+        }
+      ],
+      "coveredDays": 1,
+      "total": 50
     }
   },
   "overall": [
+    {
+      "title": "selim erdoğan",
+      "platforms": [
+        "google",
+        "wikipedia"
+      ],
+      "parts": {
+        "google": 53,
+        "wikipedia": 53
+      },
+      "total": 106
+    },
     {
       "title": "ösym",
       "platforms": [
@@ -279,6 +661,16 @@
       ],
       "parts": {
         "google": 100
+      },
+      "total": 100
+    },
+    {
+      "title": "Küba",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 100
       },
       "total": 100
     },
@@ -293,6 +685,16 @@
       "total": 97
     },
     {
+      "title": "Uludere Olayı",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 97
+      },
+      "total": 97
+    },
+    {
       "title": "asensio",
       "platforms": [
         "google"
@@ -303,7 +705,17 @@
       "total": 93
     },
     {
-      "title": "esenyurt yıkılan bina",
+      "title": "Fidel Castro",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 93
+      },
+      "total": 93
+    },
+    {
+      "title": "fenerbahçe transfer",
       "platforms": [
         "google"
       ],
@@ -313,7 +725,17 @@
       "total": 90
     },
     {
-      "title": "tağşiş",
+      "title": "Miguel Díaz-Canel",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 90
+      },
+      "total": 90
+    },
+    {
+      "title": "nilperi şahinkaya",
       "platforms": [
         "google"
       ],
@@ -323,7 +745,17 @@
       "total": 87
     },
     {
-      "title": "28 aralık",
+      "title": "Che Guevara",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 87
+      },
+      "total": 87
+    },
+    {
+      "title": "vestel",
       "platforms": [
         "google"
       ],
@@ -333,7 +765,17 @@
       "total": 83
     },
     {
-      "title": "belarus",
+      "title": "Arek cevizi",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 83
+      },
+      "total": 83
+    },
+    {
+      "title": "esenyurt yıkılan bina",
       "platforms": [
         "google"
       ],
@@ -343,7 +785,17 @@
       "total": 80
     },
     {
-      "title": "selim erdoğan",
+      "title": "Raúl Castro",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 80
+      },
+      "total": 80
+    },
+    {
+      "title": "tağşiş",
       "platforms": [
         "google"
       ],
@@ -353,7 +805,17 @@
       "total": 77
     },
     {
-      "title": "türk lirası",
+      "title": "XHamster",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 77
+      },
+      "total": 77
+    },
+    {
+      "title": "tatil",
       "platforms": [
         "google"
       ],
@@ -363,7 +825,17 @@
       "total": 73
     },
     {
-      "title": "toki kiralık konut sonuçları",
+      "title": "Bir sonraki Türkiye genel seçimleri",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 73
+      },
+      "total": 73
+    },
+    {
+      "title": "28 aralık",
       "platforms": [
         "google"
       ],
