@@ -34,16 +34,16 @@
 
 | # | Konu | Platform sayısı |
 |---:|---|---:|
-| 1 | selim erdoğan | 2 |
-| 2 | ösym | 1 |
-| 3 | Küba | 1 |
-| 4 | uyarı | 1 |
-| 5 | Uludere Olayı | 1 |
-| 6 | asensio | 1 |
-| 7 | Fidel Castro | 1 |
-| 8 | fenerbahçe transfer | 1 |
-| 9 | Miguel Díaz-Canel | 1 |
-| 10 | nilperi şahinkaya | 1 |
+| 1 | ösym | 1 |
+| 2 | Küba | 1 |
+| 3 | uyarı | 1 |
+| 4 | Cem Sultan | 1 |
+| 5 | asensio | 1 |
+| 6 | Fidel Castro | 1 |
+| 7 | fenerbahçe transfer | 1 |
+| 8 | Che Guevara | 1 |
+| 9 | nilperi şahinkaya | 1 |
+| 10 | Uludere Olayı | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
