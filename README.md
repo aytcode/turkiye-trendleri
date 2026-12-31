@@ -38,12 +38,12 @@
 | 2 | Küba | 1 |
 | 3 | uyarı | 1 |
 | 4 | Cem Sultan | 1 |
-| 5 | asensio | 1 |
+| 5 | türk silahlı kuvvetleri | 1 |
 | 6 | Fidel Castro | 1 |
-| 7 | fenerbahçe transfer | 1 |
+| 7 | matvey kislyak | 1 |
 | 8 | Che Guevara | 1 |
-| 9 | nilperi şahinkaya | 1 |
-| 10 | Uludere Olayı | 1 |
+| 9 | asensio | 1 |
+| 10 | II. Mehmed | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)

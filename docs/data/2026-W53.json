@@ -13,8 +13,8 @@
   "end": "2027-01-03",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-30T12:41:22.012Z",
-  "snapshotDays": 3,
+  "generatedAt": "2026-12-31T12:57:17.505Z",
+  "snapshotDays": 4,
   "activeSources": [
     "google",
     "wikipedia"
@@ -112,6 +112,42 @@
             }
           ],
           "score": 10000
+        },
+        {
+          "title": "türk silahlı kuvvetleri",
+          "traffic": 5000,
+          "days": 1,
+          "news": [
+            {
+              "title": "MSB, S-400’lerin hangi ülkeye devredildiğini açıklamadı",
+              "url": "https://bianet.org/haber/msb-s-400lerin-hangi-ulkeye-devredildigini-aciklamadi-326815",
+              "source": "Bianet"
+            },
+            {
+              "title": "MSB&apos;den yeni S400 açıklaması",
+              "url": "https://www.bloomberght.com/msb-den-yeni-s400-aciklamasi-3799332",
+              "source": "Bloomberght"
+            }
+          ],
+          "score": 5000
+        },
+        {
+          "title": "matvey kislyak",
+          "traffic": 3000,
+          "days": 2,
+          "news": [
+            {
+              "title": "Galatasaray&apos;ın Kislyak planı ortaya çıktı: Gelen yanıt harekete geçirdi",
+              "url": "https://www.sozcu.com.tr/galatasaray-in-kislyak-plani-ortaya-cikti-gelen-yanit-harekete-gecirdi-p394836",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Ezeli rekabette transfer yarışı! İşte Fenerbahçe&apos;nin 50 Milyon Euro&apos;yu gözden çıkarttığı isim",
+              "url": "https://www.fotomac.com.tr/fenerbahce/2026/12/30/ezeli-rekabette-transfer-yarisi-iste-fenerbahcenin-50-milyon-euroyu-gozden-cikarttigi-isim",
+              "source": "Fotomaç"
+            }
+          ],
+          "score": 3000
         },
         {
           "title": "asensio",
@@ -235,24 +271,6 @@
               "title": "Okullar 16 gün kapanacak! MEB, milyonlarca öğrencinin beklediği tatil günlerini açıkladı",
               "url": "https://www.sondakika.com/guncel/haber-okullar-16-gun-kapanacak-meb-milyonlarca-20572171/",
               "source": "Son Dakika"
-            }
-          ],
-          "score": 1000
-        },
-        {
-          "title": "matvey kislyak",
-          "traffic": 1000,
-          "days": 1,
-          "news": [
-            {
-              "title": "Galatasaray&apos;ın Kislyak planı ortaya çıktı: Gelen yanıt harekete geçirdi",
-              "url": "https://www.sozcu.com.tr/galatasaray-in-kislyak-plani-ortaya-cikti-gelen-yanit-harekete-gecirdi-p394836",
-              "source": "Sözcü Gazetesi"
-            },
-            {
-              "title": "Ezeli rekabette transfer yarışı! İşte Fenerbahçe&apos;nin 50 Milyon Euro&apos;yu gözden çıkarttığı isim",
-              "url": "https://www.fotomac.com.tr/fenerbahce/2026/12/30/ezeli-rekabette-transfer-yarisi-iste-fenerbahcenin-50-milyon-euroyu-gozden-cikarttigi-isim",
-              "source": "Fotomaç"
             }
           ],
           "score": 1000
@@ -402,6 +420,60 @@
           "score": 500
         },
         {
+          "title": "emma meesseman",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Fenerbahçe taraftarını çileden çıkan ayrılık: 3 ay oynamayacak",
+              "url": "https://halktv.com.tr/spor/fenerbahce-taraftarini-cileden-cikan-ayrilik-3-ay-oynamayacak-1067790h",
+              "source": "Halk TV"
+            },
+            {
+              "title": "Fenerbahçeli basketbolcu Emma Meesseman, üç ay ABD&apos;de oynayacak",
+              "url": "https://www.haberturk.com/spor/fenerbahceli-basketbolcu-emma-meesseman-uc-ay-abd-de-oynayacak-3939223",
+              "source": "Habertürk"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "istanbul başakşehir fk",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Başakşehir&apos;in adı değişti, resmi açıklama geldi",
+              "url": "https://www.ntvspor.net/futbol/galeri-basaksehirin-adi-degisti-resmi-aciklama-geldi-435683",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Anadolu Ajansı",
+              "url": "https://www.aa.com.tr/tr/spor/istanbul-basaksehire-yeni-isim-sponsoru-/4177025",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "score": 500
+        },
+        {
+          "title": "leroy sané",
+          "traffic": 500,
+          "days": 1,
+          "news": [
+            {
+              "title": "Galatasaray&apos;da Leroy Sane krizi!",
+              "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-leroy-sane-krizi-43432688",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "TRANSFER HABERİ: Leroy Sane&apos;den Galatasaray&apos;ı kızdıracak karar!",
+              "url": "https://www.aspor.com.tr/galatasaray/2026/12/30/transfer-haberi-leroy-saneden-galatasarayi-kizdiracak-karar",
+              "source": "A Spor"
+            }
+          ],
+          "score": 500
+        },
+        {
           "title": "belarus",
           "traffic": 200,
           "days": 1,
@@ -454,81 +526,9 @@
             }
           ],
           "score": 200
-        },
-        {
-          "title": "toki kiralık konut sonuçları",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "İstanbul&apos;un TOKİ konut belirleme kurası ne zaman? İstanbul 100.000 TOKİ konut belirleme kura çekiliş tarihi belli oldu mu?",
-              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/istanbulun-toki-konut-belirleme-kurasi-ne-zaman-istanbul-100-000-toki-konut-belirleme-kura-cekilis-tarihi-belli-oldu-mu-7828613",
-              "source": "Uzmanpara"
-            },
-            {
-              "title": "TOKİ İstanbul Kiralık Konut Kura Çekilişi Ne Zaman? 1.071 Kiralık Konut Kurası Bu Hafta Hangi Gün Çekilecek?",
-              "url": "https://www.birgun.net/haber/toki-istanbul-kiralik-konut-kura-cekilisi-ne-zaman-1-071-kiralik-konut-kurasi-bu-hafta-hangi-gun-cekilecek-754500",
-              "source": "BirGün Gazetesi"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "fenerbahçe transfer haberleri",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "İngilizler duyurdu: Fenerbahçe, İspanyol golcü için Premier Lig ekipleriyle yarışıyor! Serbest kalma bedeli var",
-              "url": "https://www.hurriyet.com.tr/sporarena/ingilizler-duyurdu-fenerbahce-ispanyol-golcu-icin-premier-lig-ekipleriyle-yarisiyor-serbest-kalma-bedeli-var-43430388",
-              "source": "Hürriyet"
-            },
-            {
-              "title": "Fenerbahçe için 35 milyon euroluk golcü duyuruldu! Ama 15 Ocak&apos;tan sonra işler değişiyor",
-              "url": "https://www.ntvspor.net/futbol/galeri-fenerbahce-icin-35-milyon-euroluk-golcu-duyuruldu-ama-15-ocaktan-sonra-isler-degisiyor-435566",
-              "source": "NTVSpor"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "vize",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Bakan Ersoy ve Bakan Çiftçi’den vize zirvesi… Körfez ve Avrupa ülkelerine yönelik vize uygulamaları masaya yatırıldı",
-              "url": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalari-masaya-yatirildi-43430014",
-              "source": "Hürriyet"
-            },
-            {
-              "title": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi",
-              "url": "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html",
-              "source": "TRT Haber"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "matteo politano",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Italiano&apos;nun çok istediği transferde işler sarpa sardı: Beşiktaş&apos;a çifte engel",
-              "url": "https://www.ntvspor.net/futbol/galeri-italianonun-cok-istedigi-transferde-isler-sarpa-sardi-besiktasa-cifte-engel-435606",
-              "source": "NTVSpor"
-            },
-            {
-              "title": "Beşiktaş ta çifte transfer harekatı İşte son gelişmeler",
-              "url": "https://beinsports.com.tr/haber/besiktasta-cifte-transfer-harekati-iste-son-gelismeler",
-              "source": "beinsports.com.tr"
-            }
-          ],
-          "score": 200
         }
       ],
-      "total": 30
+      "total": 39
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Küba",
           "article": "Küba",
-          "views": 26849,
-          "days": 2,
+          "views": 29972,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/K%C3%BCba",
-          "score": 26849
+          "score": 29972
         },
         {
           "title": "Cem Sultan",
           "article": "Cem_Sultan",
-          "views": 19574,
-          "days": 2,
+          "views": 26531,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Cem_Sultan",
-          "score": 19574
+          "score": 26531
         },
         {
           "title": "Fidel Castro",
           "article": "Fidel_Castro",
-          "views": 10921,
-          "days": 2,
+          "views": 13166,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Fidel_Castro",
-          "score": 10921
+          "score": 13166
         },
         {
           "title": "Che Guevara",
           "article": "Che_Guevara",
-          "views": 9600,
-          "days": 2,
+          "views": 12512,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Che_Guevara",
-          "score": 9600
-        },
-        {
-          "title": "Uludere Olayı",
-          "article": "Uludere_Olayı",
-          "views": 8581,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
-          "score": 8581
+          "score": 12512
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 7917,
-          "days": 2,
+          "views": 11313,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 7917
+          "score": 11313
         },
         {
-          "title": "Raúl Castro",
-          "article": "Raúl_Castro",
-          "views": 7713,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-          "score": 7713
-        },
-        {
-          "title": "Miguel Díaz-Canel",
-          "article": "Miguel_Díaz-Canel",
-          "views": 7261,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-          "score": 7261
+          "title": "Uludere Olayı",
+          "article": "Uludere_Olayı",
+          "views": 9273,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
+          "score": 9273
         },
         {
           "title": "Otlukbeli Muharebesi",
           "article": "Otlukbeli_Muharebesi",
-          "views": 6567,
-          "days": 2,
+          "views": 9154,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
-          "score": 6567
+          "score": 9154
+        },
+        {
+          "title": "Raúl Castro",
+          "article": "Raúl_Castro",
+          "views": 8890,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+          "score": 8890
         },
         {
           "title": "Kâzım Koyuncu",
           "article": "Kâzım_Koyuncu",
-          "views": 5868,
-          "days": 2,
+          "views": 8489,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/K%C3%A2z%C4%B1m_Koyuncu",
-          "score": 5868
+          "score": 8489
         },
         {
           "title": "XHamster",
           "article": "XHamster",
-          "views": 5712,
-          "days": 2,
+          "views": 8311,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 5712
+          "score": 8311
         },
         {
-          "title": "Arek cevizi",
-          "article": "Arek_cevizi",
-          "views": 5448,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Arek_cevizi",
-          "score": 5448
+          "title": "Miguel Díaz-Canel",
+          "article": "Miguel_Díaz-Canel",
+          "views": 8106,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "score": 8106
         },
         {
           "title": "Bir sonraki Türkiye genel seçimleri",
           "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 5335,
-          "days": 2,
+          "views": 8016,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 5335
+          "score": 8016
         },
         {
           "title": "Cinsel ilişki",
           "article": "Cinsel_ilişki",
-          "views": 5297,
-          "days": 2,
+          "views": 7888,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 5297
+          "score": 7888
         },
         {
-          "title": "Cem Yiğit Üzümoğlu",
-          "article": "Cem_Yiğit_Üzümoğlu",
-          "views": 4645,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Cem_Yi%C4%9Fit_%C3%9Cz%C3%BCmo%C4%9Flu",
-          "score": 4645
+          "title": "Ediz Gürel",
+          "article": "Ediz_Gürel",
+          "views": 7729,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Ediz_G%C3%BCrel",
+          "score": 7729
         },
         {
           "title": "Arda Güler",
           "article": "Arda_Güler",
-          "views": 4567,
-          "days": 2,
+          "views": 6546,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/Arda_G%C3%BCler",
-          "score": 4567
+          "score": 6546
         },
         {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 4046,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 4046
+          "title": "Eskipazar",
+          "article": "Eskipazar",
+          "views": 6201,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Eskipazar",
+          "score": 6201
         },
         {
-          "title": "Uzun Hasan",
-          "article": "Uzun_Hasan",
-          "views": 4025,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
-          "score": 4025
-        },
-        {
-          "title": "Küba Devrimci Silahlı Kuvvetleri",
-          "article": "Küba_Devrimci_Silahlı_Kuvvetleri",
-          "views": 3986,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/K%C3%BCba_Devrimci_Silahl%C4%B1_Kuvvetleri",
-          "score": 3986
+          "title": "Cem Yiğit Üzümoğlu",
+          "article": "Cem_Yiğit_Üzümoğlu",
+          "views": 6055,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Cem_Yi%C4%9Fit_%C3%9Cz%C3%BCmo%C4%9Flu",
+          "score": 6055
         },
         {
           "title": "XNXX",
           "article": "XNXX",
-          "views": 3926,
-          "days": 2,
+          "views": 5813,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/XNXX",
-          "score": 3926
+          "score": 5813
         },
         {
-          "title": "Selim Erdoğan (oyuncu)",
-          "article": "Selim_Erdoğan_(oyuncu)",
-          "views": 3790,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Selim_Erdo%C4%9Fan_(oyuncu)",
-          "score": 3790
-        },
-        {
-          "title": "II. Bayezid",
-          "article": "II._Bayezid",
-          "views": 3746,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/II._Bayezid",
-          "score": 3746
-        },
-        {
-          "title": "Şehzade Mustafa (II. Mehmed'in oğlu)",
-          "article": "Şehzade_Mustafa_(II._Mehmed'in_oğlu)",
-          "views": 3493,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/%C5%9Eehzade_Mustafa_(II._Mehmed'in_o%C4%9Flu)",
-          "score": 3493
-        },
-        {
-          "title": "Osmanlı padişahları listesi",
-          "article": "Osmanlı_padişahları_listesi",
-          "views": 3449,
-          "days": 2,
-          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
-          "score": 3449
+          "title": "Uzun Hasan",
+          "article": "Uzun_Hasan",
+          "views": 5773,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
+          "score": 5773
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 3326,
-          "days": 2,
+          "views": 5700,
+          "days": 3,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 3326
+          "score": 5700
+        },
+        {
+          "title": "Arek cevizi",
+          "article": "Arek_cevizi",
+          "views": 5660,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Arek_cevizi",
+          "score": 5660
+        },
+        {
+          "title": "Magnus Carlsen",
+          "article": "Magnus_Carlsen",
+          "views": 5570,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Magnus_Carlsen",
+          "score": 5570
+        },
+        {
+          "title": "II. Bayezid",
+          "article": "II._Bayezid",
+          "views": 5548,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/II._Bayezid",
+          "score": 5548
+        },
+        {
+          "title": "Susuz Yaz",
+          "article": "Susuz_Yaz",
+          "views": 5499,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
+          "score": 5499
+        },
+        {
+          "title": "Osmanlı padişahları listesi",
+          "article": "Osmanlı_padişahları_listesi",
+          "views": 4931,
+          "days": 3,
+          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
+          "score": 4931
         }
       ],
-      "coveredDays": 2,
+      "coveredDays": 3,
       "total": 50
     }
   },
@@ -784,7 +784,7 @@
       "total": 97
     },
     {
-      "title": "asensio",
+      "title": "türk silahlı kuvvetleri",
       "platforms": [
         "google"
       ],
@@ -804,7 +804,7 @@
       "total": 93
     },
     {
-      "title": "fenerbahçe transfer",
+      "title": "matvey kislyak",
       "platforms": [
         "google"
       ],
@@ -824,7 +824,7 @@
       "total": 90
     },
     {
-      "title": "nilperi şahinkaya",
+      "title": "asensio",
       "platforms": [
         "google"
       ],
@@ -834,7 +834,7 @@
       "total": 87
     },
     {
-      "title": "Uludere Olayı",
+      "title": "II. Mehmed",
       "platforms": [
         "wikipedia"
       ],
@@ -844,7 +844,7 @@
       "total": 87
     },
     {
-      "title": "vestel",
+      "title": "fenerbahçe transfer",
       "platforms": [
         "google"
       ],
@@ -854,7 +854,7 @@
       "total": 83
     },
     {
-      "title": "II. Mehmed",
+      "title": "Uludere Olayı",
       "platforms": [
         "wikipedia"
       ],
@@ -864,7 +864,7 @@
       "total": 83
     },
     {
-      "title": "esenyurt yıkılan bina",
+      "title": "nilperi şahinkaya",
       "platforms": [
         "google"
       ],
@@ -874,7 +874,7 @@
       "total": 80
     },
     {
-      "title": "Raúl Castro",
+      "title": "Otlukbeli Muharebesi",
       "platforms": [
         "wikipedia"
       ],
@@ -884,7 +884,7 @@
       "total": 80
     },
     {
-      "title": "tağşiş",
+      "title": "vestel",
       "platforms": [
         "google"
       ],
@@ -894,7 +894,7 @@
       "total": 77
     },
     {
-      "title": "Miguel Díaz-Canel",
+      "title": "Raúl Castro",
       "platforms": [
         "wikipedia"
       ],
@@ -904,7 +904,7 @@
       "total": 77
     },
     {
-      "title": "tatil",
+      "title": "esenyurt yıkılan bina",
       "platforms": [
         "google"
       ],
@@ -914,7 +914,7 @@
       "total": 73
     },
     {
-      "title": "Otlukbeli Muharebesi",
+      "title": "Kâzım Koyuncu",
       "platforms": [
         "wikipedia"
       ],
@@ -924,24 +924,22 @@
       "total": 73
     },
     {
-      "title": "selim erdoğan",
-      "platforms": [
-        "google",
-        "wikipedia"
-      ],
-      "parts": {
-        "google": 37,
-        "wikipedia": 33
-      },
-      "total": 70
-    },
-    {
-      "title": "matvey kislyak",
+      "title": "tağşiş",
       "platforms": [
         "google"
       ],
       "parts": {
         "google": 70
+      },
+      "total": 70
+    },
+    {
+      "title": "XHamster",
+      "platforms": [
+        "wikipedia"
+      ],
+      "parts": {
+        "wikipedia": 70
       },
       "total": 70
     }
