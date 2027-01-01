@@ -1,0 +1,193 @@
+{
+  "date": "2027-01-01",
+  "collectedAt": "2027-01-01T13:30:07.256Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "victor wembanyama",
+          "traffic": 1000,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Game Recap: Spurs 115, Hornets 93 (Dec. 31)",
+              "url": "https://www.nba.com/watch/video/game-recap-spurs-115-hornets-93-dec-31",
+              "source": "NBA.com"
+            },
+            {
+              "title": "NBA roundup: Wemby, Jokic and Luka end the year with wins, Giannis and the Heat lose again",
+              "url": "https://www.eurohoops.net/en/nba-news/2058118/nba-roundup-wemby-jokic-and-luka-end-the-year-with-wins-giannis-and-the-heat-lose-again/",
+              "source": "Eurohoops"
+            }
+          ]
+        },
+        {
+          "title": "millwall",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "Millwall v Wolverhampton Wanderers: Championship stats & head-to-head",
+              "url": "https://www.bbc.com/sport/football/live/ckd77d484qxrt",
+              "source": "BBC"
+            },
+            {
+              "title": "Licensable picture: Championship - Millwall v Wolverhampton Wanderers",
+              "url": "https://www.reutersconnect.com/item/championship-millwall-v-wolverhampton-wanderers/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExMDFBWUc",
+              "source": "Reuters Connect"
+            }
+          ]
+        },
+        {
+          "title": "devlet bahçeli",
+          "traffic": 200,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Ahmet Türk’ün kızı Mizgin Türk yaşamını yitirdi",
+              "url": "https://medyascope.tv/2026/12/30/ahmet-turkun-kizi-mizgin-turk-yasamini-yitirdi/",
+              "source": "Medyascope"
+            },
+            {
+              "title": "Özgür Özel&apos;den Ahmet Türk&apos;e taziye telefonu",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/ozgur-ozel-den-ahmet-turk-e-taziye-telefonu-2569530",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "mateus mane",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "\"Gelirim\" deyince Cihan Kamer anında işi bitiriyor! Uçak pazar günü sol kanat için kalkıyor",
+              "url": "https://www.ntvspor.net/futbol/galeri-gelirim-deyince-cihan-kamer-aninda-isi-bitiriyor-ucak-pazar-gunu-sol-kanat-icin-kalkiyor-435725",
+              "source": "NTVSpor"
+            },
+            {
+              "title": "Fenerbahçe transfer için düğmeye bastı! İngiltere&apos;ye uçak kalkacak",
+              "url": "https://www.sondakika.com/spor/haber-fenerbahce-transfer-icin-dugmeye-basti-20582950/",
+              "source": "Son Dakika"
+            }
+          ]
+        },
+        {
+          "title": "tigris haber",
+          "traffic": 2000,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Erzurum&apos;daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+              "url": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-olenlere-gozyaslariyla-veda-1758235",
+              "source": "NTV Haber"
+            },
+            {
+              "title": "Annesini depremde kaybetmişti: Erzurum’daki kazada hayatını kaybetti",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/annesini-depremde-kaybetmisti-erzurum-daki-kazada-hayatini-kaybetti-2569821",
+              "source": "Cumhuriyet"
+            }
+          ]
+        },
+        {
+          "title": "uludağ",
+          "traffic": 200,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Uludağ&apos;da tatilci yoğunluğu sürüyor",
+              "url": "https://www.sozcu.com.tr/uludag-da-tatilci-yogunlugu-suruyor-p395454",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Palandöken&apos;de yeni yıl coşkusu meşalelerle aydınlandı",
+              "url": "https://yerel-haberler.haberturk.com/erzurum-haberleri/palandokende-yeni-yil-coskusu-mesalelerle-aydinlandi-119568468",
+              "source": "Habertürk"
+            }
+          ]
+        },
+        {
+          "title": "fenerbahçe piyango",
+          "traffic": 200,
+          "rank": 7,
+          "news": [
+            {
+              "title": "120. YILIMIZA ÖZEL TARİHİ FENERBAHÇE PİYANGOSU BİLETLERİ 4 OCAK’TA SATIŞTA!",
+              "url": "https://www.fenerbahce.org/haberler/kulup/2027/1/120-yilimiza-ozel-tarihi-fenerbahce-piyangosu-biletleri-4-ocak-ta-satista",
+              "source": "Fenerbahce.org"
+            },
+            {
+              "title": "Milas Belediyesi’nden Fenerbahçe Adası Açıklaması",
+              "url": "https://habermilas.com/haber/29418436/milas-belediyesinden-fenerbahce-adasi-aciklamasi",
+              "source": "Haber Milas"
+            }
+          ]
+        },
+        {
+          "title": "feyenoord",
+          "traffic": 200,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Beşiktaş&apos;ta dev transfer bitiyor! Hadj Moussa&apos;da sona doğru, ödeme planına geçildi",
+              "url": "https://www.fanatik.com.tr/besiktas/galeri-besiktasta-dev-transfer-bitiyor-hadj-moussada-sona-dogru-odeme-planina-gecildi-2650302",
+              "source": "Fanatik"
+            },
+            {
+              "title": "Beşiktaş&apos;ın sağ kanadı için iki aday",
+              "url": "https://www.birgun.net/haber/besiktas-in-sag-kanadi-icin-iki-aday-755198",
+              "source": "BirGün Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "jayden oosterwolde",
+          "traffic": 500,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Fenerbahçe&apos;nin yıldızı takımdan ayrılıyor: Yapılan teklifi hiç düşünmeden kabul etti",
+              "url": "https://www.sozcu.com.tr/fenerbahce-nin-yildizi-takimdan-ayriliyor-yapilan-teklifi-hic-dusunmeden-kabul-etti-p395471",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Oosterwolde&apos;nin hiç düşünmeden \"Evet\" dediği sözleşme sonunda ortaya çıktı",
+              "url": "https://www.ntvspor.net/futbol/galeri-oosterwoldenin-hic-dusunmeden-evet-dedigi-sozlesme-sonunda-ortaya-cikti-435724",
+              "source": "NTVSpor"
+            }
+          ]
+        },
+        {
+          "title": "meyve",
+          "traffic": 1000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Meyve ağaçlarına çivi çakmaya başladılar",
+              "url": "https://www.sozcu.com.tr/meyve-agaclarina-civi-cakmaya-basladilar-p395459",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Meyve ağaçlarına çivi çakma yöntemi gündemde: Uzmanlar uyardı",
+              "url": "https://www.habersunum.com/meyve-agaclarina-civi-cakma-yontemi-gundemde-uzmanlar-uyardi-101013/",
+              "source": "Haber Sunum"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

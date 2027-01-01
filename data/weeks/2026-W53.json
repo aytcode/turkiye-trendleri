@@ -13,8 +13,8 @@
   "end": "2027-01-03",
   "final": false,
   "sample": false,
-  "generatedAt": "2026-12-31T12:57:17.505Z",
-  "snapshotDays": 4,
+  "generatedAt": "2027-01-01T13:30:07.256Z",
+  "snapshotDays": 5,
   "activeSources": [
     "google",
     "wikipedia"
@@ -222,6 +222,24 @@
           "score": 2000
         },
         {
+          "title": "tigris haber",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Erzurum&apos;daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+              "url": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-olenlere-gozyaslariyla-veda-1758235",
+              "source": "NTV Haber"
+            },
+            {
+              "title": "Annesini depremde kaybetmişti: Erzurum’daki kazada hayatını kaybetti",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/annesini-depremde-kaybetmisti-erzurum-daki-kazada-hayatini-kaybetti-2569821",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "esenyurt yıkılan bina",
           "traffic": 1000,
           "days": 1,
@@ -271,6 +289,42 @@
               "title": "Okullar 16 gün kapanacak! MEB, milyonlarca öğrencinin beklediği tatil günlerini açıkladı",
               "url": "https://www.sondakika.com/guncel/haber-okullar-16-gun-kapanacak-meb-milyonlarca-20572171/",
               "source": "Son Dakika"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "victor wembanyama",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Game Recap: Spurs 115, Hornets 93 (Dec. 31)",
+              "url": "https://www.nba.com/watch/video/game-recap-spurs-115-hornets-93-dec-31",
+              "source": "NBA.com"
+            },
+            {
+              "title": "NBA roundup: Wemby, Jokic and Luka end the year with wins, Giannis and the Heat lose again",
+              "url": "https://www.eurohoops.net/en/nba-news/2058118/nba-roundup-wemby-jokic-and-luka-end-the-year-with-wins-giannis-and-the-heat-lose-again/",
+              "source": "Eurohoops"
+            }
+          ],
+          "score": 1000
+        },
+        {
+          "title": "meyve",
+          "traffic": 1000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Meyve ağaçlarına çivi çakmaya başladılar",
+              "url": "https://www.sozcu.com.tr/meyve-agaclarina-civi-cakmaya-basladilar-p395459",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Meyve ağaçlarına çivi çakma yöntemi gündemde: Uzmanlar uyardı",
+              "url": "https://www.habersunum.com/meyve-agaclarina-civi-cakma-yontemi-gundemde-uzmanlar-uyardi-101013/",
+              "source": "Haber Sunum"
             }
           ],
           "score": 1000
@@ -472,63 +526,9 @@
             }
           ],
           "score": 500
-        },
-        {
-          "title": "belarus",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "New border posts, combat readiness checks, prisoner exchanges and humanitarian mission in Aleshki: summarizing military results of the year",
-              "url": "https://eia.media/article/society/novye-pogranzastavy-proverki-boegotovnosti-obmeny-plennymi-i-gumanitarnaja-missi",
-              "source": "eia.media"
-            },
-            {
-              "title": "Belarus Puts Security Forces on High Alert and Deploys Troops Near Ukraine",
-              "url": "https://united24media.com/war-in-ukraine/belarus-puts-security-forces-on-high-alert-and-deploys-troops-near-ukraine-25589",
-              "source": "UNITED24 Media"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "selim erdoğan",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Çiçek Taksi ve İnci Taneleri&apos;nin yıldızıydı: Oyuncu Selim Erdoğan hastaneye kaldırıldı",
-              "url": "https://www.sozcu.com.tr/cicek-taksi-ve-inci-taneleri-nin-yildiziydi-oyuncu-selim-erdogan-hastaneye-kaldirildi-p394379",
-              "source": "Sözcü Gazetesi"
-            },
-            {
-              "title": "Çiçek Taksi ve İnci Taneleri&apos;nin ünlü oyuncusu hastaneye kaldırıldı",
-              "url": "https://halktv.com.tr/magazin/cicek-taksi-ve-inci-tanelerinin-unlu-oyuncusu-hastaneye-kaldirildi-1067162h",
-              "source": "Halk TV"
-            }
-          ],
-          "score": 200
-        },
-        {
-          "title": "türk lirası",
-          "traffic": 200,
-          "days": 1,
-          "news": [
-            {
-              "title": "Türk lirası karşısında 1 yılda sadece yüzde 9 yükseldi! Bu para birimi şaşırttı",
-              "url": "https://www.merhabahaber.com/turk-lirasi-karsisinda-1-yilda-sadece-yuzde-9-yukseldi-bu-para-birimi-sasirtti-1956120h.htm",
-              "source": "Merhaba Gazetesi"
-            },
-            {
-              "title": "Enflasyon ile döviz sepeti arasındaki makas 15 puana çıktı, TL ilk 11 ayda reel olarak yüzde 13,2 değerlendi",
-              "url": "https://www.patronlardunyasi.com/enflasyon-ile-doviz-sepeti-arasindaki-makas-15-puana-cikti-tl-ilk-11-ayda-reel-olarak-yuzde-13-2-degerlendi",
-              "source": "Patronlar Dünyası"
-            }
-          ],
-          "score": 200
         }
       ],
-      "total": 39
+      "total": 49
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Küba",
           "article": "Küba",
-          "views": 29972,
-          "days": 3,
+          "views": 31359,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/K%C3%BCba",
-          "score": 29972
+          "score": 31359
         },
         {
           "title": "Cem Sultan",
           "article": "Cem_Sultan",
-          "views": 26531,
-          "days": 3,
+          "views": 28942,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Cem_Sultan",
-          "score": 26531
+          "score": 28942
         },
         {
           "title": "Fidel Castro",
           "article": "Fidel_Castro",
-          "views": 13166,
-          "days": 3,
+          "views": 14123,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Fidel_Castro",
-          "score": 13166
+          "score": 14123
         },
         {
           "title": "Che Guevara",
           "article": "Che_Guevara",
-          "views": 12512,
-          "days": 3,
+          "views": 14071,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Che_Guevara",
-          "score": 12512
+          "score": 14071
         },
         {
           "title": "II. Mehmed",
           "article": "II._Mehmed",
-          "views": 11313,
-          "days": 3,
+          "views": 13523,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 11313
-        },
-        {
-          "title": "Uludere Olayı",
-          "article": "Uludere_Olayı",
-          "views": 9273,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
-          "score": 9273
-        },
-        {
-          "title": "Otlukbeli Muharebesi",
-          "article": "Otlukbeli_Muharebesi",
-          "views": 9154,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
-          "score": 9154
-        },
-        {
-          "title": "Raúl Castro",
-          "article": "Raúl_Castro",
-          "views": 8890,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-          "score": 8890
-        },
-        {
-          "title": "Kâzım Koyuncu",
-          "article": "Kâzım_Koyuncu",
-          "views": 8489,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/K%C3%A2z%C4%B1m_Koyuncu",
-          "score": 8489
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 8311,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 8311
-        },
-        {
-          "title": "Miguel Díaz-Canel",
-          "article": "Miguel_Díaz-Canel",
-          "views": 8106,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-          "score": 8106
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 8016,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 8016
-        },
-        {
-          "title": "Cinsel ilişki",
-          "article": "Cinsel_ilişki",
-          "views": 7888,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 7888
+          "score": 13523
         },
         {
           "title": "Ediz Gürel",
           "article": "Ediz_Gürel",
-          "views": 7729,
-          "days": 3,
+          "views": 12474,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Ediz_G%C3%BCrel",
-          "score": 7729
+          "score": 12474
         },
         {
-          "title": "Arda Güler",
-          "article": "Arda_Güler",
-          "views": 6546,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Arda_G%C3%BCler",
-          "score": 6546
+          "title": "Yılbaşı",
+          "article": "Yılbaşı",
+          "views": 11870,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Y%C4%B1lba%C5%9F%C4%B1",
+          "score": 11870
         },
         {
-          "title": "Eskipazar",
-          "article": "Eskipazar",
-          "views": 6201,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Eskipazar",
-          "score": 6201
+          "title": "Necati Akpınar",
+          "article": "Necati_Akpınar",
+          "views": 11607,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
+          "score": 11607
         },
         {
-          "title": "Cem Yiğit Üzümoğlu",
-          "article": "Cem_Yiğit_Üzümoğlu",
-          "views": 6055,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Cem_Yi%C4%9Fit_%C3%9Cz%C3%BCmo%C4%9Flu",
-          "score": 6055
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 11363,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 11363
         },
         {
-          "title": "XNXX",
-          "article": "XNXX",
-          "views": 5813,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/XNXX",
-          "score": 5813
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 11111,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 11111
         },
         {
-          "title": "Uzun Hasan",
-          "article": "Uzun_Hasan",
-          "views": 5773,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Uzun_Hasan",
-          "score": 5773
+          "title": "Kâzım Koyuncu",
+          "article": "Kâzım_Koyuncu",
+          "views": 10679,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/K%C3%A2z%C4%B1m_Koyuncu",
+          "score": 10679
+        },
+        {
+          "title": "Otlukbeli Muharebesi",
+          "article": "Otlukbeli_Muharebesi",
+          "views": 10451,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
+          "score": 10451
+        },
+        {
+          "title": "Cinsel ilişki",
+          "article": "Cinsel_ilişki",
+          "views": 10234,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
+          "score": 10234
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 5700,
-          "days": 3,
+          "views": 9666,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 5700
+          "score": 9666
         },
         {
-          "title": "Arek cevizi",
-          "article": "Arek_cevizi",
-          "views": 5660,
+          "title": "Uludere Olayı",
+          "article": "Uludere_Olayı",
+          "views": 9653,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
+          "score": 9653
+        },
+        {
+          "title": "Raúl Castro",
+          "article": "Raúl_Castro",
+          "views": 9373,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+          "score": 9373
+        },
+        {
+          "title": "Eskipazar",
+          "article": "Eskipazar",
+          "views": 8713,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Eskipazar",
+          "score": 8713
+        },
+        {
+          "title": "Serdar Ortaç",
+          "article": "Serdar_Ortaç",
+          "views": 8671,
           "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Arek_cevizi",
-          "score": 5660
+          "url": "https://tr.wikipedia.org/wiki/Serdar_Orta%C3%A7",
+          "score": 8671
+        },
+        {
+          "title": "Miguel Díaz-Canel",
+          "article": "Miguel_Díaz-Canel",
+          "views": 8522,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "score": 8522
         },
         {
           "title": "Magnus Carlsen",
           "article": "Magnus_Carlsen",
-          "views": 5570,
-          "days": 3,
+          "views": 7938,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Magnus_Carlsen",
-          "score": 5570
+          "score": 7938
         },
         {
-          "title": "II. Bayezid",
-          "article": "II._Bayezid",
-          "views": 5548,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/II._Bayezid",
-          "score": 5548
+          "title": "Arda Güler",
+          "article": "Arda_Güler",
+          "views": 7706,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Arda_G%C3%BCler",
+          "score": 7706
         },
         {
-          "title": "Susuz Yaz",
-          "article": "Susuz_Yaz",
-          "views": 5499,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Susuz_Yaz",
-          "score": 5499
+          "title": "XNXX",
+          "article": "XNXX",
+          "views": 7539,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/XNXX",
+          "score": 7539
         },
         {
-          "title": "Osmanlı padişahları listesi",
-          "article": "Osmanlı_padişahları_listesi",
-          "views": 4931,
-          "days": 3,
-          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_padi%C5%9Fahlar%C4%B1_listesi",
-          "score": 4931
+          "title": "Seda Sayan",
+          "article": "Seda_Sayan",
+          "views": 7319,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Seda_Sayan",
+          "score": 7319
+        },
+        {
+          "title": "Olgun Şimşek",
+          "article": "Olgun_Şimşek",
+          "views": 7206,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Olgun_%C5%9Eim%C5%9Fek",
+          "score": 7206
+        },
+        {
+          "title": "Cem Yiğit Üzümoğlu",
+          "article": "Cem_Yiğit_Üzümoğlu",
+          "views": 7083,
+          "days": 4,
+          "url": "https://tr.wikipedia.org/wiki/Cem_Yi%C4%9Fit_%C3%9Cz%C3%BCmo%C4%9Flu",
+          "score": 7083
         }
       ],
-      "coveredDays": 3,
+      "coveredDays": 4,
       "total": 50
     }
   },
@@ -854,7 +854,7 @@
       "total": 83
     },
     {
-      "title": "Uludere Olayı",
+      "title": "Ediz Gürel",
       "platforms": [
         "wikipedia"
       ],
@@ -874,7 +874,7 @@
       "total": 80
     },
     {
-      "title": "Otlukbeli Muharebesi",
+      "title": "Yılbaşı",
       "platforms": [
         "wikipedia"
       ],
@@ -894,7 +894,7 @@
       "total": 77
     },
     {
-      "title": "Raúl Castro",
+      "title": "Necati Akpınar",
       "platforms": [
         "wikipedia"
       ],
@@ -904,7 +904,7 @@
       "total": 77
     },
     {
-      "title": "esenyurt yıkılan bina",
+      "title": "tigris haber",
       "platforms": [
         "google"
       ],
@@ -914,7 +914,7 @@
       "total": 73
     },
     {
-      "title": "Kâzım Koyuncu",
+      "title": "XHamster",
       "platforms": [
         "wikipedia"
       ],
@@ -924,7 +924,7 @@
       "total": 73
     },
     {
-      "title": "tağşiş",
+      "title": "esenyurt yıkılan bina",
       "platforms": [
         "google"
       ],
@@ -934,7 +934,7 @@
       "total": 70
     },
     {
-      "title": "XHamster",
+      "title": "Bir sonraki Türkiye genel seçimleri",
       "platforms": [
         "wikipedia"
       ],
