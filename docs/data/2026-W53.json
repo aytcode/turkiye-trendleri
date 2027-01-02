@@ -13,8 +13,8 @@
   "end": "2027-01-03",
   "final": false,
   "sample": false,
-  "generatedAt": "2027-01-01T13:30:07.256Z",
-  "snapshotDays": 5,
+  "generatedAt": "2027-01-02T12:01:46.007Z",
+  "snapshotDays": 6,
   "activeSources": [
     "google",
     "wikipedia"
@@ -240,6 +240,78 @@
           "score": 2000
         },
         {
+          "title": "brighton - manchester united",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Football fans, to your screens! Today is a fantastic day.",
+              "url": "https://en.haberler.com/football-fans-to-your-screens-today-is-a-fantastic-2370446/",
+              "source": "Haberler.com"
+            },
+            {
+              "title": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+              "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups",
+              "source": "Sky Sports"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "fenerbahçe - galatasaray",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Maça Doğru | Fenerbahçe Tarfin - Galatasaray MCT Technic",
+              "url": "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/maca-dogru-fenerbahce-tarfin-galatasaray-mct-technic/61769",
+              "source": "GALATASARAY.ORG"
+            },
+            {
+              "title": "Potada dev derbi: Fenerbahçe-Galatasaray!",
+              "url": "https://www.hurriyet.com.tr/sporarena/potada-dev-derbi-fenerbahce-galatasaray-43434869",
+              "source": "Hürriyet"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "bim aktüel",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "BU ÜRÜNLER BİM’E GELİYOR! 3 OCAK PAZAR BİM AKTÜEL KATALOĞU",
+              "url": "https://www.yeniasir.com.tr/yasam/2027/01/01/bu-urunler-bime-geliyor-3-ocak-pazar-bim-aktuel-katalogu",
+              "source": "Yeni Asır"
+            },
+            {
+              "title": "BİM 1 Ocak 2027 aktüel ürünler kataloğu: BİM&apos;e bu Cuma neler geliyor? BİM aktüel kataloğu tüm ürün listesi - 1 Ocak Cuma BİM açık mı, aktüel ürünler satışa çıkacak mı?",
+              "url": "https://www.cnnturk.com/ekonomi/galeri/bim-1-ocak-2027-aktuel-urunler-katalogu-bime-bu-cuma-neler-geliyor-bim-aktuel-katalogu-tum-urun-listesi-1-ocak-cuma-bim-acik-mi-3514405",
+              "source": "CNN Türk"
+            }
+          ],
+          "score": 2000
+        },
+        {
+          "title": "kenan yıldız",
+          "traffic": 2000,
+          "days": 1,
+          "news": [
+            {
+              "title": "Kenan Yıldız için görüşme başladı! Ara transferde rekor",
+              "url": "https://www.hurriyet.com.tr/sporarena/kenan-yildiz-icin-gorusme-basladi-ara-transferde-rekor-43435072",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "🚨 FENERBAHÇE&apos;Yİ BEKLEYEN GREENWOOD TEHLİKESİ! Kenan Yıldız giderse, Juventus kapıyı çalacak",
+              "url": "https://www.fanatik.com.tr/fenerbahce/galeri-kenan-yildiz-transferi-fenerbahcede-deprem-yaratabilir-greenwood-icin-gelecekler-avrupada-hareketli-saatleri-2650479",
+              "source": "Fanatik"
+            }
+          ],
+          "score": 2000
+        },
+        {
           "title": "esenyurt yıkılan bina",
           "traffic": 1000,
           "days": 1,
@@ -454,81 +526,9 @@
             }
           ],
           "score": 500
-        },
-        {
-          "title": "mahkeme",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Konya’dan İsveç’e uzanan davada karar çıktı: Tazminat ödeyecek",
-              "url": "https://bbnhaber.com.tr/asayis/konyadan-isvece-uzanan-davada-karar-cikti-tazminat-odeyecek/421671",
-              "source": "BBN Haber"
-            },
-            {
-              "title": "Darp iddiasıyla gündeme gelmişti gerçek ortaya çıktı! Konyalı siyasetçi davayı kazandı",
-              "url": "https://www.anadoludabugun.com.tr/polis-ve-adliye/darp-iddiasiyla-gundeme-gelmisti-gercek-ortaya-cikti-konyali-siyasetci-davayi-kazandi/425223",
-              "source": "Anadolu&apos;da Bugün"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "emma meesseman",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Fenerbahçe taraftarını çileden çıkan ayrılık: 3 ay oynamayacak",
-              "url": "https://halktv.com.tr/spor/fenerbahce-taraftarini-cileden-cikan-ayrilik-3-ay-oynamayacak-1067790h",
-              "source": "Halk TV"
-            },
-            {
-              "title": "Fenerbahçeli basketbolcu Emma Meesseman, üç ay ABD&apos;de oynayacak",
-              "url": "https://www.haberturk.com/spor/fenerbahceli-basketbolcu-emma-meesseman-uc-ay-abd-de-oynayacak-3939223",
-              "source": "Habertürk"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "istanbul başakşehir fk",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Başakşehir&apos;in adı değişti, resmi açıklama geldi",
-              "url": "https://www.ntvspor.net/futbol/galeri-basaksehirin-adi-degisti-resmi-aciklama-geldi-435683",
-              "source": "NTVSpor"
-            },
-            {
-              "title": "Anadolu Ajansı",
-              "url": "https://www.aa.com.tr/tr/spor/istanbul-basaksehire-yeni-isim-sponsoru-/4177025",
-              "source": "Anadolu Ajansı"
-            }
-          ],
-          "score": 500
-        },
-        {
-          "title": "leroy sané",
-          "traffic": 500,
-          "days": 1,
-          "news": [
-            {
-              "title": "Galatasaray&apos;da Leroy Sane krizi!",
-              "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-leroy-sane-krizi-43432688",
-              "source": "Hürriyet"
-            },
-            {
-              "title": "TRANSFER HABERİ: Leroy Sane&apos;den Galatasaray&apos;ı kızdıracak karar!",
-              "url": "https://www.aspor.com.tr/galatasaray/2026/12/30/transfer-haberi-leroy-saneden-galatasarayi-kizdiracak-karar",
-              "source": "A Spor"
-            }
-          ],
-          "score": 500
         }
       ],
-      "total": 49
+      "total": 59
     },
     "wikipedia": {
       "id": "wikipedia",
@@ -540,205 +540,205 @@
         {
           "title": "Küba",
           "article": "Küba",
-          "views": 31359,
-          "days": 4,
+          "views": 32419,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/K%C3%BCba",
-          "score": 31359
+          "score": 32419
         },
         {
           "title": "Cem Sultan",
           "article": "Cem_Sultan",
-          "views": 28942,
-          "days": 4,
+          "views": 30703,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Cem_Sultan",
-          "score": 28942
-        },
-        {
-          "title": "Fidel Castro",
-          "article": "Fidel_Castro",
-          "views": 14123,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Fidel_Castro",
-          "score": 14123
-        },
-        {
-          "title": "Che Guevara",
-          "article": "Che_Guevara",
-          "views": 14071,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Che_Guevara",
-          "score": 14071
-        },
-        {
-          "title": "II. Mehmed",
-          "article": "II._Mehmed",
-          "views": 13523,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
-          "score": 13523
-        },
-        {
-          "title": "Ediz Gürel",
-          "article": "Ediz_Gürel",
-          "views": 12474,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Ediz_G%C3%BCrel",
-          "score": 12474
+          "score": 30703
         },
         {
           "title": "Yılbaşı",
           "article": "Yılbaşı",
-          "views": 11870,
-          "days": 4,
+          "views": 16268,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Y%C4%B1lba%C5%9F%C4%B1",
-          "score": 11870
+          "score": 16268
         },
         {
-          "title": "Necati Akpınar",
-          "article": "Necati_Akpınar",
-          "views": 11607,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
-          "score": 11607
-        },
-        {
-          "title": "XHamster",
-          "article": "XHamster",
-          "views": 11363,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/XHamster",
-          "score": 11363
-        },
-        {
-          "title": "Bir sonraki Türkiye genel seçimleri",
-          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
-          "views": 11111,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
-          "score": 11111
+          "title": "II. Mehmed",
+          "article": "II._Mehmed",
+          "views": 15698,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/II._Mehmed",
+          "score": 15698
         },
         {
           "title": "Kâzım Koyuncu",
           "article": "Kâzım_Koyuncu",
-          "views": 10679,
-          "days": 4,
+          "views": 15384,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/K%C3%A2z%C4%B1m_Koyuncu",
-          "score": 10679
+          "score": 15384
         },
         {
-          "title": "Otlukbeli Muharebesi",
-          "article": "Otlukbeli_Muharebesi",
-          "views": 10451,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
-          "score": 10451
+          "title": "Bir sonraki Türkiye genel seçimleri",
+          "article": "Bir_sonraki_Türkiye_genel_seçimleri",
+          "views": 15379,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Bir_sonraki_T%C3%BCrkiye_genel_se%C3%A7imleri",
+          "score": 15379
+        },
+        {
+          "title": "Che Guevara",
+          "article": "Che_Guevara",
+          "views": 15295,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Che_Guevara",
+          "score": 15295
+        },
+        {
+          "title": "Fidel Castro",
+          "article": "Fidel_Castro",
+          "views": 15217,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Fidel_Castro",
+          "score": 15217
+        },
+        {
+          "title": "Hamal (dizi)",
+          "article": "Hamal_(dizi)",
+          "views": 14947,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Hamal_(dizi)",
+          "score": 14947
+        },
+        {
+          "title": "XHamster",
+          "article": "XHamster",
+          "views": 14050,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/XHamster",
+          "score": 14050
+        },
+        {
+          "title": "Ediz Gürel",
+          "article": "Ediz_Gürel",
+          "views": 13684,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Ediz_G%C3%BCrel",
+          "score": 13684
         },
         {
           "title": "Cinsel ilişki",
           "article": "Cinsel_ilişki",
-          "views": 10234,
-          "days": 4,
+          "views": 13555,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Cinsel_ili%C5%9Fki",
-          "score": 10234
+          "score": 13555
+        },
+        {
+          "title": "Necati Akpınar",
+          "article": "Necati_Akpınar",
+          "views": 13311,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar",
+          "score": 13311
         },
         {
           "title": "Güneşli Günler",
           "article": "Güneşli_Günler",
-          "views": 9666,
-          "days": 4,
+          "views": 12360,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler",
-          "score": 9666
-        },
-        {
-          "title": "Uludere Olayı",
-          "article": "Uludere_Olayı",
-          "views": 9653,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
-          "score": 9653
-        },
-        {
-          "title": "Raúl Castro",
-          "article": "Raúl_Castro",
-          "views": 9373,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-          "score": 9373
+          "score": 12360
         },
         {
           "title": "Eskipazar",
           "article": "Eskipazar",
-          "views": 8713,
-          "days": 4,
+          "views": 11363,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Eskipazar",
-          "score": 8713
+          "score": 11363
+        },
+        {
+          "title": "Otlukbeli Muharebesi",
+          "article": "Otlukbeli_Muharebesi",
+          "views": 11342,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi",
+          "score": 11342
         },
         {
           "title": "Serdar Ortaç",
           "article": "Serdar_Ortaç",
-          "views": 8671,
-          "days": 3,
+          "views": 10151,
+          "days": 4,
           "url": "https://tr.wikipedia.org/wiki/Serdar_Orta%C3%A7",
-          "score": 8671
+          "score": 10151
         },
         {
-          "title": "Miguel Díaz-Canel",
-          "article": "Miguel_Díaz-Canel",
-          "views": 8522,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-          "score": 8522
+          "title": "Uludere Olayı",
+          "article": "Uludere_Olayı",
+          "views": 9990,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1",
+          "score": 9990
         },
         {
-          "title": "Magnus Carlsen",
-          "article": "Magnus_Carlsen",
-          "views": 7938,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Magnus_Carlsen",
-          "score": 7938
+          "title": "Raúl Castro",
+          "article": "Raúl_Castro",
+          "views": 9936,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
+          "score": 9936
         },
         {
-          "title": "Arda Güler",
-          "article": "Arda_Güler",
-          "views": 7706,
+          "title": "Emel Sayın",
+          "article": "Emel_Sayın",
+          "views": 9733,
           "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Arda_G%C3%BCler",
-          "score": 7706
+          "url": "https://tr.wikipedia.org/wiki/Emel_Say%C4%B1n",
+          "score": 9733
+        },
+        {
+          "title": "Recep Tayyip Erdoğan",
+          "article": "Recep_Tayyip_Erdoğan",
+          "views": 9418,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+          "score": 9418
         },
         {
           "title": "XNXX",
           "article": "XNXX",
-          "views": 7539,
-          "days": 4,
+          "views": 9294,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/XNXX",
-          "score": 7539
-        },
-        {
-          "title": "Seda Sayan",
-          "article": "Seda_Sayan",
-          "views": 7319,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Seda_Sayan",
-          "score": 7319
+          "score": 9294
         },
         {
           "title": "Olgun Şimşek",
           "article": "Olgun_Şimşek",
-          "views": 7206,
-          "days": 4,
+          "views": 9263,
+          "days": 5,
           "url": "https://tr.wikipedia.org/wiki/Olgun_%C5%9Eim%C5%9Fek",
-          "score": 7206
+          "score": 9263
         },
         {
-          "title": "Cem Yiğit Üzümoğlu",
-          "article": "Cem_Yiğit_Üzümoğlu",
-          "views": 7083,
-          "days": 4,
-          "url": "https://tr.wikipedia.org/wiki/Cem_Yi%C4%9Fit_%C3%9Cz%C3%BCmo%C4%9Flu",
-          "score": 7083
+          "title": "Magnus Carlsen",
+          "article": "Magnus_Carlsen",
+          "views": 8931,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Magnus_Carlsen",
+          "score": 8931
+        },
+        {
+          "title": "Miguel Díaz-Canel",
+          "article": "Miguel_Díaz-Canel",
+          "views": 8927,
+          "days": 5,
+          "url": "https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "score": 8927
         }
       ],
-      "coveredDays": 4,
+      "coveredDays": 5,
       "total": 50
     }
   },
@@ -794,7 +794,7 @@
       "total": 93
     },
     {
-      "title": "Fidel Castro",
+      "title": "Yılbaşı",
       "platforms": [
         "wikipedia"
       ],
@@ -814,7 +814,7 @@
       "total": 90
     },
     {
-      "title": "Che Guevara",
+      "title": "II. Mehmed",
       "platforms": [
         "wikipedia"
       ],
@@ -834,7 +834,7 @@
       "total": 87
     },
     {
-      "title": "II. Mehmed",
+      "title": "Kâzım Koyuncu",
       "platforms": [
         "wikipedia"
       ],
@@ -854,7 +854,7 @@
       "total": 83
     },
     {
-      "title": "Ediz Gürel",
+      "title": "Bir sonraki Türkiye genel seçimleri",
       "platforms": [
         "wikipedia"
       ],
@@ -874,7 +874,7 @@
       "total": 80
     },
     {
-      "title": "Yılbaşı",
+      "title": "Che Guevara",
       "platforms": [
         "wikipedia"
       ],
@@ -894,7 +894,7 @@
       "total": 77
     },
     {
-      "title": "Necati Akpınar",
+      "title": "Fidel Castro",
       "platforms": [
         "wikipedia"
       ],
@@ -914,7 +914,7 @@
       "total": 73
     },
     {
-      "title": "XHamster",
+      "title": "Hamal (dizi)",
       "platforms": [
         "wikipedia"
       ],
@@ -924,7 +924,7 @@
       "total": 73
     },
     {
-      "title": "esenyurt yıkılan bina",
+      "title": "brighton - manchester united",
       "platforms": [
         "google"
       ],
@@ -934,7 +934,7 @@
       "total": 70
     },
     {
-      "title": "Bir sonraki Türkiye genel seçimleri",
+      "title": "XHamster",
       "platforms": [
         "wikipedia"
       ],

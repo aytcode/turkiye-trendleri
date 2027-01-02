@@ -1,0 +1,193 @@
+{
+  "date": "2027-01-02",
+  "collectedAt": "2027-01-02T12:01:46.007Z",
+  "sources": {
+    "google": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "brighton - manchester united",
+          "traffic": 2000,
+          "rank": 1,
+          "news": [
+            {
+              "title": "Football fans, to your screens! Today is a fantastic day.",
+              "url": "https://en.haberler.com/football-fans-to-your-screens-today-is-a-fantastic-2370446/",
+              "source": "Haberler.com"
+            },
+            {
+              "title": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+              "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups",
+              "source": "Sky Sports"
+            }
+          ]
+        },
+        {
+          "title": "mustafa çiftçi",
+          "traffic": 200,
+          "rank": 2,
+          "news": [
+            {
+              "title": "&apos;KPSS&apos;den 80 ile 95 puan alan adaylar elendi&apos; iddiası: İçişleri Bakanı Çiftçi&apos;den &apos;inceleme&apos; talimatı geldi",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/kpss-den-80-ile-95-puan-alan-adaylar-elendi-iddiasi-icisleri-bakani-ciftci-den-inceleme-talimati-2570061",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Bakan Çiftçi&apos;den Mucur Belediyesi&apos;nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+              "url": "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html",
+              "source": "TRT Haber"
+            }
+          ]
+        },
+        {
+          "title": "fenerbahçe - galatasaray",
+          "traffic": 2000,
+          "rank": 3,
+          "news": [
+            {
+              "title": "Maça Doğru | Fenerbahçe Tarfin - Galatasaray MCT Technic",
+              "url": "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/maca-dogru-fenerbahce-tarfin-galatasaray-mct-technic/61769",
+              "source": "GALATASARAY.ORG"
+            },
+            {
+              "title": "Potada dev derbi: Fenerbahçe-Galatasaray!",
+              "url": "https://www.hurriyet.com.tr/sporarena/potada-dev-derbi-fenerbahce-galatasaray-43434869",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "ibrahim tatlıses",
+          "traffic": 200,
+          "rank": 4,
+          "news": [
+            {
+              "title": "Yeni yaşını sahnede kutlayan İbrahim Tatlıses&apos;in son hali gündem oldu",
+              "url": "https://www.sozcu.com.tr/yeni-yasini-sahnede-kutlayan-ibrahim-tatlises-in-son-hali-gundem-oldu-p395654",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "İbrahim Tatlıses 75 yaşında! &apos;İyi ki doğdun İmparator&apos;",
+              "url": "https://www.cnnturk.com/magazin/ibrahim-tatlises-75-yasinda-iyi-ki-dogdun-imparator-3519908",
+              "source": "CNN Türk"
+            }
+          ]
+        },
+        {
+          "title": "nagalo",
+          "traffic": 200,
+          "rank": 5,
+          "news": [
+            {
+              "title": "Beşiktaş, Nagalo transferinde sona yaklaştı!",
+              "url": "https://www.sporx.com/besiktas-nagalo-transferinde-sona-yaklasti-SXHBQ1189836SXQ",
+              "source": "Sporx.com"
+            },
+            {
+              "title": "Beşiktaş&apos;a ikinci Quaresma! İstenen bonservis bedeli belli oldu",
+              "url": "https://www.hurriyet.com.tr/sporarena/besiktasa-ikinci-quaresma-istenen-bonservis-bedeli-belli-oldu-43429675",
+              "source": "Hürriyet"
+            }
+          ]
+        },
+        {
+          "title": "ötv muafiyetli araçlar 2027 fiyat listesi",
+          "traffic": 500,
+          "rank": 6,
+          "news": [
+            {
+              "title": "Engelli vatandaşların ÖTV’siz araç alımında yeni üst limit belli oldu",
+              "url": "https://www.log.com.tr/engelli-vatandaslarin-otvsiz-arac-aliminda-yeni-ust-limit-belli-oldu/",
+              "source": "Teknoloji haberleri - LOG"
+            },
+            {
+              "title": "ÖTV&apos;li araçlardaki o kısıtlama da bitti: Danıştay&apos;dan \"mülkiyet hakkı\" çıkışı",
+              "url": "https://www.sozcu.com.tr/otv-li-araclardaki-o-kisitlama-da-bitti-danistay-dan-mulkiyet-hakki-cikisi-p395359",
+              "source": "Sözcü Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "bim aktüel",
+          "traffic": 2000,
+          "rank": 7,
+          "news": [
+            {
+              "title": "BU ÜRÜNLER BİM’E GELİYOR! 3 OCAK PAZAR BİM AKTÜEL KATALOĞU",
+              "url": "https://www.yeniasir.com.tr/yasam/2027/01/01/bu-urunler-bime-geliyor-3-ocak-pazar-bim-aktuel-katalogu",
+              "source": "Yeni Asır"
+            },
+            {
+              "title": "BİM 1 Ocak 2027 aktüel ürünler kataloğu: BİM&apos;e bu Cuma neler geliyor? BİM aktüel kataloğu tüm ürün listesi - 1 Ocak Cuma BİM açık mı, aktüel ürünler satışa çıkacak mı?",
+              "url": "https://www.cnnturk.com/ekonomi/galeri/bim-1-ocak-2027-aktuel-urunler-katalogu-bime-bu-cuma-neler-geliyor-bim-aktuel-katalogu-tum-urun-listesi-1-ocak-cuma-bim-acik-mi-3514405",
+              "source": "CNN Türk"
+            }
+          ]
+        },
+        {
+          "title": "cagliari - genoa",
+          "traffic": 500,
+          "rank": 8,
+          "news": [
+            {
+              "title": "Cagliari-Genoa, le formazioni ufficiali: Pisacane con Sugamele, De Rossi lancia Lucca",
+              "url": "https://www.gazzetta.it/calcio/fantanews/02-01-2027/cagliari-genoa-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Serie A: Cagliari-Genoa, out Mina, Nzola e Kevin Carlos: i convocati",
+              "url": "https://m.dongqiudi.com/it/article/100114956",
+              "source": "懂球帝"
+            }
+          ]
+        },
+        {
+          "title": "turist",
+          "traffic": 200,
+          "rank": 9,
+          "news": [
+            {
+              "title": "Kars&apos;ta navigasyonun yanlış yönlendirdiği turistler kara saplandı: İmdada traktör yetişti",
+              "url": "https://yerel-haberler.haberturk.com/kars-haberleri/karsta-navigasyonun-yanlis-yonlendirdigi-turistler-kara-saplandi-imdada-traktor-yetisti-119569386",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Navigasyon mağdurları! Araç kara saplandı, imdatlarına köylü yetişti",
+              "url": "https://www.turkiyegazetesi.com.tr/yasam/navigasyon-magdurlari-arac-kara-saplandi-imdatlarina-koylu-yetisti-1839961",
+              "source": "Türkiye Gazetesi"
+            }
+          ]
+        },
+        {
+          "title": "kenan yıldız",
+          "traffic": 2000,
+          "rank": 10,
+          "news": [
+            {
+              "title": "Kenan Yıldız için görüşme başladı! Ara transferde rekor",
+              "url": "https://www.hurriyet.com.tr/sporarena/kenan-yildiz-icin-gorusme-basladi-ara-transferde-rekor-43435072",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "🚨 FENERBAHÇE&apos;Yİ BEKLEYEN GREENWOOD TEHLİKESİ! Kenan Yıldız giderse, Juventus kapıyı çalacak",
+              "url": "https://www.fanatik.com.tr/fenerbahce/galeri-kenan-yildiz-transferi-fenerbahcede-deprem-yaratabilir-greenwood-icin-gelecekler-avrupada-hareketli-saatleri-2650479",
+              "source": "Fanatik"
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "status": "skipped",
+      "reason": "YOUTUBE_API_KEY tanımlı değil"
+    },
+    "x": {
+      "status": "skipped",
+      "reason": "X_BEARER_TOKEN tanımlı değil"
+    },
+    "tiktok": {
+      "status": "skipped",
+      "reason": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET tanımlı değil"
+    }
+  }
+}

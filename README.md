@@ -39,11 +39,11 @@
 | 3 | uyarı | 1 |
 | 4 | Cem Sultan | 1 |
 | 5 | türk silahlı kuvvetleri | 1 |
-| 6 | Fidel Castro | 1 |
+| 6 | Yılbaşı | 1 |
 | 7 | matvey kislyak | 1 |
-| 8 | Che Guevara | 1 |
+| 8 | II. Mehmed | 1 |
 | 9 | asensio | 1 |
-| 10 | II. Mehmed | 1 |
+| 10 | Kâzım Koyuncu | 1 |
 <!-- SON-RAPOR:BITIR -->
 
 > Bu tablo bot tarafından her gün otomatik güncellenir. Tüm haftalar: [arşiv](https://aytcode.github.io/turkiye-trendleri/#arsiv) · [`reports/`](reports/)
